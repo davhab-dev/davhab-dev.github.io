@@ -103,7 +103,6 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
   #documentFooter .footer-meta{text-align:right}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
-.manual-check-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}.manual-check-button{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border:1px solid #65d8a2;border-radius:9px;background:#096b56;color:#fff;font-weight:700;text-decoration:none;line-height:1.4}.manual-check-button:hover{background:#087a61}.manual-check-button:focus-visible{outline:2px solid currentColor;outline-offset:3px}.manual-check-help{font-size:11px;flex:1;min-width:140px}@media print{.manual-check-actions{display:none}}
 .check-status .status-copy p:empty{display:none}.check-status[data-state="verified"] .next-check{color:inherit;border-color:currentColor}
 </style>
 </head>
@@ -120,7 +119,6 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
     <strong>Aktuálnost mzdových parametrů nebyla ověřena</strong>
     <p>Nelze potvrdit, zda kalkulačka používá nejnovější platná pravidla.</p>
     <div class="next-check" id="statusCheckedAt">Datum poslední technické kontroly se načte ze stavového souboru.</div>
-    <div class="manual-check-actions"><a class="manual-check-button" href="https://github.com/davhab-dev/davhab-dev.github.io/actions/workflows/check-mzda-sources.yml" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↻</span> Ověřit legislativu</a><span class="manual-check-help">Ruční kontrola v GitHubu.</span></div>
   </div>
 </div>
 <section class="card">
@@ -236,11 +234,11 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
    const checkedAt=status.checked_at ? new Date(status.checked_at) : null;
    const validDate=checkedAt && !Number.isNaN(checkedAt.getTime());
    const now=Date.now();
-   const stale=!validDate || checkedAt.getTime()>now+5*60*1000 || Number(status.parameter_year)!==new Date().getFullYear();
+   const stale=!validDate || checkedAt.getTime()>now+5*60*1000 || now-checkedAt.getTime()>48*60*60*1000 || Number(status.parameter_year)!==Number(new Intl.DateTimeFormat('cs-CZ',{year:'numeric',timeZone:'Europe/Prague'}).format(new Date()));
    const statusConsistent=status.status!=='verified' || (status.review_required!==true && (!Array.isArray(status.failed_parameters)||status.failed_parameters.length===0) && (!Array.isArray(status.errors)||status.errors.length===0));
    const baseState=statusConsistent && labels[status.status] ? status.status : 'review';
    const s=stale ? 'stale' : baseState,v=stale
-    ? ['!','Kontrola oficiálních zdrojů je zastaralá','Ověřte datum kontroly a rok parametrů.']
+    ? ['!','Kontrola oficiálních zdrojů je zastaralá','Kontrola je starší než 48 hodin, datum je neplatné nebo nesouhlasí rok parametrů.']
     : labels[baseState];
    box.dataset.state=s;box.querySelector('.status-icon').textContent=v[0];box.querySelector('strong').textContent=v[1];box.querySelector('p').textContent=v[2];
    const checked=$('statusCheckedAt');
