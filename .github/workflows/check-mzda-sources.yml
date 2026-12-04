@@ -1,6 +1,16 @@
 name: Kontrola legislativy mzdové kalkulačky
 
 on:
+  schedule:
+    - cron: '0 7 * * *'
+      timezone: 'Europe/Prague'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/check-mzda-sources.yml'
+      - 'mzda/index.html'
+      - 'mzda/scripts/**'
+      - 'mzda/tests/**'
   workflow_dispatch:
 
 permissions:
