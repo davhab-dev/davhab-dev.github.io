@@ -120,7 +120,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
     <strong>Aktuálnost mzdových parametrů nebyla ověřena</strong>
     <p>Nelze potvrdit, zda kalkulačka používá nejnovější platná pravidla.</p>
     <div class="next-check" id="statusCheckedAt">Datum poslední technické kontroly se načte ze stavového souboru.</div>
-    <div class="manual-check-actions"><a class="manual-check-button" href="https://github.com/davhab-dev/reverzni-mzdova-kalkulacka/actions/workflows/check-sources.yml" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↻</span> Ověřit legislativu</a><span class="manual-check-help">Ruční kontrola v GitHubu.</span></div>
+    <div class="manual-check-actions"><a class="manual-check-button" href="https://github.com/davhab-dev/davhab-dev.github.io/actions/workflows/check-mzda-sources.yml" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↻</span> Ověřit legislativu</a><span class="manual-check-help">Ruční kontrola v GitHubu.</span></div>
   </div>
 </div>
 <section class="card">
@@ -225,7 +225,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
  let breakdownWasOpenBeforePrint=false;window.addEventListener('afterprint',()=>{if(!breakdownWasOpenBeforePrint)$('breakdown').closest('.breakdown-details').open=false;});$('printButton').addEventListener('click',()=>{if($('amount').value.trim()===''){window.alert('Není vyplněna hodnota mzdy. Zadejte částku v Kč.');$('amount').focus();return;}updatePrintDate();const details=$('breakdown').closest('.breakdown-details');breakdownWasOpenBeforePrint=details.open;details.open=true;window.print();});$('breakdown').addEventListener('click',event=>{const button=event.target.closest('.line-label');if(!button)return;const line=button.closest('.line'),panel=line.querySelector('.line-explanation'),willOpen=button.getAttribute('aria-expanded')!=='true';$('breakdown').querySelectorAll('.line-label[aria-expanded="true"]').forEach(openButton=>{if(openButton!==button){openButton.setAttribute('aria-expanded','false');openButton.closest('.line').querySelector('.line-explanation').hidden=true;}});button.setAttribute('aria-expanded',String(willOpen));panel.hidden=!willOpen;});$('netTab').addEventListener('click',()=>setMode('net'));$('grossTab').addEventListener('click',()=>setMode('gross'));$('amount').addEventListener('input',render);['taxCredit','children','ztppChildren','invalidity','ztpp'].forEach(id=>$(id).addEventListener('change',render));render();
  async function updateStatus(){
   const box=$('dataStatus');try{
-   const response=await fetch('https://raw.githubusercontent.com/davhab-dev/reverzni-mzdova-kalkulacka/main/status.json?ts='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error('status unavailable');
+   const response=await fetch('https://raw.githubusercontent.com/davhab-dev/davhab-dev.github.io/main/mzda/status.json?ts='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error('status unavailable');
    const status=await response.json();
    const labels={
     verified:['✓','Mzdové parametry ověřeny',''],
