@@ -14,7 +14,15 @@ from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DEST = ROOT / "cyklisticky-prehled" / "articles.json"
+BLOG_CATEGORY = "Autorské blogy"
+BLOG_FEEDS = [
+    ("Michal Ozogán", "https://ozogan.eu/rssCs.xml", "CS", BLOG_CATEGORY),
+    ("Bez podpory", "https://bezpodpory.cz/rss.xml", "CS", BLOG_CATEGORY),
+    ("Bikepacking.cz", "https://www.bikepacking.cz/feed/", "CS", BLOG_CATEGORY),
+    ("Kolem s kolem", "https://kolemskolem.cz/feed/", "CS", BLOG_CATEGORY),
+]
 FEEDS = [
+    ("Městem na kole", "https://mestemnakole.cz/feed/", "CS", "Cyklodoprava"),
     # Nakole odkazuje na HTTP RSS; HTTPS nekdy vraci 403.
     ("NaKole.cz", "http://www.nakole.cz/rss/clanek/", "CS", "Cyklistika"),
     ("MTBS.cz", "https://mtbs.cz/rss_06.mtbs", "CS", "MTB"),
@@ -27,7 +35,7 @@ FEEDS = [
     ("BikeRadar", "https://feeds.purplemanager.com/193c804a-a673-47bd-b09b-11baf4822a17/bikeradar-news", "EN", "Technika"),
     ("BikeRadar MTB", "https://feeds.purplemanager.com/193c804a-a673-47bd-b09b-11baf4822a17/bikeradar-mtb-feed", "EN", "MTB"),
     ("BikeRadar Gravel", "https://feeds.purplemanager.com/193c804a-a673-47bd-b09b-11baf4822a17/bikeradar-gravel-feed", "EN", "Gravel"),
-]
+] + BLOG_FEEDS
 HTML_SOURCES = [
     ("MTBIKER.cz", "https://www.mtbiker.cz/clanky", "MTB", "mtbiker"),
     ("RoadCycling.cz", "https://www.roadcycling.cz/archiv", "Závody", "roadcycling"),
@@ -55,6 +63,8 @@ def date(value):
         try: return dt.datetime.fromisoformat(value.replace("Z","+00:00")).astimezone(dt.timezone.utc).isoformat()
         except Exception: return ""
 def category(title, summary, fallback):
+    if fallback in (BLOG_CATEGORY, "Cyklodoprava"):
+        return fallback
     s = (title+" "+summary).lower()
     for cat, words in TAGS:
         if any(word in s for word in words): return cat
@@ -389,7 +399,25 @@ def main():
         if key in seen or not key: continue
         seen.add(key)
         articles.append(article)
-        if len(articles)>=350: break
+    # Keep a few recent posts from each blog so quieter authors remain discoverable.
+    blog_counts = {}
+    reserved_urls = set()
+    for article in articles:
+        if article.get("category") != BLOG_CATEGORY:
+            continue
+        source = article["source"]
+        if blog_counts.get(source, 0) < 5:
+            reserved_urls.add(article["url"])
+            blog_counts[source] = blog_counts.get(source, 0) + 1
+    other_slots = 350 - len(reserved_urls)
+    selected = []
+    for article in articles:
+        if article["url"] in reserved_urls:
+            selected.append(article)
+        elif other_slots:
+            selected.append(article)
+            other_slots -= 1
+    articles = selected
     DEST.parent.mkdir(parents=True,exist_ok=True)
     payload={"updated":dt.datetime.now(dt.timezone.utc).isoformat(), "articles":articles, "source_errors":errors}
     DEST.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
