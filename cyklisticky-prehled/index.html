@@ -46,6 +46,7 @@ header { background: var(--paper); border-bottom: 1px solid var(--line); }
 .toolbar input { width: 100%; }
 .toolbar input::placeholder { color: var(--muted); }
 .filter-panel { display: contents; }
+.filter-panel[open]::details-content { display: contents; }
 .filter-panel summary { align-content: center; white-space: nowrap; border-color: #9cb7a5; background: var(--soft); font-weight: 650; }
 .filter-fields { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) auto; gap: .7rem; align-items: end; padding: .85rem; background: var(--paper); border: 1px solid var(--line); border-radius: .7rem; }
 .filter-fields label { display: grid; gap: .25rem; color: var(--muted); font-size: .88rem; font-weight: 650; }
