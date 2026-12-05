@@ -2,65 +2,140 @@
 <html lang="cs">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light"><meta name="theme-color" content="#f6fbef">
+<meta name="color-scheme" content="light"><meta name="theme-color" content="#f1f4ee">
 <meta name="description" content="Cyklistický přehled – čerstvé cyklistické články z českých a zahraničních médií.">
 <title>Cyklistický přehled</title>
 <link rel="icon" type="image/svg+xml" href="/cyklisticky-prehled/favicon.svg?v=1">
 <style>
-:root{--bg:#091321;--panel:#122137;--line:#30465d;--fg:#eaf2f9;--muted:#afc2d2;--mint:#79dbc7}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#21445a 0%,transparent 60%),var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
-.wrap{width:min(1100px,calc(100% - 36px));margin:auto}header{border-bottom:1px solid #ffffff20}header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:72px}header a{text-decoration:none;font-weight:800;letter-spacing:.1em}header a span{color:var(--mint)}header .back{font-size:.85rem;color:var(--muted);letter-spacing:0}
-.hero{padding:56px 0 30px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;color:var(--mint);font-size:.77rem;font-weight:800}h1{font-size:clamp(2.1rem,5vw,3.7rem);letter-spacing:-.05em;line-height:1.1;margin:12px 0}h1 span{color:var(--mint)}.hero p{color:var(--muted);max-width:680px}#status{font-size:.85rem;color:var(--muted);margin:0 0 22px}
-.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px}.toolbar input,.toolbar select{background:var(--panel);color:var(--fg);border:1px solid var(--line);padding:12px 14px;border-radius:10px;font:inherit}.toolbar input{flex:1;min-width:210px}.toolbar select{min-width:160px}
-#articles{display:grid;gap:14px}.article{background:linear-gradient(130deg,#182b43,#101e30);padding:23px;border:1px solid var(--line);border-radius:17px}.meta{color:var(--muted);font-size:.8rem;display:flex;flex-wrap:wrap;gap:9px}.tag{border:1px solid #527d83;color:#a2ebdf;border-radius:99px;padding:1px 9px}.article h2{font-size:1.2rem;line-height:1.4;margin:12px 0}.article h2 a{text-decoration:none}.article h2 a:hover{color:var(--mint);text-decoration:underline}.article p{color:var(--muted);margin:0 0 13px}.actions{display:flex;gap:10px;flex-wrap:wrap}.translate{background:transparent;border:1px solid var(--mint);border-radius:9px;color:var(--mint);padding:8px 12px;font:600 .87rem system-ui;cursor:pointer}.translate:hover{background:#17443d}.original{font-size:.85rem;color:var(--muted);align-self:center}.notice{border:1px solid var(--line);border-radius:14px;padding:22px;color:var(--muted)}.more{margin:22px auto;display:block;background:var(--mint);color:#09231d;border:0;border-radius:10px;padding:11px 20px;font-weight:750;cursor:pointer}footer{border-top:1px solid var(--line);color:var(--muted);font-size:.8rem;margin-top:52px;padding:22px 0}
-@media(max-width:640px){.hero{padding:36px 0 20px}.toolbar>*{width:100%}.article{padding:18px}}
-
-/* Svěží jarní vzhled cyklistického magazínu */
-:root{--bg:#f6fbef;--panel:#ffffff;--line:#cfe5d5;--fg:#203a30;--muted:#536c61;--mint:#167e53}
-body{background:radial-gradient(ellipse 60% 40% at 96% 2%,#cfecff 0%,transparent 76%),radial-gradient(ellipse 50% 40% at 0% 12%,#fff1ad 0%,transparent 80%),var(--bg)}
-header{border-color:#d4e9d8;background:#ffffffdd}
-.hero .eyebrow{color:#d15d40}
-h1 span{color:#17865d}
-.toolbar input,.toolbar select{background:#fff;color:var(--fg);border-color:#bcdac9;box-shadow:0 2px 10px #476a4b08}
-.toolbar input::placeholder{color:#68796d}
-.article{background:linear-gradient(130deg,#fff,#f3fbf3);box-shadow:0 7px 28px #4b876810}
-.article:nth-child(4n+2){background:linear-gradient(130deg,#fff,#fff8e5)}
-.article:nth-child(4n+3){background:linear-gradient(130deg,#fff,#eef6ff)}
-.article:nth-child(4n+4){background:linear-gradient(130deg,#fff,#fff1ec)}
-.article h2 a:hover{color:#08784e}
-.tag{border-color:#9cceb2;background:#dff5e6;color:#1d744c}
-.article:nth-child(4n+2) .tag{background:#fff0c6;border-color:#edda9b;color:#8b6515}
-.article:nth-child(4n+3) .tag{background:#dff0ff;border-color:#b7d8ee;color:#226c9e}
-.article:nth-child(4n+4) .tag{background:#ffe6dc;border-color:#f2c5b7;color:#a7543d}
-.translate{background:#d9f4e0;color:#146946;border-color:#8fcba9}
-.translate:hover{background:#bfeccc}
-.original:hover{color:#0a784d}
-.notice{background:white}
-.more{color:white;background:#19845b}
-.more:hover{background:#126d4a}
-footer{border-color:#cfe5d5}
-.more[hidden]{display:none}
-
-.portal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 32px}
-.portal-card{padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 7px 28px #4b876810}
-.portal-card h2,.news-heading{font-size:1.2rem;line-height:1.3;margin:0 0 10px}
-.portal-card a{color:var(--mint);text-underline-offset:.2em}
-.portal-card summary{cursor:pointer;font-weight:650}
-.portal-links,.event-list{margin:8px 0;padding-left:1.15em}
-.portal-links li,.event-list li{margin:.35em 0;overflow-wrap:anywhere}
-.event-list time{font-weight:650}
-.calendar-empty{margin:8px 0;color:var(--muted)}
-.news-heading{scroll-margin-top:16px}
-#blog-filter{margin-top:5px}
-@media(max-width:850px){.portal{grid-template-columns:1fr}}
+:root {
+  color-scheme: light;
+  --bg: #f1f4ee;
+  --paper: #fff;
+  --ink: #18372d;
+  --muted: #4c6157;
+  --line: #c4d2c7;
+  --green: #245749;
+  --soft: #ddecdf;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-padding-block: 1rem 5rem; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.55 system-ui, sans-serif; }
+a { color: var(--green); text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: .14em; }
+:focus-visible { outline: 3px solid #97521f; outline-offset: 3px; }
+button, input, select { font: inherit; }
+button, summary { cursor: pointer; }
+h1, h2, h3, p { margin: 0; }
+h2, h3 { line-height: 1.25; }
+.wrap { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+header { background: var(--paper); border-bottom: 1px solid var(--line); }
+.header-inner { min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.brand { color: var(--ink); text-decoration: none; font-size: .82rem; font-weight: 800; letter-spacing: .05em; }
+.site-nav { display: flex; gap: .3rem; }
+.site-nav a, .mobile-nav a { color: var(--ink); font-weight: 650; text-decoration: none; }
+.site-nav a { padding: .6rem .75rem; }
+.site-nav a:hover, .mobile-nav a:hover { background: var(--soft); border-radius: .4rem; }
+.mobile-nav { display: none; }
+.hero { position: relative; isolation: isolate; overflow: hidden; margin: 1.5rem 0 1.25rem; padding: 2rem clamp(1.05rem, 4vw, 2.5rem); background: #204e42; color: #f1f8ef; border-radius: 1rem; }
+.hero::after { content: ""; z-index: -1; position: absolute; inset: -85% -9% -70% 59%; background: repeating-radial-gradient(ellipse at 63% 45%, transparent 0 11px, #ddecdf35 12px 13px); transform: rotate(-17deg); }
+.hero h1 { font-size: clamp(1.8rem, 4vw, 3.2rem); line-height: 1.05; letter-spacing: -.045em; }
+.hero p { margin-top: .65rem; color: #e2efe6; }
+.toolbar { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .65rem; align-items: start; }
+.toolbar input, .filter-fields select, .filter-panel summary { min-height: 46px; border: 1px solid var(--line); border-radius: .55rem; background: var(--paper); color: var(--ink); padding: .55rem .75rem; }
+.toolbar input { width: 100%; }
+.toolbar input::placeholder { color: var(--muted); }
+.filter-panel { display: contents; }
+.filter-panel summary { align-content: center; white-space: nowrap; border-color: #9cb7a5; background: var(--soft); font-weight: 650; }
+.filter-fields { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) auto; gap: .7rem; align-items: end; padding: .85rem; background: var(--paper); border: 1px solid var(--line); border-radius: .7rem; }
+.filter-fields label { display: grid; gap: .25rem; color: var(--muted); font-size: .88rem; font-weight: 650; }
+.filter-fields select { width: 100%; }
+.filter-panel:not([open]) .filter-fields { display: none; }
+.quick-filters { display: flex; flex-wrap: wrap; gap: .45rem; margin: .75rem 0 1.1rem; }
+.chip, .button, .more, .translate { border: 1px solid #9cb7a5; border-radius: .55rem; background: var(--paper); color: var(--green); font-weight: 700; min-height: 44px; padding: .45rem .8rem; }
+.chip { border-radius: 2rem; }
+.chip:hover, .button:hover, .translate:hover { background: var(--soft); }
+.chip[aria-pressed="true"], .more { background: var(--green); border-color: var(--green); color: white; }
+.more:hover { background: #173c32; }
+.magazine { display: grid; grid-template-columns: minmax(0, 1fr) minmax(245px, 310px); align-items: start; gap: 1.2rem; }
+.news h2, .portal-card h2 { font-size: 1.3rem; }
+#status { color: var(--muted); font-size: .87rem; margin: .3rem 0 .85rem; }
+#articles, .portal { display: grid; gap: .8rem; }
+.article, .portal-card, .notice { padding: 1rem; background: var(--paper); border: 1px solid var(--line); border-radius: .8rem; overflow-wrap: anywhere; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .7rem; color: var(--muted); font-size: .83rem; }
+.meta span:first-child { color: var(--green); font-weight: 750; }
+.tag { background: var(--soft); color: var(--ink); padding: .1rem .5rem; border-radius: 1rem; }
+.article h3 { font-size: 1.16rem; margin: .55rem 0; }
+.article h3 a { color: var(--ink); text-decoration: none; }
+.article h3 a:hover { text-decoration: underline; }
+.article p, .notice, .calendar-empty { color: var(--muted); }
+.actions { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; margin-top: .3rem; }
+.original { display: inline-flex; align-items: center; min-height: 44px; font-size: .88rem; }
+.translate { font-size: .88rem; }
+.portal-links, .event-list { margin: .55rem 0; padding-left: 1.1rem; }
+.portal-links li, .event-list li { margin-block: .45rem; }
+.portal-card summary { font-weight: 700; padding-block: .55rem; }
+.event-list time { font-weight: 700; }
+.more { display: block; margin: 1rem auto 0; }
+footer { margin-top: 2.5rem; padding: 1.2rem 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .84rem; }
+@media (max-width: 760px) {
+  body { padding-bottom: calc(60px + env(safe-area-inset-bottom)); }
+  .wrap { width: min(1120px, calc(100% - 28px)); }
+  .header-inner { min-height: 50px; }
+  .site-nav { display: none; }
+  .hero { margin-top: .8rem; padding: 1.15rem; }
+  .hero::after { inset-inline-start: 72%; opacity: .5; }
+  .magazine { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; }
+  .filter-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mobile-nav { position: fixed; z-index: 1; bottom: 0; inset-inline: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: .3rem .35rem calc(.3rem + env(safe-area-inset-bottom)); background: var(--paper); border-top: 1px solid var(--line); }
+  .mobile-nav a { display: grid; place-items: center; min-height: 44px; text-align: center; font-size: .82rem; }
+}
+@media (max-width: 350px) {
+  .filter-fields { grid-template-columns: 1fr; }
+  .hero::after { display: none; }
+}
 </style>
 </head>
 <body>
-<header><div class="wrap"><a href="/" aria-label="DAVHAB – hlavní stránka">DAV<span>HAB</span></a><a class="back" href="/">← Zpět na projekty</a></div></header>
+<header>
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="DAVHAB, zpět na hlavní stránku">DAVHAB / CYKLISTIKA</a>
+    <nav class="site-nav" aria-label="Sekce přehledu"><a href="#news-heading">Novinky</a><a href="#blogs">Blogy</a><a href="#calendar">Akce</a><a href="#before-ride">Před jízdou</a></nav>
+  </div>
+</header>
 <main class="wrap">
-<div class="hero"><div class="eyebrow">Nezávislý agregátor</div><h1>Cyklistický <span>přehled.</span></h1><p>Novinky, závody, trasy a autorské blogy pro gravel, horská i silniční kola. Zahraniční články lze otevřít v českém překladu.</p></div>
-
-<div class="portal">
+  <div class="hero">
+    <h1>Cyklistický přehled</h1>
+    <p>Novinky, blogy a akce</p>
+  </div>
+  <div class="toolbar" role="search" aria-label="Hledání v článcích">
+    <input id="search" type="search" placeholder="Hledat článek nebo autora" aria-label="Hledat článek nebo autora">
+    <details class="filter-panel">
+      <summary>Filtry<span id="filter-count" hidden></span></summary>
+      <div class="filter-fields">
+        <label>Téma <select id="category"><option value="">Všechna témata</option></select></label>
+        <label>Jazyk <select id="language"><option value="">Všechny jazyky</option><option value="CS">Čeština</option><option value="EN">Zahraniční</option></select></label>
+        <label>Zdroj <select id="source"><option value="">Všechny zdroje</option></select></label>
+        <button id="clear-filters" type="button" class="button">Vymazat filtry</button>
+      </div>
+    </details>
+  </div>
+  <div class="quick-filters" aria-label="Rychlé filtry témat" role="group" hidden>
+    <button class="chip" type="button" data-category="" aria-pressed="true">Vše</button>
+    <button class="chip" type="button" data-category="Gravel" aria-pressed="false">Gravel</button>
+    <button class="chip" type="button" data-category="MTB" aria-pressed="false">Horská kola</button>
+    <button class="chip" type="button" data-category="Trénink" aria-pressed="false">Trénink</button>
+    <button class="chip" type="button" data-category="Cyklodoprava" aria-pressed="false">Cyklodoprava</button>
+    <button class="chip" type="button" data-category="Autorské blogy" aria-pressed="false">Blogy</button>
+  </div>
+  <div class="magazine">
+    <section class="news" aria-labelledby="news-heading">
+      <h2 id="news-heading" tabindex="-1">Nejnovější články</h2>
+      <p id="status" role="status">Načítání článků…</p>
+      <div id="articles"></div>
+      <button id="more" class="more" type="button" hidden>Načíst další články</button>
+    </section>
+<aside class="portal" aria-label="Praktické odkazy a autorské zdroje">
   <section class="portal-card" aria-labelledby="before-ride">
     <h2 id="before-ride">Před jízdou</h2>
     <ul class="portal-links">
@@ -73,7 +148,7 @@ footer{border-color:#cfe5d5}
   </section>
   <section class="portal-card" aria-labelledby="calendar">
     <h2 id="calendar">Kalendář akcí 2027</h2>
-    <details>
+    <details id="event-details">
       <summary>Vybrané závody a termíny</summary>
       <ul class="event-list">
         <li data-event-end="2027-01-10"><time datetime="2027-01-10">10. ledna</time> <a href="https://www.czechcyclingfederation.com/events/janev-cup-2026-cyklokros/">Mistrovství Česka v cyklokrosu · Mladá Boleslav</a></li>
@@ -108,36 +183,39 @@ footer{border-color:#cfe5d5}
     </ul>
     <button id="blog-filter" type="button" class="translate" hidden>Zobrazit články z blogů ↓</button>
   </section>
-</div>
-<h2 id="news-heading" class="news-heading" tabindex="-1">Články a novinky</h2>
-<p id="status" role="status">Načítání aktuálních článků…</p>
-<div class="toolbar" aria-label="Filtry článků">
-<input id="search" type="search" placeholder="Vyhledat článek nebo zdroj…" aria-label="Vyhledat článek">
-<select id="language" aria-label="Jazyk článků"><option value="">České i zahraniční</option><option value="CS">Pouze české články</option><option value="EN">Pouze zahraniční</option></select>
-<select id="category" aria-label="Kategorie"><option value="">Všechny kategorie</option></select>
-<select id="source" aria-label="Zdroj"><option value="">Všechny zdroje</option></select>
-</div>
-<div id="articles" aria-live="polite"></div><button id="more" class="more" type="button" hidden>Načíst další články</button>
-</main><footer><div class="wrap">DAVHAB · Přehled titulků a odkazů, autorská práva náleží původním vydavatelům. · Aktualizace přibližně každé dvě hodiny.</div></footer>
+    </aside>
+  </div>
+</main>
+<nav class="mobile-nav" aria-label="Sekce přehledu"><a href="#news-heading">Novinky</a><a href="#blogs">Blogy</a><a href="#calendar">Akce</a><a href="#before-ride">Před jízdou</a></nav>
+<footer><div class="wrap">DAVHAB · Přehled titulků a odkazů, autorská práva náleží původním vydavatelům. · Aktualizace přibližně každé dvě hodiny.</div></footer>
 <script>
 "use strict";
 const el=id=>document.getElementById(id);
 let articles=[],limit=30,updated="";
 const dateString=s=>{if(!s)return "Datum neuvedeno";const d=new Date(s);if(isNaN(d))return "Datum neuvedeno";return new Intl.DateTimeFormat("cs-CZ",/^\d{4}-\d{2}-\d{2}$/.test(s)?{dateStyle:"medium",timeZone:"UTC"}:{dateStyle:"medium",timeStyle:"short",timeZone:"Europe/Prague"}).format(d)};
 function textNode(tag,cls,value){const n=document.createElement(tag);if(cls)n.className=cls;n.textContent=value;return n}
-function fillSelect(id,values){const select=el(id);for(const value of [...new Set(values)].filter(Boolean).sort((a,b)=>a.localeCompare(b,"cs"))){const opt=document.createElement("option");opt.value=value;opt.textContent=value;select.appendChild(opt)}}
-function translatedLink(url){return "https://www.google.com/url?sa=U&url="+encodeURIComponent("https://translate.google.com/translate?sl=auto&tl=cs&u="+encodeURIComponent(url))}
+function fillSelect(id,values){const select=el(id);for(const value of [...new Set(values)].filter(Boolean).sort((a,b)=>a.localeCompare(b,"cs"))){const opt=document.createElement("option");opt.value=value;opt.textContent=id==="category"?categoryLabel(value):value;select.appendChild(opt)}}
+const categoryLabel = value => value === "MTB" ? "Horská kola" : value;
+const normalize = value => (value ?? "").toLocaleLowerCase("cs").normalize("NFD").replace(/\p{M}/gu, "");
+const chips = [...document.querySelectorAll(".chip")];
 function render(){
- const term=el("search").value.trim().toLocaleLowerCase("cs"),cat=el("category").value,source=el("source").value,lang=el("language").value;
- const visible=articles.filter(x=>(!lang||x.lang===lang)&&(!cat||x.category===cat)&&(!source||x.source===source)&&(!term||(x.title+" "+x.summary+" "+x.source).toLocaleLowerCase("cs").includes(term)));
- const featured=(!lang&&!cat&&!source&&!term)?visible.filter(x=>x.lang==="CS").slice(0,6):[];
- const ordered=featured.length?[...featured,...visible.filter(x=>!featured.includes(x))]:visible;
+ const term = normalize(el("search").value.trim());
+ const cat = el("category").value, source = el("source").value, lang = el("language").value;
+ const visible = articles.filter(article =>
+   (!lang || article.lang === lang) && (!cat || article.category === cat) &&
+   (!source || article.source === source) &&
+   (!term || normalize([article.title, article.summary, article.source].join(" ")).includes(term))
+ );
+ for (const chip of chips) chip.setAttribute("aria-pressed", String(chip.dataset.category === cat));
+ const filterCount = [cat, source, lang].filter(Boolean).length;
+ el("filter-count").hidden = !filterCount;
+ el("filter-count").textContent = " (" + filterCount + ")";
  const container=el("articles");container.replaceChildren();
- for(const a of ordered.slice(0,limit)){
+ for(const a of visible.slice(0,limit)){
   let url;try{url=new URL(a.url);if(!["http:","https:"].includes(url.protocol))continue}catch{continue}
   const card=textNode("article","article","");
-  const meta=textNode("div","meta","");meta.append(textNode("span","",a.source||"Zdroj"),textNode("span","",dateString(a.published)),textNode("span","tag",a.category||"Cyklistika"),textNode("span","",a.lang==="CS"?"Česky":"Zahraničí"));card.append(meta);
-  const heading=textNode("h2","","");const link=textNode("a","",a.title);link.href=url.href;link.target="_blank";link.rel="noopener noreferrer";link.title="Otevřít původní článek v nové kartě";heading.append(link);card.append(heading);
+  const meta=textNode("div","meta","");meta.append(textNode("span","",a.source||"Zdroj"),textNode("span","",dateString(a.published)),textNode("span","tag",categoryLabel(a.category)||"Cyklistika"),textNode("span","",a.lang==="CS"?"Česky":"Zahraničí"));card.append(meta);
+  const heading=textNode("h3","","");const link=textNode("a","",a.title);link.href=url.href;link.target="_blank";link.rel="noopener noreferrer";link.title="Otevřít původní článek v nové kartě";heading.append(link);card.append(heading);
   if(a.summary)card.append(textNode("p","",a.summary));
   const actions=textNode("div","actions","");const original=textNode("a","original","Číst originál ↗");original.href=url.href;original.target="_blank";original.rel="noopener noreferrer";actions.append(original);
   if(a.lang && a.lang.toUpperCase()!=="CS"){
@@ -153,7 +231,32 @@ function render(){
  el("status").textContent=(articles.length?articles.length+" článků · z toho "+czech+" českých · "+visible.length+" odpovídá filtrům":"Zatím bez načtených článků")+(updated?" · Poslední aktualizace: "+dateString(updated):"");
 }
 for(const id of ["search","language","category","source"])el(id).addEventListener(id==="search"?"input":"change",()=>{limit=30;render()});
-el("more").addEventListener("click",()=>{limit+=30;render()});
+el("more").addEventListener("click", () => {
+  const firstNew = limit;
+  limit += 30;
+  render();
+  el("articles").children[firstNew]?.querySelector("h3 a")?.focus();
+});
+function applyFilters(){
+  limit = 30;
+  render();
+}
+for (const chip of chips) chip.addEventListener("click", () => {
+  el("category").value = chip.dataset.category;
+  applyFilters();
+});
+function clearFilters(){
+  for (const id of ["search", "language", "category", "source"]) el(id).value = "";
+}
+el("clear-filters").addEventListener("click", () => {
+  clearFilters();
+  applyFilters();
+});
+for (const link of document.querySelectorAll('a[href="#calendar"]')) {
+  link.addEventListener("click", () => { el("event-details").open = true; });
+}
+if (location.hash === "#calendar") el("event-details").open = true;
+
 
 const pragueDate = new Intl.DateTimeFormat("sv-SE", {timeZone:"Europe/Prague"}).format(new Date());
 const eventRows = [...document.querySelectorAll("[data-event-end]")];
@@ -167,6 +270,27 @@ el("blog-filter").addEventListener("click", () => {
   el("news-heading").focus();
 });
 
-fetch("./articles.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Soubor s články zatím není dostupný");return r.json()}).then(data=>{articles=Array.isArray(data.articles)?data.articles:[];updated=data.updated||"";fillSelect("category",articles.map(x=>x.category));fillSelect("source",articles.map(x=>x.source));el("blog-filter").hidden=!articles.some(x=>x.category==="Autorské blogy");render()}).catch(()=>{render();el("status").textContent="Datový soubor zatím není dostupný. Sběr článků proběhne při nejbližší plánované aktualizaci."});
+fetch("./articles.json", {cache: "no-store"})
+  .then(response => {
+    if (!response.ok) throw new Error("Soubor s články není dostupný");
+    return response.json();
+  })
+  .then(data => {
+    articles = (Array.isArray(data.articles) ? data.articles : []).slice().sort(
+      (first, second) => (Date.parse(second.published) || 0) - (Date.parse(first.published) || 0)
+    );
+    updated = data.updated || "";
+    const categories = articles.map(article => article.category);
+    fillSelect("category", categories);
+    fillSelect("source", articles.map(article => article.source));
+    for (const chip of chips) chip.hidden = Boolean(chip.dataset.category && !categories.includes(chip.dataset.category));
+    document.querySelector(".quick-filters").hidden = !articles.length;
+    el("blog-filter").hidden = !categories.includes("Autorské blogy");
+    render();
+  })
+  .catch(() => {
+    render();
+    el("status").textContent = "Články se nepodařilo načíst. Zkus stránku obnovit.";
+  });
 </script>
 </body></html>
