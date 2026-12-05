@@ -73,6 +73,16 @@ header { background: var(--paper); border-bottom: 1px solid var(--line); }
 .actions { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; margin-top: .3rem; }
 .original { display: inline-flex; align-items: center; min-height: 44px; font-size: .88rem; }
 .translate { font-size: .88rem; }
+.actions .translate {
+  min-height: 34px;
+  padding: .2rem .55rem;
+  font-size: .82rem;
+  line-height: 1.25;
+}
+@media (pointer: coarse) {
+  .actions .translate { position: relative; }
+  .actions .translate::after { content: ""; position: absolute; inset: -5px 0; }
+}
 .portal-links, .event-list { margin: .55rem 0; padding-left: 1.1rem; }
 .portal-links li, .event-list li { margin-block: .45rem; }
 .portal-card summary { font-weight: 700; padding-block: .55rem; }
