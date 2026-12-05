@@ -20,6 +20,8 @@ BLOG_FEEDS = [
     ("Bez podpory", "https://bezpodpory.cz/rss.xml", "CS", BLOG_CATEGORY),
     ("Bikepacking.cz", "https://www.bikepacking.cz/feed/", "CS", BLOG_CATEGORY),
     ("Kolem s kolem", "https://kolemskolem.cz/feed/", "CS", BLOG_CATEGORY),
+    ("Kolem Brd", "https://kolembrd.cz/rss.xml", "CS", BLOG_CATEGORY),
+    ("Daniel Polman", "https://danielpolman.com/blog/rss.xml", "CS", BLOG_CATEGORY),
 ]
 FEEDS = [
     ("Městem na kole", "https://mestemnakole.cz/feed/", "CS", "Cyklodoprava"),
