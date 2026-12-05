@@ -1,6 +1,6 @@
 <!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>CykloTermo | DAVHAB</title><link rel="icon" href="/favicon.svg"><style>:root{color-scheme:dark;--bg:#091321;--panel:#16253a;--text:#edf4fa;--muted:#a9bbce;--accent:#76d9c4;--line:#2b4057}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#1b3851 0%,transparent 55%),var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif;min-height:100vh}main{max-width:680px;margin:auto;padding:24px 20px 40px}a{color:var(--accent)}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:24px}.top a{text-decoration:none;font-weight:700;letter-spacing:.1em;font-size:13px}h1{font-size:clamp(28px,5vw,38px);letter-spacing:-.04em;margin:0;display:flex;align-items:center;gap:12px}h1 svg{color:var(--accent);flex:none}p{margin:6px 0;color:var(--muted)}section{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px;margin:16px 0}.grid{display:grid;gap:14px}.grid label{display:grid;grid-template-columns:1fr 108px;align-items:center;gap:7px 14px}.grid input[type=range]{grid-column:1/-1}label{display:grid;gap:6px;color:var(--muted);font-size:14px}input,select,button{font:inherit;color:var(--text);background:#091321;border:1px solid #3a5068;border-radius:9px;padding:8px 10px;width:100%;min-width:0}input[type=number]{text-align:right;font-weight:650;font-variant-numeric:tabular-nums}input[type=range]{padding:0;border:0;accent-color:var(--accent);height:22px;cursor:pointer}button{cursor:pointer;width:auto;color:var(--muted);font-size:13px;background:transparent}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}#result{background:#111e30}.result{text-align:center}.result p{font-size:14px}.big{font-size:clamp(36px,7.5vw,57px);font-weight:780;line-height:1.15;letter-spacing:-.045em;font-variant-numeric:tabular-nums}.kind{font-size:20px;font-weight:700}.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}.metrics div{padding:13px;background:#091321;border-radius:11px}.metrics small{display:block;color:var(--muted);font-size:12px}.metrics strong{font-size:21px;font-variant-numeric:tabular-nums}.bar{height:20px;border-radius:10px;position:relative;margin:24px 4px 8px}.bar i{position:absolute;top:-5px;height:30px;width:3px;border-radius:2px;background:white;box-shadow:0 0 3px black;transform:translateX(-50%)}.ticks{position:relative;height:18px;margin:0 4px;color:var(--muted);font-size:11px}.ticks span{position:absolute;transform:translateX(-50%)}.ticks span:first-child{left:0;transform:none}.ticks span:nth-child(2){left:28.5714%}.ticks span:nth-child(3){left:57.1429%}.ticks span:nth-child(4){left:85.7143%}.ticks span:last-child{right:0;transform:none}h3{border-top:1px solid var(--line);padding-top:16px;margin:20px 0 6px;font-size:16px;display:flex;align-items:center;gap:9px}h3 svg{color:var(--accent);flex:none}.note{font-size:13px}footer{color:var(--muted);font-size:12px;margin-top:22px;border-top:1px solid var(--line);padding-top:14px}#error{color:#ffb4a7}@media(max-width:420px){main{padding:16px 12px 28px}section{padding:16px}.grid label{grid-template-columns:1fr 88px}.metrics div{padding:10px}.metrics strong{font-size:18px}}.wind-picker{border:0;padding:0;margin:18px 0 0;min-width:0}.wind-picker legend{padding:0;margin-bottom:10px;color:var(--muted);font-size:14px}.wind-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.wind-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:76px;padding:8px 4px;background:#091321;color:var(--text);font-size:12px;line-height:1.2;text-align:center;border:1px solid #3a5068;border-radius:11px;width:100%}.wind-arrow{font-size:29px;line-height:1;color:var(--muted)}.wind-btn:hover{border-color:var(--accent)}.wind-btn[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#091321;font-weight:700}.wind-btn[aria-pressed=true] .wind-arrow{color:#091321}.wind-center{display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--accent);gap:1px}.wind-center small{font-size:10px;color:var(--muted);text-align:center}.ride-arrow{font-size:22px;line-height:1}@media(max-width:420px){.wind-grid{gap:5px}.wind-btn{font-size:11px;min-height:72px}.wind-arrow{font-size:25px}}.wind-center svg{display:block;width:42px;height:82px;max-width:100%}.settings{display:grid;grid-template-columns:minmax(0,1fr) 144px;gap:24px;align-items:center}.settings .grid{min-width:0;gap:9px}.settings .grid label{grid-template-columns:minmax(0,1fr) 84px;gap:3px 10px}.settings input[type=number]{padding:5px 8px}.wind-picker{margin:0;width:144px;justify-self:center}.wind-picker legend{width:100%;text-align:center;margin-bottom:7px}.wind-grid{gap:4px}.wind-btn{height:44px;min-height:44px;padding:0;border-radius:8px}.wind-arrow{font-size:25px}.wind-center svg{width:23px;height:44px}@media(max-width:470px){.settings{grid-template-columns:1fr;gap:16px}.wind-picker{width:144px}.settings .grid label{grid-template-columns:minmax(0,1fr) 84px}}.settings .grid label{grid-template-columns:minmax(0,128px) minmax(42px,1fr) 62px;gap:7px;align-items:center}.settings .grid input[type=range]{grid-column:auto;width:100%;margin:0}.settings .grid input[type=number]{padding:5px 6px}.settings .grid label span{line-height:1.2}@media(max-width:470px){.settings .grid label{grid-template-columns:minmax(0,116px) minmax(42px,1fr) 60px;gap:6px}}.settings .grid input[type=number]{height:44px}.settings .grid{gap:4px}.visually-hidden{position:absolute;width:1px!important;height:1px;margin:-1px!important;padding:0!important;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}.settings .wind-picker{padding:0;margin:0;min-width:0;align-self:center}.settings .wind-grid{grid-template-rows:repeat(3,44px);gap:4px}.settings .grid{grid-template-rows:repeat(3,44px);gap:4px;align-self:center}.settings .grid label{height:44px}.settings .wind-center{height:44px}.method{border:1px solid var(--line);border-radius:14px;background:#111e30;margin:16px 0;color:var(--muted);font-size:14px}.method summary{cursor:pointer;padding:14px 16px;color:var(--text);font-weight:650}.method summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:10px}.method-body{padding:0 16px 16px}.method h4{color:var(--text);font-size:14px;margin:17px 0 6px}.method p{margin:7px 0}.formula{padding:10px 12px;background:#091321;border-radius:8px;color:var(--text);overflow-wrap:anywhere;font-size:14px;font-variant-numeric:tabular-nums}.method a{overflow-wrap:anywhere}.warm-note{font-size:14px;color:var(--muted);margin:12px auto 0;max-width:440px}.warm-note[hidden]{display:none}
 
-.wx [hidden]{display:none!important}.wx h2{margin:0 0 12px;font-size:19px}.wx-tabs,.wx-quick{display:flex;flex-wrap:wrap;gap:8px}.wx button{min-height:44px;padding:8px 11px;color:var(--text);font-size:14px}.wx-tabs button{flex:1 1 124px;font-weight:700;background:#091321}.wx button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#091321}.wx #wx-controls{margin-top:14px}.wx-block{padding:12px 0;border-top:1px solid var(--line)}.wx-step{font-size:14px;font-weight:700;color:var(--text)}.wx form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end;margin:6px 0}.wx input:not([type=hidden]){min-height:44px;font-size:16px}.wx-quick{margin:7px 0}.wx-quick button{flex:1 1 90px;background:#091321}.wx-location{display:flex;justify-content:space-between;align-items:center;gap:10px}.wx-location button{flex:none}.wx-location strong{overflow-wrap:anywhere;font-weight:650}.wx .wx-hint,.wx .wx-status{font-size:13px}.wx .wx-status:empty{display:none}.wx .wx-status[data-error=true]{color:#ffb4a7}.wx-places{display:grid;gap:5px;max-height:230px;overflow:auto;list-style:none;padding:2px 3px 2px 2px;margin:6px -1px 10px}.wx-places button{width:100%;text-align:left;background:#091321;overflow-wrap:anywhere}.wx-places button:hover{border-color:var(--accent)}.wx #wx-gps{margin-top:5px;background:#091321}.wx #wx-summary{margin:0 0 8px;font-size:14px}.wx-temps{display:flex;flex-wrap:wrap;gap:5px 16px;background:#091321;border-radius:11px;padding:10px 12px;color:var(--muted);font-size:14px}.wx-temps strong{font-size:21px;color:var(--text)}.wx-direction{border:0;padding:0;margin:13px 0 0;min-width:0}.wx-dir-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px;margin:5px 0}.wx-dir-grid button{padding:5px 3px;width:100%;background:#091321;font-variant-numeric:tabular-nums}.wx #wx-range{margin-top:2px}.wx-foot{border-top:1px solid var(--line);margin-top:7px;padding-top:5px}.wx button.wx-link{border:0;text-decoration:underline;text-underline-offset:3px;color:var(--accent);padding-left:0}.wx button:disabled{opacity:.55;cursor:not-allowed}.wind-unknown{display:block;width:100%;margin-top:5px;min-height:44px;padding:4px 2px;font-size:12px}.wind-unknown[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}.big.is-range{font-size:clamp(29px,7vw,50px)}#result [hidden]{display:none!important}@media(max-width:530px){.wx-dir-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.wx [hidden]{display:none!important}.wx h2{margin:0 0 12px;font-size:19px}.wx-tabs,.wx-quick{display:flex;flex-wrap:wrap;gap:8px}.wx button{min-height:44px;padding:8px 11px;color:var(--text);font-size:14px}.wx-tabs button{flex:1 1 124px;font-weight:700;background:#091321}.wx button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#091321}.wx #wx-controls{margin-top:14px}.wx-block{padding:12px 0;border-top:1px solid var(--line)}.wx-step{font-size:14px;font-weight:700;color:var(--text)}.wx form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end;margin:6px 0}.wx input:not([type=hidden]){min-height:44px;font-size:16px}.wx-quick{margin:7px 0}.wx-quick button{flex:1 1 90px;background:#091321}.wx-location{display:flex;justify-content:space-between;align-items:center;gap:10px}.wx-location button{flex:none}.wx-location strong{overflow-wrap:anywhere;font-weight:650}.wx .wx-hint,.wx .wx-status{font-size:13px}.wx .wx-status:empty{display:none}.wx .wx-status[data-error=true]{color:#ffb4a7}.wx-places{display:grid;gap:5px;max-height:230px;overflow:auto;list-style:none;padding:2px 3px 2px 2px;margin:6px -1px 10px}.wx-places button{width:100%;text-align:left;background:#091321;overflow-wrap:anywhere}.wx-places button:hover{border-color:var(--accent)}.wx #wx-gps{margin-top:5px;background:#091321}.wx #wx-summary{margin:0 0 8px;font-size:14px}.wx-temps{display:flex;flex-wrap:wrap;gap:5px 16px;background:#091321;border-radius:11px;padding:10px 12px;color:var(--muted);font-size:14px}.wx-temps strong{font-size:21px;color:var(--text)}.wx-foot{border-top:1px solid var(--line);margin-top:7px;padding-top:5px}.wx button.wx-link{border:0;text-decoration:underline;text-underline-offset:3px;color:var(--accent);padding-left:0}.wx button:disabled{opacity:.55;cursor:not-allowed}.wind-unknown{display:block;width:100%;margin-top:5px;min-height:44px;padding:4px 2px;font-size:12px}.wind-unknown[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}.big.is-range{font-size:clamp(29px,7vw,50px)}#result [hidden]{display:none!important}@media(max-width:530px){}
 </style></head><body><main><div class="top"><a href="/">← DAVHAB</a><button id="reset">Obnovit hodnoty</button></div><h1><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14.5V5a3 3 0 0 1 6 0v9.5a5 5 0 1 1-6 0zM12 8v9"/><circle cx="12" cy="18" r="1.5"/></svg>CykloTermo</h1><p>Zjistěte, jak rychlost jízdy, venkovní teplota, rychlost a směr větru ovlivňují pocitovou teplotu při jízdě na kole.</p>
 
 <section class="wx" aria-labelledby="wx-title">
@@ -41,19 +41,6 @@
       <p id="wx-summary"></p>
       <div id="wx-temps" class="wx-temps" aria-live="polite"></div>
       <p class="wx-hint" id="wx-assumption"></p>
-      <fieldset class="wx-direction">
-        <legend class="wx-step">Směr odjezdu (nepovinné)</legend>
-        <input type="hidden" id="wx-bearing" value="">
-        <div id="wx-directions" class="wx-dir-grid"><button type="button" data-bearing="0" aria-pressed="false" aria-label="Sever"><span aria-hidden="true">↑ S</span></button>
-<button type="button" data-bearing="45" aria-pressed="false" aria-label="Severovýchod"><span aria-hidden="true">↗ SV</span></button>
-<button type="button" data-bearing="90" aria-pressed="false" aria-label="Východ"><span aria-hidden="true">→ V</span></button>
-<button type="button" data-bearing="135" aria-pressed="false" aria-label="Jihovýchod"><span aria-hidden="true">↘ JV</span></button>
-<button type="button" data-bearing="180" aria-pressed="false" aria-label="Jih"><span aria-hidden="true">↓ J</span></button>
-<button type="button" data-bearing="225" aria-pressed="false" aria-label="Jihozápad"><span aria-hidden="true">↙ JZ</span></button>
-<button type="button" data-bearing="270" aria-pressed="false" aria-label="Západ"><span aria-hidden="true">← Z</span></button>
-<button type="button" data-bearing="315" aria-pressed="false" aria-label="Severozápad"><span aria-hidden="true">↖ SZ</span></button></div>
-        <button type="button" id="wx-range" aria-pressed="true">Bez směru odjezdu</button>
-      </fieldset>
     </div>
     <div class="wx-foot">
       <button type="button" id="wx-manual" class="wx-link">Zpět k ručnímu zadání</button>
@@ -101,7 +88,6 @@ calc();</script><script>
   const wx = name => $('wx-' + name);
   const fields = ['temperature_2m','wind_speed_10m','wind_direction_10m'];
   const names = ['S','SV','V','JV','J','JZ','Z','SZ'];
-  const points = [315,0,45,270,90,225,180,135];
   const HOUR = 3600000, LIMIT = 6 * 24 * HOUR;
   // The geocoder may return two indistinguishable Březina entries in Brno-venkov.
   const placesWithLocalNames=[
@@ -139,10 +125,7 @@ calc();</script><script>
   }
   let mode='', record=null, place=savedPlace(), ticket=0, pending=false;
   let searchTicket=0, searchTimer, departureTimer;
-  const dirButtons=[...wx('directions').querySelectorAll('button[data-bearing]')];
   const norm = n => ((n % 360) + 360) % 360;
-  const relative = (from, heading) => norm(from - heading);
-  const angle = n => Math.min(n, 360-n);
   const feels = (t,s,w,a) => t <= 10 ? chill(t,airflow(s,w,a)) : t;
   const temp = t => fmt(t) + ' °C';
   const dateInput = ms => {
@@ -156,12 +139,6 @@ calc();</script><script>
     wx('status').dataset.error=String(error);
     wx('retry').hidden=!retry;
   };
-  function chooseBearing(value) {
-    wx('bearing').value=value;
-    wx('range').setAttribute('aria-pressed',String(value===''));
-    for(const b of dirButtons) b.setAttribute('aria-pressed',String(b.dataset.bearing===value));
-    renderWeather();
-  }
   function showEditor(open) {
     wx('loc-editor').hidden=!open;
     wx('location').hidden=!place;
@@ -177,15 +154,7 @@ calc();</script><script>
     wx('pick').replaceChildren();
     wx('search-status').textContent='';
   }
-  function restoreManualAngle() {
-    // When leaving the exact bearing mode, snap to the closest existing manual direction.
-    if (!record || wx('bearing').value==='' || !Number.isFinite(record.from)) return;
-    const rel=relative(record.from,Number(wx('bearing').value));
-    const closest=norm(Math.round(rel/45)*45);
-    setWindAngle(angle(closest),windButtons[points.indexOf(closest)]);
-  }
-  function forgetWeather(keepManualAngle=true) {
-    if (keepManualAngle) restoreManualAngle();
+  function forgetWeather() {
     record=null;
     wx('data').hidden=true;
     calc();
@@ -220,15 +189,14 @@ calc();</script><script>
     status();
     if(place) requestWeather();
   }
-  function closeWeather(reset=false,keepManualAngle=true) {
+  function closeWeather(reset=false) {
     cancel();cancelSearch();
-    forgetWeather(keepManualAngle);
+    forgetWeather();
     mode='';
     if(reset) {
       place=savedPlace();
       wx('query').value='';
       wx('departure').value='';
-      chooseBearing('');
     }
     wx('now').setAttribute('aria-pressed','false');
     wx('plan').setAttribute('aria-pressed','false');
@@ -269,13 +237,7 @@ calc();</script><script>
   }
   function renderWeather() {
     if(!record) return;
-    const heading=wx('bearing').value;
-    const s=Number($('s').value), {t,w,from}=record;
-    const hasDirection=Number.isFinite(from), precise=heading!==''&&(hasDirection||w===0);
-    const rel=precise&&w!==0?relative(from,Number(heading)):0;
-    const closest=norm(Math.round(rel/45)*45);
-    const useAngle=precise&&w!==0;
-    setWindAngle(useAngle?angle(rel):'',useAngle?windButtons[points.indexOf(closest)]:null);
+    const s=Number($('s').value), {t,w}=record;
     calc();
     if($('s').value===''||!Number.isFinite(s)||s<0||s>70){
       wx('temps').textContent='Zadej rychlost jízdy 0 až 70 km/h.';
@@ -291,18 +253,14 @@ calc();</script><script>
     if(t>10) {
       add('Venkovní teplota: ',temp(t));
       wx('assumption').textContent='Nad +10 °C tento model pocitovou teplotu nepočítá.';
-    } else if(!precise || w===0 || s===0) {
+    } else {
       const low=feels(t,s,w,0), high=feels(t,s,w,180);
       if(fmt(low)===fmt(high)) add('Pocitová teplota: ',temp(low));
       else {
         add('Proti větru: ',temp(low));
         add('S větrem v zádech: ',temp(high));
       }
-      wx('assumption').textContent=w===0?'Bezvětří. Na směru nezáleží.':s===0?'Při nulové rychlosti jízdy na směru nezáleží.':!hasDirection?'Zdroj neuvádí směr větru.':'Volitelně vyber směr odjezdu pro odhad cesty tam i zpět.';
-    } else {
-      add('Cesta tam: ',temp(feels(t,s,w,angle(rel))));
-      add('Cesta zpět: ',temp(feels(t,s,w,180-angle(rel))));
-      wx('assumption').textContent='Cesta zpět je odhad pro opačný směr při stejném počasí a ve stejném místě.';
+      wx('assumption').textContent=w===0?'Bezvětří.':s===0?'Odhad bez jízdy.':'';
     }
   }
 
@@ -329,7 +287,8 @@ calc();</script><script>
         status('Načtené počasí je mimo rozsah výpočtu: '+temp(t)+', vítr '+fmt(w)+' km/h. Původní hodnoty jsem nechal beze změny.',true);
         return;
       }
-      record={t,w,from};
+      record={t,w};
+      setWindAngle('');
       for(const [key,val] of [['t',t],['w',w]]) {
         $(key).value=String(val); $(key+'R').value=String(val);
       }
@@ -454,8 +413,6 @@ calc();</script><script>
   wx('plan').addEventListener('click',()=>setMode('plan'));
   wx('manual').addEventListener('click',()=>closeWeather());
   wx('retry').addEventListener('click',requestWeather);
-  wx('range').addEventListener('click',()=>chooseBearing(''));
-  for(const b of dirButtons) b.addEventListener('click',()=>chooseBearing(b.dataset.bearing===wx('bearing').value?'':b.dataset.bearing));
   for(const id of ['s','sR']) $(id).addEventListener('input',renderWeather);
   for(const id of ['t','tR','w','wR']) $(id).addEventListener('input',()=>{
     if(record){forgetWeather();status('Hodnoty byly upraveny ručně.',false,!!place);}
@@ -463,13 +420,10 @@ calc();</script><script>
   });
   windButtons.forEach(b=>b.addEventListener('click',()=>{
     if(record||pending){
-      cancel();forgetWeather(false);
+      cancel();forgetWeather();
       status('Směr větru byl nastaven ručně.',false,!!place);
     }
   }));
-  $('wind-unknown').addEventListener('click',()=>{
-    if(record) chooseBearing('');
-  });
-  $('reset').addEventListener('click',()=>closeWeather(true,false));
+  $('reset').addEventListener('click',()=>closeWeather(true));
 })();
 </script></body></html>
