@@ -1,43 +1,64 @@
 <!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>CykloTermo | DAVHAB</title><link rel="icon" href="/favicon.svg"><style>:root{color-scheme:dark;--bg:#091321;--panel:#16253a;--text:#edf4fa;--muted:#a9bbce;--accent:#76d9c4;--line:#2b4057}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#1b3851 0%,transparent 55%),var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif;min-height:100vh}main{max-width:680px;margin:auto;padding:24px 20px 40px}a{color:var(--accent)}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:24px}.top a{text-decoration:none;font-weight:700;letter-spacing:.1em;font-size:13px}h1{font-size:clamp(28px,5vw,38px);letter-spacing:-.04em;margin:0;display:flex;align-items:center;gap:12px}h1 svg{color:var(--accent);flex:none}p{margin:6px 0;color:var(--muted)}section{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px;margin:16px 0}.grid{display:grid;gap:14px}.grid label{display:grid;grid-template-columns:1fr 108px;align-items:center;gap:7px 14px}.grid input[type=range]{grid-column:1/-1}label{display:grid;gap:6px;color:var(--muted);font-size:14px}input,select,button{font:inherit;color:var(--text);background:#091321;border:1px solid #3a5068;border-radius:9px;padding:8px 10px;width:100%;min-width:0}input[type=number]{text-align:right;font-weight:650;font-variant-numeric:tabular-nums}input[type=range]{padding:0;border:0;accent-color:var(--accent);height:22px;cursor:pointer}button{cursor:pointer;width:auto;color:var(--muted);font-size:13px;background:transparent}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}#result{background:#111e30}.result{text-align:center}.result p{font-size:14px}.big{font-size:clamp(36px,7.5vw,57px);font-weight:780;line-height:1.15;letter-spacing:-.045em;font-variant-numeric:tabular-nums}.kind{font-size:20px;font-weight:700}.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}.metrics div{padding:13px;background:#091321;border-radius:11px}.metrics small{display:block;color:var(--muted);font-size:12px}.metrics strong{font-size:21px;font-variant-numeric:tabular-nums}.bar{height:20px;border-radius:10px;position:relative;margin:24px 4px 8px}.bar i{position:absolute;top:-5px;height:30px;width:3px;border-radius:2px;background:white;box-shadow:0 0 3px black;transform:translateX(-50%)}.ticks{position:relative;height:18px;margin:0 4px;color:var(--muted);font-size:11px}.ticks span{position:absolute;transform:translateX(-50%)}.ticks span:first-child{left:0;transform:none}.ticks span:nth-child(2){left:28.5714%}.ticks span:nth-child(3){left:57.1429%}.ticks span:nth-child(4){left:85.7143%}.ticks span:last-child{right:0;transform:none}h3{border-top:1px solid var(--line);padding-top:16px;margin:20px 0 6px;font-size:16px;display:flex;align-items:center;gap:9px}h3 svg{color:var(--accent);flex:none}.note{font-size:13px}footer{color:var(--muted);font-size:12px;margin-top:22px;border-top:1px solid var(--line);padding-top:14px}#error{color:#ffb4a7}@media(max-width:420px){main{padding:16px 12px 28px}section{padding:16px}.grid label{grid-template-columns:1fr 88px}.metrics div{padding:10px}.metrics strong{font-size:18px}}.wind-picker{border:0;padding:0;margin:18px 0 0;min-width:0}.wind-picker legend{padding:0;margin-bottom:10px;color:var(--muted);font-size:14px}.wind-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.wind-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:76px;padding:8px 4px;background:#091321;color:var(--text);font-size:12px;line-height:1.2;text-align:center;border:1px solid #3a5068;border-radius:11px;width:100%}.wind-arrow{font-size:29px;line-height:1;color:var(--muted)}.wind-btn:hover{border-color:var(--accent)}.wind-btn[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#091321;font-weight:700}.wind-btn[aria-pressed=true] .wind-arrow{color:#091321}.wind-center{display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--accent);gap:1px}.wind-center small{font-size:10px;color:var(--muted);text-align:center}.ride-arrow{font-size:22px;line-height:1}@media(max-width:420px){.wind-grid{gap:5px}.wind-btn{font-size:11px;min-height:72px}.wind-arrow{font-size:25px}}.wind-center svg{display:block;width:42px;height:82px;max-width:100%}.settings{display:grid;grid-template-columns:minmax(0,1fr) 144px;gap:24px;align-items:center}.settings .grid{min-width:0;gap:9px}.settings .grid label{grid-template-columns:minmax(0,1fr) 84px;gap:3px 10px}.settings input[type=number]{padding:5px 8px}.wind-picker{margin:0;width:144px;justify-self:center}.wind-picker legend{width:100%;text-align:center;margin-bottom:7px}.wind-grid{gap:4px}.wind-btn{height:44px;min-height:44px;padding:0;border-radius:8px}.wind-arrow{font-size:25px}.wind-center svg{width:23px;height:44px}@media(max-width:470px){.settings{grid-template-columns:1fr;gap:16px}.wind-picker{width:144px}.settings .grid label{grid-template-columns:minmax(0,1fr) 84px}}.settings .grid label{grid-template-columns:minmax(0,128px) minmax(42px,1fr) 62px;gap:7px;align-items:center}.settings .grid input[type=range]{grid-column:auto;width:100%;margin:0}.settings .grid input[type=number]{padding:5px 6px}.settings .grid label span{line-height:1.2}@media(max-width:470px){.settings .grid label{grid-template-columns:minmax(0,116px) minmax(42px,1fr) 60px;gap:6px}}.settings .grid input[type=number]{height:44px}.settings .grid{gap:4px}.visually-hidden{position:absolute;width:1px!important;height:1px;margin:-1px!important;padding:0!important;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}.settings .wind-picker{padding:0;margin:0;min-width:0;align-self:center}.settings .wind-grid{grid-template-rows:repeat(3,44px);gap:4px}.settings .grid{grid-template-rows:repeat(3,44px);gap:4px;align-self:center}.settings .grid label{height:44px}.settings .wind-center{height:44px}.method{border:1px solid var(--line);border-radius:14px;background:#111e30;margin:16px 0;color:var(--muted);font-size:14px}.method summary{cursor:pointer;padding:14px 16px;color:var(--text);font-weight:650}.method summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:10px}.method-body{padding:0 16px 16px}.method h4{color:var(--text);font-size:14px;margin:17px 0 6px}.method p{margin:7px 0}.formula{padding:10px 12px;background:#091321;border-radius:8px;color:var(--text);overflow-wrap:anywhere;font-size:14px;font-variant-numeric:tabular-nums}.method a{overflow-wrap:anywhere}.warm-note{font-size:14px;color:var(--muted);margin:12px auto 0;max-width:440px}.warm-note[hidden]{display:none}
-.wx [hidden]{display:none!important}.wx h2{margin:0 0 12px;font-size:19px}.wx-tabs,.wx-actions{display:flex;flex-wrap:wrap;gap:8px}.wx-tabs button,.wx-actions button,.wx form button{min-height:44px;padding:8px 12px;color:var(--text);font-size:14px}.wx-tabs button{flex:1 1 124px;font-weight:700;background:#091321}.wx-tabs button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#091321}.wx #wx-controls{margin-top:14px}.wx form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end;margin:12px 0}.wx input,.wx select{min-height:44px;font-size:16px}.wx-actions,.wx-row,.wx-temps{margin-top:10px}.wx #wx-load:not(:disabled){background:var(--accent);color:#091321;font-weight:700}.wx button:disabled{opacity:.55;cursor:not-allowed}.wx-hint,.wx-status{font-size:13px}.wx-status:empty{display:none}.wx-status[data-error=true]{color:#ffb4a7}.wx #wx-data{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}.wx #wx-summary{margin:0 0 10px}.wx #wx-bearing{width:100%}.wx-temps{background:#091321;border-radius:11px;padding:12px}.wx-temps strong{font-size:20px;color:var(--text)}#result.wx-suppressed{display:none}
+
+.wx [hidden]{display:none!important}.wx h2{margin:0 0 12px;font-size:19px}.wx-tabs,.wx-quick{display:flex;flex-wrap:wrap;gap:8px}.wx button{min-height:44px;padding:8px 11px;color:var(--text);font-size:14px}.wx-tabs button{flex:1 1 124px;font-weight:700;background:#091321}.wx button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#091321}.wx #wx-controls{margin-top:14px}.wx-block{padding:12px 0;border-top:1px solid var(--line)}.wx-step{font-size:14px;font-weight:700;color:var(--text)}.wx form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end;margin:6px 0}.wx input:not([type=hidden]){min-height:44px;font-size:16px}.wx-quick{margin:7px 0}.wx-quick button{flex:1 1 90px;background:#091321}.wx-location{display:flex;justify-content:space-between;align-items:center;gap:10px}.wx-location button{flex:none}.wx-location strong{overflow-wrap:anywhere;font-weight:650}.wx .wx-hint,.wx .wx-status{font-size:13px}.wx .wx-status:empty{display:none}.wx .wx-status[data-error=true]{color:#ffb4a7}.wx-places{display:grid;gap:5px;max-height:230px;overflow:auto;list-style:none;padding:2px 3px 2px 2px;margin:6px -1px 10px}.wx-places button{width:100%;text-align:left;background:#091321;overflow-wrap:anywhere}.wx-places button:hover{border-color:var(--accent)}.wx #wx-gps{margin-top:5px;background:#091321}.wx #wx-summary{margin:0 0 8px;font-size:14px}.wx-temps{display:flex;flex-wrap:wrap;gap:5px 16px;background:#091321;border-radius:11px;padding:10px 12px;color:var(--muted);font-size:14px}.wx-temps strong{font-size:21px;color:var(--text)}.wx-direction{border:0;padding:0;margin:13px 0 0;min-width:0}.wx-dir-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px;margin:5px 0}.wx-dir-grid button{padding:5px 3px;width:100%;background:#091321;font-variant-numeric:tabular-nums}.wx #wx-range{margin-top:2px}.wx-foot{border-top:1px solid var(--line);margin-top:7px;padding-top:5px}.wx button.wx-link{border:0;text-decoration:underline;text-underline-offset:3px;color:var(--accent);padding-left:0}.wx button:disabled{opacity:.55;cursor:not-allowed}#result.wx-suppressed{display:none}@media(max-width:530px){.wx-dir-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 </style></head><body><main><div class="top"><a href="/">← DAVHAB</a><button id="reset">Obnovit hodnoty</button></div><h1><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14.5V5a3 3 0 0 1 6 0v9.5a5 5 0 1 1-6 0zM12 8v9"/><circle cx="12" cy="18" r="1.5"/></svg>CykloTermo</h1><p>Zjistěte, jak rychlost jízdy, venkovní teplota, rychlost a směr větru ovlivňují pocitovou teplotu při jízdě na kole.</p>
+
 <section class="wx" aria-labelledby="wx-title">
   <h2 id="wx-title">Počasí před jízdou</h2>
   <div class="wx-tabs" role="group" aria-label="Režim počasí">
-    <button type="button" id="wx-now" aria-pressed="false">Jedu teď</button>
-    <button type="button" id="wx-plan" aria-pressed="false">Plánuji jízdu</button>
+    <button type="button" id="wx-now" aria-pressed="false" aria-controls="wx-controls">Jedu teď</button>
+    <button type="button" id="wx-plan" aria-pressed="false" aria-controls="wx-controls">Plánuji jízdu</button>
   </div>
   <div id="wx-controls" hidden>
-    <label id="wx-departure-label" hidden>Odjezd <span class="wx-hint">Místní čas zařízení, až 6 dní dopředu</span>
-      <input id="wx-departure" type="datetime-local">
-    </label>
-    <form id="wx-search-form" role="search" aria-label="Místo odjezdu">
-      <label>Místo odjezdu <input id="wx-query" type="search" placeholder="Např. Březina nebo Brno" minlength="2" maxlength="80" autocomplete="off"></label>
-      <button type="submit">Najít místo</button>
-    </form>
-    <div id="wx-pick" class="wx-row" hidden>
-      <label>Výsledky hledání <select id="wx-place" required></select></label>
+    <div id="wx-departure-label" class="wx-block" hidden>
+      <label for="wx-departure" class="wx-step">Čas odjezdu</label>
+      <div class="wx-quick" role="group" aria-label="Rychlá volba času odjezdu">
+        <button type="button" id="wx-plus-hour">Za hodinu</button>
+        <button type="button" id="wx-tomorrow">Zítra v 7:00</button>
+      </div>
+      <input id="wx-departure" type="datetime-local" aria-describedby="wx-time-note">
+      <p class="wx-hint" id="wx-time-note">Místní čas zařízení · až 6 dní dopředu</p>
     </div>
-    <div class="wx-actions">
-      <button type="button" id="wx-load" disabled>Načíst počasí</button>
+    <div id="wx-location" class="wx-block wx-location" hidden>
+      <div><div class="wx-step">Místo odjezdu</div><strong id="wx-place-current"></strong></div>
+      <button type="button" id="wx-change-place" aria-controls="wx-loc-editor" aria-expanded="false">Změnit místo</button>
+    </div>
+    <div id="wx-loc-editor" class="wx-block">
+      <label for="wx-query" class="wx-step">Najdi místo odjezdu</label>
+      <form id="wx-search-form" role="search" aria-label="Vyhledat místo">
+        <input id="wx-query" type="search" aria-describedby="wx-privacy" placeholder="Např. Březina u Tišnova" minlength="2" maxlength="80" autocomplete="off" enterkeyhint="search">
+        <button type="submit">Hledat</button>
+      </form>
+      <p id="wx-search-status" class="wx-hint wx-status" role="status"></p>
+      <ul id="wx-pick" class="wx-places" aria-label="Nalezená místa" tabindex="0" hidden></ul>
       <button type="button" id="wx-gps">Použít moji polohu</button>
-      <button type="button" id="wx-manual">Zpět k ručnímu zadání</button>
+      <p class="wx-hint" id="wx-privacy">Název místa nebo přibližné souřadnice z telefonu se posílají do Open-Meteo. Poloha telefonu se neukládá. Místo vybrané ze seznamu si tento prohlížeč zapamatuje.</p>
+      <button type="button" id="wx-forget" class="wx-link" hidden>Zapomenout vybrané místo</button>
     </div>
-    <p class="wx-hint">Hledaný název nebo přibližné souřadnice se odešlou službě Open-Meteo. Polohu používáme jen po stisknutí tlačítka. CykloTermo ji neukládá.</p>
     <p id="wx-status" class="wx-status" role="status" aria-live="polite"></p>
-    <div id="wx-data" hidden>
+    <button type="button" id="wx-retry" hidden>Zkusit načíst znovu</button>
+    <div id="wx-data" class="wx-block" hidden>
       <p id="wx-summary"></p>
-      <label>Směr při odjezdu <select id="wx-bearing">
-        <option value="">Nevím, ukaž rozpětí</option>
-        <option value="0">↑ Sever</option><option value="45">↗ Severovýchod</option>
-        <option value="90">→ Východ</option><option value="135">↘ Jihovýchod</option>
-        <option value="180">↓ Jih</option><option value="225">↙ Jihozápad</option>
-        <option value="270">← Západ</option><option value="315">↖ Severozápad</option>
-      </select></label>
       <div id="wx-temps" class="wx-temps" aria-live="polite"></div>
       <p class="wx-hint" id="wx-assumption"></p>
+      <fieldset class="wx-direction">
+        <legend class="wx-step">Kam při odjezdu míříš?</legend>
+        <input type="hidden" id="wx-bearing" value="">
+        <div id="wx-directions" class="wx-dir-grid"><button type="button" data-bearing="0" aria-pressed="false" aria-label="Sever"><span aria-hidden="true">↑ S</span></button>
+<button type="button" data-bearing="45" aria-pressed="false" aria-label="Severovýchod"><span aria-hidden="true">↗ SV</span></button>
+<button type="button" data-bearing="90" aria-pressed="false" aria-label="Východ"><span aria-hidden="true">→ V</span></button>
+<button type="button" data-bearing="135" aria-pressed="false" aria-label="Jihovýchod"><span aria-hidden="true">↘ JV</span></button>
+<button type="button" data-bearing="180" aria-pressed="false" aria-label="Jih"><span aria-hidden="true">↓ J</span></button>
+<button type="button" data-bearing="225" aria-pressed="false" aria-label="Jihozápad"><span aria-hidden="true">↙ JZ</span></button>
+<button type="button" data-bearing="270" aria-pressed="false" aria-label="Západ"><span aria-hidden="true">← Z</span></button>
+<button type="button" data-bearing="315" aria-pressed="false" aria-label="Severozápad"><span aria-hidden="true">↖ SZ</span></button></div>
+        <button type="button" id="wx-range" aria-pressed="true">Bez určení směru</button>
+      </fieldset>
     </div>
-    <p class="wx-hint">Zdroj počasí: <a href="https://open-meteo.com/">Open-Meteo</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). CykloTermo z těchto dat počítá vlastní odhad.</p>
+    <div class="wx-foot">
+      <button type="button" id="wx-manual" class="wx-link">Zpět k ručnímu zadání</button>
+      <p class="wx-hint">Data: <a href="https://open-meteo.com/">Open-Meteo</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), místa: <a href="https://www.geonames.org/">GeoNames</a>. Odhad počítá CykloTermo.</p>
+    </div>
   </div>
 </section><section class="settings"><div class="grid"><label><span>Teplota (°C)</span><input id="tR" type="range" min="-20" max="30" step="0.1" value="0" aria-label="Teplota (°C) – posuvník"><input id="t" type="number" min="-20" max="30" step="any" value="0"></label><label><span>Rychlost jízdy (km/h)</span><input id="sR" type="range" min="0" max="70" value="21" aria-label="Rychlost jízdy (km/h) – posuvník"><input id="s" type="number" min="0" max="70" step="any" value="21"></label><label><span>Rychlost větru (km/h)</span><input id="wR" type="range" min="0" max="60" step="0.1" value="10" aria-label="Rychlost větru (km/h) – posuvník"><input id="w" type="number" min="0" max="60" step="any" value="10"></label></div><fieldset class="wind-picker"><legend class="visually-hidden">Směr větru</legend><input type="hidden" id="a" value="0"><div class="wind-grid"><button type="button" class="wind-btn" data-angle="45" aria-label="Šikmo zepředu zleva" aria-pressed="false"><span class="wind-arrow" aria-hidden="true">↘</span></button><button type="button" class="wind-btn" data-angle="0" aria-label="Protivítr" aria-pressed="true"><span class="wind-arrow" aria-hidden="true">↓</span></button><button type="button" class="wind-btn" data-angle="45" aria-label="Šikmo zepředu zprava" aria-pressed="false"><span class="wind-arrow" aria-hidden="true">↙</span></button><button type="button" class="wind-btn" data-angle="90" aria-label="Boční vítr zleva" aria-pressed="false"><span class="wind-arrow" aria-hidden="true">→</span></button><div class="wind-center" aria-hidden="true"><svg viewBox="0 0 42 82" width="42" height="82" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="17" y="3" width="8" height="23" rx="4"/><rect x="17" y="56" width="8" height="23" rx="4"/><path d="M21 26v30M7 29h28M7 29v6m28-6v6M21 35l-9 14 9 12 9-12z"/><rect x="15" y="43" width="12" height="16" rx="5" fill="#16253a"/></svg></div><button type="button" class="wind-btn" data-angle="90" aria-label="Boční vítr zprava" aria-pressed="false"><span class="wind-arrow" aria-hidden="true">←</span></button><button type="button" class="wind-btn" data-angle="135" aria-label="Šikmo zezadu zleva" aria-pressed="false"><span class="wind-arrow" aria-hidden="true">↗</span></button><button type="button" class="wind-btn" data-angle="180" aria-label="Vítr v zádech" aria-pressed="false"><span class="wind-arrow" aria-hidden="true">↑</span></button><button type="button" class="wind-btn" data-angle="135" aria-label="Šikmo zezadu zprava" aria-pressed="false"><span class="wind-arrow" aria-hidden="true">↖</span></button></div></fieldset></section><p id="error" role="alert" hidden>Zadej teplotu −20 až +30 °C a rychlosti v povoleném rozsahu.</p><section id="result" aria-live="polite"><div class="result"><p id="label"></p><div id="big" class="big"></div><div id="kind" class="kind"></div><p id="warm-note" class="warm-note" hidden>Při venkovní teplotě nad +10 °C se pocitová teplota tímto modelem již nevypočítává.</p></div><div class="bar" style="background:linear-gradient(to right,#9847aa 0% 28.57%,#535ac0 28.57% 42.86%,#3976c9 42.86% 57.14%,#529fc4 57.14% 64.29%,#529f9b 64.29% 78.57%,#40956b 78.57% 85.71%,#df963b 85.71% 92.86%,#c94e32 92.86% 100%)"><i id="pointer"></i></div><div class="ticks"><span>−40°</span><span>−20°</span><span>0°</span><span>20°</span><span>30°</span></div><div class="metrics"><div><small>Rychlost vzduchu kolem cyklisty</small><strong id="air"></strong></div><div><small>Pokles pocitové teploty</small><strong id="drop"></strong></div><div><small>Pocitová teplota bez jízdy</small><strong id="rest"></strong></div><div><small>Pocitová teplota při jízdě bez větru</small><strong id="still"></strong></div></div></section><details class="method"><summary>Metodika výpočtu a odborné zdroje</summary><div class="method-body"><h4>Vědecký základ</h4><p>CykloTermo vychází z kanadského modelu Wind Chill (ochlazování větrem), zavedeného v Severní Americe v roce 2001. Model odhaduje ochlazování nezakryté pokožky, nikoli tepelný komfort celého těla.</p><h4>Přizpůsobení cyklistice</h4><p>Nejprve se vypočítá relativní rychlost proudění vzduchu kolem cyklisty:</p><div class="formula">v = √(s² + w² + 2sw cos α)</div><p>s = rychlost jízdy, w = rychlost větru (obojí v kilometrech za hodinu), α = úhel směru větru (0° protivítr, 90° boční vítr, 180° vítr v zádech).</p><p>Pro proudění od 5 kilometrů za hodinu používá kalkulačka vztah:</p><div class="formula">T<sub>p</sub> = 13,12 + 0,6215T − 11,37v<sup>0,16</sup> + 0,3965Tv<sup>0,16</sup></div><p>Při pomalejším proudění používá vztah:</p><div class="formula">T<sub>p</sub> = T + (−1,59 + 0,1345T)v / 5</div><p>T = teplota vzduchu, T<sub>p</sub> = odhadovaná pocitová teplota (obojí ve stupních Celsia). Výsledek je omezen nejvýše na skutečnou teplotu vzduchu.</p><h4>Platnost a omezení</h4><p>Kanadská meteorologická metodika používá index při teplotách nejvýše 0 °C a standardizované rychlosti větru měřené ve výšce 10 metrů. CykloTermo místo ní dosazuje relativní proudění kolem cyklisty a orientačně rozšiřuje výpočet až do +10 °C. Nad +10 °C zobrazuje pouze skutečnou teplotu.</p><p>Kalkulačka nezohledňuje sluneční záření, vlhkost, srážky, pocení, intenzitu šlapání ani tepelnou izolaci oděvu. Cyklistická adaptace nebyla samostatně vědecky validována; doporučení oblečení jsou orientační.</p><h4>Odborné zdroje</h4><p><a href="https://doi.org/10.1175/BAMS-86-10-1453" target="_blank" rel="noopener noreferrer">Osczevski, R. a Bluestein, M. (2005): The New Wind Chill Equivalent Temperature Chart</a> — Bulletin of the American Meteorological Society.</p><p><a href="https://www.climat.weather.gc.ca/glossary_e.html" target="_blank" rel="noopener noreferrer">Environment and Climate Change Canada — oficiální vzorce Wind Chill</a>.</p><p><a href="https://www.canada.ca/en/environment-climate-change/services/weather-health/wind-chill-cold-weather.html" target="_blank" rel="noopener noreferrer">Environment and Climate Change Canada — ochlazování větrem a chladné počasí</a>.</p></div></details><footer>DAVHAB · Orientační cyklistická kalkulačka</footer></main><script>const $=id=>document.getElementById(id),fmt=(x,n=1)=>x.toLocaleString('cs-CZ',{maximumFractionDigits:n,minimumFractionDigits:n});function bind(id,min,max){const e=$(id),r=$(id+'R');if(r){e.addEventListener('input',()=>{r.value=e.value;calc()});r.addEventListener('input',()=>{e.value=r.value;calc()})}else e.addEventListener('input',calc)}function show(ok){$('result').hidden=!ok;$('error').hidden=ok} const levels=[[25,'Horko','#c94e32','Lehké prodyšné oblečení, hydratace.'],[20,'Teplo','#df963b','Letní cyklistické oblečení.'],[15,'Příjemně','#40956b','Lehké oblečení podle intenzity.'],[5,'Mírně chladno','#529f9b','Lehké vrstvy a ochrana proti větru.'],[0,'Chladno','#529fc4','Dlouhé rukavice a větruodolná bunda.'],[-10,'Velmi chladno','#3976c9','Zimní tretry, teplé rukavice a zateplení.'],[-20,'Silný pocitový mráz','#535ac0','Ochrana obličeje a končetin, zvaž kratší jízdu.'],[-Infinity,'Extrémní pocitový mráz','#9847aa','Zvaž odložení venkovní jízdy.']];function chill(t,v){return v<5?Math.min(t,t+(-1.59+.1345*t)*v/5):Math.min(t,13.12+.6215*t-11.37*v**.16+.3965*t*v**.16)}function calc(){const t=Number($('t').value),s=Number($('s').value),w=Number($('w').value),a=Number($('a').value);const ok=['t','s','w'].every(k=>$(k).value!==''&&Number.isFinite(Number($(k).value)))&&t>=-20&&t<=30&&s>=0&&s<=70&&w>=0&&w<=60;show(ok);if(!ok)return;const air=Math.sqrt(Math.max(0,s*s+w*w+2*s*w*Math.cos(a*Math.PI/180))),r=t<=10?chill(t,air):t,l=levels.find(x=>r>=x[0]);$('label').textContent=t<=10?'Odhadovaná pocitová teplota':'Skutečná venkovní teplota';$('big').textContent=fmt(r)+' °C';$('big').style.color=l[2];$('kind').textContent=l[1];$('kind').style.color=l[2];$('warm-note').hidden=t<=10;$('pointer').style.left=(Math.max(-40,Math.min(30,r))+40)/70*100+'%';$('air').textContent=fmt(air)+' km/h';$('drop').textContent=t<=10?fmt(t-r)+' °C':'—';$('rest').textContent=t<=10?fmt(chill(t,w))+' °C':'—';$('still').textContent=t<=10?fmt(chill(t,s))+' °C':'—';}for(const id of ['t','s','w'])bind(id);const windButtons=[...document.querySelectorAll('.wind-btn')];function chooseWind(angle){$('a').value=String(angle);windButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.angle===String(angle))));calc()}windButtons.forEach(b=>b.addEventListener('click',()=>chooseWind(b.dataset.angle)));$('reset').onclick=()=>{for(const [id,v] of [['t',0],['s',21],['w',10]]){$(id).value=v;$(id+'R').value=v}chooseWind(0)};calc();</script><script>
 
@@ -57,7 +78,7 @@
     const local=normalized(x.name)==='brezina'&&placesWithLocalNames.find(p=>Math.hypot(p.lat-x.latitude,p.lon-x.longitude)<.025);
     return {
       lat:x.latitude,lon:x.longitude,
-      label:[local?local.name:x.name,x.admin3,x.admin2,x.admin1,x.country]
+      label:(local?[local.name,x.admin2]:[x.name,x.admin3,x.admin2,x.admin1,x.country])
         .filter((v,i,a)=>v&&a.indexOf(v)===i&&!(local&&normalized(v)==='brezina')).join(', ')
     };
   }
@@ -72,7 +93,18 @@
     for(const p of mapped)counts.set(p.label,(counts.get(p.label)??0)+1);
     return mapped.map(p=>counts.get(p.label)>1?{...p,label:p.label+' ('+p.lat.toFixed(5)+'°, '+p.lon.toFixed(5)+'°)'}:p);
   }
-  let mode = '', record = null, places = [], place = null, ticket = 0, pending = false;
+
+  const storageKey='cyklotermo.weather.place.v1';
+  function savedPlace() {
+    try {
+      const p=JSON.parse(localStorage.getItem(storageKey));
+      return p&&typeof p.label==='string'&&p.label.length>0&&p.label.length<=400
+        && Number.isFinite(p.lat)&&Math.abs(p.lat)<=90&&Number.isFinite(p.lon)&&Math.abs(p.lon)<=180 ? p : null;
+    } catch { return null; }
+  }
+  let mode='', record=null, place=savedPlace(), ticket=0, pending=false;
+  let searchTicket=0, searchTimer, departureTimer;
+  const dirButtons=[...wx('directions').querySelectorAll('button[data-bearing]')];
   const norm = n => ((n % 360) + 360) % 360;
   const relative = (from, heading) => norm(from - heading);
   const angle = n => Math.min(n, 360-n);
@@ -84,10 +116,33 @@
     return local.toISOString().slice(0,16);
   };
   const timeLabel = ms => new Intl.DateTimeFormat('cs-CZ',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'}).format(ms);
-  const status = (message='', error=false) => {
+
+  const status = (message='', error=false, retry=false) => {
     wx('status').textContent=message;
     wx('status').dataset.error=String(error);
+    wx('retry').hidden=!retry;
   };
+  function chooseBearing(value) {
+    wx('bearing').value=value;
+    wx('range').setAttribute('aria-pressed',String(value===''));
+    for(const b of dirButtons) b.setAttribute('aria-pressed',String(b.dataset.bearing===value));
+    renderWeather();
+  }
+  function showEditor(open) {
+    wx('loc-editor').hidden=!open;
+    wx('location').hidden=!place;
+    wx('place-current').textContent=place?.label??'';
+    wx('change-place').setAttribute('aria-expanded',String(open));
+    wx('change-place').textContent=open?'Zavřít výběr':'Změnit místo';
+    wx('forget').hidden=!savedPlace();
+  }
+  function cancelSearch() {
+    searchTicket++;
+    clearTimeout(searchTimer);
+    wx('pick').hidden=true;
+    wx('pick').replaceChildren();
+    wx('search-status').textContent='';
+  }
   function restoreManualAngle() {
     // When leaving the exact bearing mode, snap to the closest existing manual direction.
     if (!record || wx('bearing').value==='') return;
@@ -103,43 +158,46 @@
     $('result').classList.remove('wx-suppressed');
     calc();
   }
+
   function cancel() {
     ticket++;
+    clearTimeout(departureTimer);
     pending=false;
     wx('gps').disabled=false;
-    wx('load').disabled=!place;
+  }
+  function tomorrowAtSeven() {
+    const d=new Date(); d.setDate(d.getDate()+1); d.setHours(7,0,0,0);
+    return dateInput(d.getTime());
   }
   function setMode(next) {
-    if (mode===next) return;
-    cancel();
-    forgetWeather();
+    if(mode===next) { closeWeather(); return; }
+    cancel();cancelSearch();forgetWeather();
     mode=next;
     wx('now').setAttribute('aria-pressed',String(mode==='now'));
     wx('plan').setAttribute('aria-pressed',String(mode==='plan'));
-    wx('controls').hidden=!mode;
+    wx('controls').hidden=false;
     wx('departure-label').hidden=mode!=='plan';
-    if (mode==='plan') {
+    if(mode==='plan') {
       const now=Date.now();
       wx('departure').min=dateInput(now);
       wx('departure').max=dateInput(now+LIMIT);
-      if (!wx('departure').value) {
-        const tomorrow=new Date(now);
-        tomorrow.setDate(tomorrow.getDate()+1);
-        tomorrow.setHours(7,0,0,0);
-        wx('departure').value=dateInput(tomorrow.getTime());
-      }
+      if(!wx('departure').value || new Date(wx('departure').value).getTime()<now-60000)
+        wx('departure').value=tomorrowAtSeven();
     }
+    showEditor(!place);
     status();
+    if(place) requestWeather();
   }
-  function closeWeather(placeReset=false, keepManualAngle=true) {
-    mode='';
-    if (placeReset) {
-      place=null; places=[];
-      wx('query').value=''; wx('place').replaceChildren(); wx('pick').hidden=true;
-      wx('bearing').value=''; wx('departure').value='';
-    }
-    cancel();
+  function closeWeather(reset=false,keepManualAngle=true) {
+    cancel();cancelSearch();
     forgetWeather(keepManualAngle);
+    mode='';
+    if(reset) {
+      place=savedPlace();
+      wx('query').value='';
+      wx('departure').value='';
+      chooseBearing('');
+    }
     wx('now').setAttribute('aria-pressed','false');
     wx('plan').setAttribute('aria-pressed','false');
     wx('controls').hidden=true;
@@ -207,9 +265,9 @@
       calc();
     }
   }
+
   function lockWeather() {
     pending=true;
-    wx('load').disabled=true;
     wx('gps').disabled=true;
   }
   async function loadWeather(chosen, departure, run) {
@@ -239,108 +297,134 @@
       const when=departure!==null&&utc*1000!==departure
         ? timeLabel(departure)+' (data pro '+timeLabel(utc*1000)+')'
         : timeLabel(utc*1000);
-      wx('summary').textContent=chosen.label+' · '+kind+' · '+when+' · '+temp(t)+' · vítr '+fmt(w)+' km/h'+(w>0?' od '+names[Math.round(norm(from)/45)%8]:'');
+      wx('summary').textContent=kind+' · '+when+' · '+temp(t)+' · vítr '+fmt(w)+' km/h'+(w>0?' od '+names[Math.round(norm(from)/45)%8]:'');
       wx('data').hidden=false;
-      status('Teplota a rychlost větru jsou doplněné.');
+      status();
       renderWeather();
     } catch (e) {
-      if(run===ticket) status('Počasí se nepodařilo načíst. Zkus to později nebo použij ruční zadání.',true);
+      if(run===ticket) status('Počasí se nepodařilo načíst. Ruční zadání zůstává k dispozici.',true,true);
     } finally {
-      if(run===ticket){pending=false;wx('gps').disabled=false;wx('load').disabled=!place;}
+      if(run===ticket){pending=false;wx('gps').disabled=false;}
     }
   }
-  function selectedWeather() {
-    if(!mode||!place||pending) return;
+
+  function requestWeather() {
+    if(!mode||!place) return;
+    cancel();forgetWeather();
     const departure=departTime();
     if(departure===false) return;
     const run=++ticket;
-    lockWeather();forgetWeather();
+    lockWeather();
     status('Načítám počasí…');
     void loadWeather(place,departure,run);
   }
-  wx('search-form').addEventListener('submit',async e=>{
-    e.preventDefault();
-    const name=wx('query').value.trim();
-    if(name.length<2){status('Napiš alespoň dva znaky názvu místa.',true);return;}
-    cancel(); forgetWeather();
-    const run=++ticket;
-    place=null; places=[];
-    wx('load').disabled=true;
-    wx('pick').hidden=true;
-    wx('place').replaceChildren();
-    status('Hledám místo…');
+  function choosePlace(chosen,save,focus=false) {
+    place=chosen;
+    if(save) {try {localStorage.setItem(storageKey,JSON.stringify(chosen));} catch {}}
+    cancelSearch();
+    wx('query').value='';
+    showEditor(false);
+    if(focus) wx('change-place').focus();
+    requestWeather();
+  }
+  async function locate(name, autoChoose) {
+    if(!mode||name.length<2) return;
+    cancelSearch();
+    const run=searchTicket;
+    wx('search-status').textContent='Hledám místo…';
     try {
       const alias=placesWithLocalNames.find(p=>normalized(p.name)===normalized(name));
-      if(alias) places=[{...alias,label:alias.name+', Brno-venkov'}];
+      let found;
+      if(alias) found=[{lat:alias.lat,lon:alias.lon,label:alias.name+', Brno-venkov'}];
       else {
         const data=await json('https://geocoding-api.open-meteo.com/v1/search',{name,count:10,language:'cs',format:'json'});
-        if(run!==ticket) return;
-        places=uniqueResults(Array.isArray(data.results)?data.results:[]);
+        if(run!==searchTicket) return;
+        found=uniqueResults(Array.isArray(data.results)?data.results:[]);
       }
-      if(!places.length){status('Místo jsem nenašel. Zkus přesnější název.',true);return;}
-      if(places.length>1){
-        const placeholder=document.createElement('option');placeholder.value='';placeholder.textContent='Vyber místo';placeholder.disabled=true;placeholder.selected=true;
-        wx('place').appendChild(placeholder);
+      if(!found.length){wx('search-status').textContent='Místo nenalezeno. Zkus název bez okresu nebo PSČ.';return;}
+      if(autoChoose&&found.length===1){choosePlace(found[0],true,true);return;}
+      for(const p of found) {
+        const li=document.createElement('li'), button=document.createElement('button');
+        button.type='button';
+        button.textContent=p.label;
+        button.addEventListener('click',()=>choosePlace(p,true,true));
+        li.appendChild(button);wx('pick').appendChild(li);
       }
-      places.forEach((p,i)=>{
-        const o=document.createElement('option');o.value=String(i);o.textContent=p.label;
-        wx('place').appendChild(o);
-      });
-      if(places.length===1){place=places[0];wx('place').value='0';wx('load').disabled=false;}
       wx('pick').hidden=false;
-      status(places.length===1?'Místo nalezeno. Načti počasí.':'Vyber správné místo z výsledků.');
-    } catch(e) {if(run===ticket)status('Hledání místa se nepodařilo. Zkus to později.',true);}
-  });
-  wx('place').addEventListener('change',()=>{
-    cancel();forgetWeather();
-    place=wx('place').value===''?null:places[Number(wx('place').value)]??null;
-    wx('load').disabled=!place;
-    status(place?'Místo vybráno. Načti počasí.':'');
+      wx('search-status').textContent='Vyber místo. Počasí se načte hned.';
+    } catch(e){if(run===searchTicket)wx('search-status').textContent='Hledání místa se nepodařilo. Zkus to znovu nebo použij polohu.';}
+  }
+  wx('search-form').addEventListener('submit',e=>{
+    e.preventDefault();
+    const name=wx('query').value.trim();
+    if(name.length<2){wx('search-status').textContent='Napiš alespoň dva znaky.';return;}
+    void locate(name,true);
   });
   wx('query').addEventListener('input',()=>{
-    cancel(); forgetWeather();
-    place=null; places=[];
-    wx('load').disabled=true;wx('pick').hidden=true;
-    status();
+    cancelSearch();
+    const name=wx('query').value.trim();
+    if(name.length>=3) searchTimer=setTimeout(()=>void locate(name,false),380);
   });
-  wx('departure').addEventListener('change',()=>{
-    cancel();forgetWeather();
-    status(place?'Čas změněn. Načti novou předpověď.':'');
+  wx('change-place').addEventListener('click',()=>{
+    const open=wx('loc-editor').hidden;
+    if(!open) cancelSearch();
+    showEditor(open);
+    if(open) wx('query').focus();
+  });
+  wx('forget').addEventListener('click',()=>{
+    try {localStorage.removeItem(storageKey);} catch {}
+    cancel();cancelSearch();forgetWeather();
+    place=null;
+    showEditor(true);status();
+    wx('query').focus();
+  });
+  function departureChanged() {
+    if(mode!=='plan') return;
+    cancel();forgetWeather();status();
+    if(place) departureTimer=setTimeout(requestWeather,280);
+    else departTime();
+  }
+  wx('departure').addEventListener('change',departureChanged);
+  wx('plus-hour').addEventListener('click',()=>{
+    wx('departure').value=dateInput(Date.now()+HOUR);
+    departureChanged();
+  });
+  wx('tomorrow').addEventListener('click',()=>{
+    wx('departure').value=tomorrowAtSeven();
+    departureChanged();
   });
   wx('gps').addEventListener('click',()=>{
-    if(!mode||pending) return;
+    if(!mode) return;
     if(!navigator.geolocation){status('Poloha není k dispozici. Vyhledej místo ručně.',true);return;}
-    const departure=departTime();
-    if(departure===false) return;
+    if(departTime()===false) return;
+    cancel();cancelSearch();
     const run=++ticket;
     lockWeather();forgetWeather();
     status('Zjišťuji přibližnou polohu…');
     navigator.geolocation.getCurrentPosition(p=>{
       if(run!==ticket) return;
-      place={lat:p.coords.latitude.toFixed(2),lon:p.coords.longitude.toFixed(2),label:'Moje přibližná poloha'};
-      wx('pick').hidden=true;
-      status('Načítám počasí…');
-      void loadWeather(place,departure,run);
+      choosePlace({lat:p.coords.latitude.toFixed(2),lon:p.coords.longitude.toFixed(2),label:'Moje přibližná poloha'},false,true);
     },()=>{
       if(run!==ticket) return;
-      pending=false;wx('gps').disabled=false;wx('load').disabled=!place;
+      pending=false;wx('gps').disabled=false;
       status('Polohu se nepodařilo získat. Zkus vyhledat místo podle názvu.',true);
     },{enableHighAccuracy:false,timeout:10000,maximumAge:300000});
   });
   wx('now').addEventListener('click',()=>setMode('now'));
   wx('plan').addEventListener('click',()=>setMode('plan'));
   wx('manual').addEventListener('click',()=>closeWeather());
-  wx('load').addEventListener('click',selectedWeather);
-  wx('bearing').addEventListener('change',renderWeather);
+  wx('retry').addEventListener('click',requestWeather);
+  wx('range').addEventListener('click',()=>chooseBearing(''));
+  for(const b of dirButtons) b.addEventListener('click',()=>chooseBearing(b.dataset.bearing===wx('bearing').value?'':b.dataset.bearing));
   for(const id of ['s','sR']) $(id).addEventListener('input',renderWeather);
   for(const id of ['t','tR','w','wR']) $(id).addEventListener('input',()=>{
-    if(record){forgetWeather();status('Hodnoty byly upraveny ručně. Pro údaje z počasí je načti znovu.');}
+    if(record){forgetWeather();status('Hodnoty byly upraveny ručně.',false,!!place);}
     else if(pending){cancel();status('Načítání bylo zrušeno. Používají se ručně zadané hodnoty.');}
   });
   windButtons.forEach(b=>b.addEventListener('click',()=>{
     if(record||pending){
       cancel();forgetWeather(false);
-      status('Směr větru byl nastaven ručně. Pro údaje z počasí je načti znovu.');
+      status('Směr větru byl nastaven ručně.',false,!!place);
     }
   }));
   $('reset').addEventListener('click',()=>closeWeather(true,false));
