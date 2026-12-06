@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-05T22:43:50.675532+00:00",
+  "updated": "2026-12-06T07:46:03.240825+00:00",
   "articles": [
+    {
+      "title": "Tully Schweitzer clinches Tour of Bright GC and final stage with triumphant sprint atop Mount Buffalo",
+      "summary": "Eleven-rider sprint decides stage 3 mountain top win, with Schweitzer holding off Inez Cashman and Neve Parslow",
+      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/tully-schweitzer-clinches-tour-of-bright-gc-and-final-stage-with-triumphant-sprint-atop-mount-buffalo/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-06T07:23:18+00:00"
+    },
     {
       "title": "Tadej Pogačar’s season debut ‘should be UAE Tour’ confirms Mauro Gianetti",
       "summary": "If Paul Seixas ‘wants to join us, we would be very happy to welcome him’ says UAE Team Emirates-XRG team manager",
@@ -2891,15 +2900,6 @@
       "published": "2026-11-17T13:35:56+00:00"
     },
     {
-      "title": "Just seven weeks after launching, the new season-opening Canary Islands race has been called off",
-      "summary": "Organisers will work through next year to meet 'organisational, logistical, and safety conditions' to debut the event in 2028",
-      "url": "https://www.cyclingnews.com/pro-cycling/racing/just-seven-weeks-after-launching-the-new-season-opening-canary-islands-race-has-been-called-off/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-11-17T10:25:05+00:00"
-    },
-    {
       "title": "Proč měnit řetěz?",
       "summary": "Vytahaný řetěz výrazně rychleji opotřebovává kazetu a převodník a snižuje jejich životnost. Zatímco při včasné výměně řetězu může kazeta vydržet několik řetězů, při delším používání vytahaného řetězu může být nutné násle",
       "url": "https://kolemskolem.cz/proc-menit-retez/?utm_source=rss&utm_medium=rss&utm_campaign=proc-menit-retez",
@@ -3153,6 +3153,7 @@
     }
   ],
   "source_errors": [
-    "NaKole.cz: HTTP Error 403: Forbidden"
+    "NaKole.cz: HTTP Error 403: Forbidden",
+    "Kolem Brd: <urlopen error [Errno 101] Network is unreachable>"
   ]
 }
