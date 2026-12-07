@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-07T00:21:17.690155+00:00",
+  "updated": "2026-12-07T11:44:06.374493+00:00",
   "articles": [
+    {
+      "title": "Decathlon CMA CGM launch women's team for 2027 with 13 riders on board",
+      "summary": "New ProTeam featuring Julie Bego and Laura Molenaar will have 'a strong focus on training and supporting its riders.'",
+      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/decathlon-cma-cgm-launch-womens-team-for-2027-with-13-riders-on-board/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Trénink",
+      "published": "2026-12-07T11:25:15+00:00"
+    },
+    {
+      "title": "PEATY’S Holeshot MINI Pump – Pohřbí Peaty klasickou pumpičku?",
+      "summary": "Elektrické minikompresory se v posledních letech těší stále větší oblibě. Do tohoto segmentu nyní vstupuje také značka Peaty’s legendárního britského",
+      "url": "https://www.bikeandride.cz/2026/12/peatys-holeshot-mini-pump-pohrbi-peaty-klasickou-pumpicku/",
+      "source": "BikeAndRide.cz",
+      "lang": "CS",
+      "category": "Technika",
+      "published": "2026-12-07T09:47:19+00:00"
+    },
+    {
+      "title": "Pirelli potvrzuje brzký nástup 32\" XC i gravel plášťů",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/pirelli-potvrzuje-nastup-32-plastu-dorazi-i-gravelove/kategorie/testy-recenze",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "Gravel",
+      "published": "2026-12-07"
+    },
+    {
+      "title": "Na skok zpět do terénu. Gianni Vermeersch a Tim Merlier se pokusí nominovat na světový šampionát v cyklokrosu",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/na-skok-zpet-do-terenu-gianni-vermeersch-a-tim-merlier-se-pokusi-nominovat-na-svetovy-sampionat-v-cyklokrosu",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-07"
+    },
     {
       "title": "‘I have a great understanding with Pedersen’ - Jonathan Milan dismisses internal competition fears at Lidl-Trek",
       "summary": "Italian welcomes new addition Jordi Meeus who ‘will be part of my team’",
@@ -378,6 +414,15 @@
       "lang": "EN",
       "category": "Gravel",
       "published": "2026-12-04T00:15:52+00:00"
+    },
+    {
+      "title": "Cannondale SuperX LTD – poprvé s technologií Classified",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/cannondale-superx-ltd-poprve-s-technologii-classified/kategorie/testy-recenze",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "Technika",
+      "published": "2026-12-04"
     },
     {
       "title": "Zemřel Yozo Shimano, muž, který stál u zrodu legendární sady XT",
@@ -866,15 +911,6 @@
       "published": "2026-12-02"
     },
     {
-      "title": "Podcast: To nejlepší ze sezóny (CykloPodcast Awards 2026 II.)",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/podcast-to-nejlepsi-ze-sezony-cyklopodcast-awards-2026-ii",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-02"
-    },
-    {
       "title": "French team's sponsor honours 'panache, determination, fighting spirit' with renewal through 2030",
       "summary": "Cofidis aiming to rejoin WorldTour in 2029",
       "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/french-teams-sponsor-honours-panache-determination-fighting-spirit-with-renewal-through-2030/",
@@ -1199,24 +1235,6 @@
       "published": "2026-11-30T01:35:57+00:00"
     },
     {
-      "title": "Fotogalerie: Světový pohár v cyklokrosu - Tábor",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/fotogalerie-svetovy-pohar-v-cyklokrosu-tabor-76041/kategorie/technika",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-11-30"
-    },
-    {
-      "title": "Data místo odhadů. Němci začínají sledovat, která kola se skutečně prodávají",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/data-misto-odhadu-nemci-zacinaji-sledovat-ktera-kola-se-skutecne-prodavaji/kategorie/servis",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-11-30"
-    },
-    {
       "title": "Když je venku škaredě - trenažéry a výbava k nim",
       "summary": "",
       "url": "https://www.mtbiker.cz/clanky/132145/kdyz-je-venku-skarede-trenazery-a-vybava-k-nim.html",
@@ -1232,6 +1250,24 @@
       "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Závody",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Fotogalerie: Světový pohár v cyklokrosu - Tábor",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/fotogalerie-svetovy-pohar-v-cyklokrosu-tabor-76041/kategorie/technika",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Data místo odhadů. Němci začínají sledovat, která kola se skutečně prodávají",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/data-misto-odhadu-nemci-zacinaji-sledovat-ktera-kola-se-skutecne-prodavaji/kategorie/servis",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
       "published": "2026-11-30"
     },
     {
@@ -2862,42 +2898,6 @@
       "lang": "EN",
       "category": "Závody",
       "published": "2026-11-18T11:10:29+00:00"
-    },
-    {
-      "title": "Magicshine Black Friday 2026 deals: get up to 25% off light bundles in the brand’s latest Black Friday offer",
-      "summary": "With the nights drawing in, MAGICSHINE is offering discounts on its HORI 1300S and SEEMEE 150 bundle for road cyclists, plus the Urbo bundle for bike commuters",
-      "url": "https://www.bikeradar.com/advertising-feature/magicshine-2026-black-friday-deals",
-      "source": "BikeRadar",
-      "lang": "EN",
-      "category": "Technika",
-      "published": "2026-11-18T11:00:00+00:00"
-    },
-    {
-      "title": "Praxis Works Brodium G2 SL review: surefooted flat pedals with plenty of purchase, but they don't come cheap",
-      "summary": "Solid, secure pedals that’ll keep your feet glued in place",
-      "url": "https://www.bikeradar.com/pedals/praxis-works-brodium-g2-sl-flat-pedals",
-      "source": "BikeRadar MTB",
-      "lang": "EN",
-      "category": "Technika",
-      "published": "2026-11-18T10:00:00+00:00"
-    },
-    {
-      "title": "Shimano EP810 – Lehčí, silnější a chytřejší! Bude to stačit?",
-      "summary": "Shimano EP810 přichází s vyšším točivým momentem, nižší hmotností a především s novou generací inteligentní asistence. Japonský výrobce se tímto",
-      "url": "https://www.bikeandride.cz/2026/11/shimano-ep810-lehci-silnejsi-a-chytrejsi-bude-to-stacit/",
-      "source": "BikeAndRide.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "title": "Výsledky: JANEV Cup 2026 #6 - Prachatice",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a1ed94-8b09-73b3-ad23-dfbf0b843a7f/vysledky-janev-cup-2026-6-prachatice",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Cyklistika",
-      "published": "2026-11-18"
     },
     {
       "title": "Proč měnit řetěz?",
