@@ -1,9 +1,63 @@
 {
-  "updated": "2026-12-07T11:44:06.374493+00:00",
+  "updated": "2026-12-08T02:14:56.194583+00:00",
   "articles": [
     {
+      "title": "Benoît Cosnefroy the latest pro to get knocked off his bike by a driver",
+      "summary": "Frenchman suffers minor head injury in crash during training",
+      "url": "https://www.cyclingnews.com/pro-cycling/safety/benoit-cosnefroy-the-latest-pro-to-get-knocked-off-his-bike-by-a-driver/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Trénink",
+      "published": "2026-12-07T19:44:00+00:00"
+    },
+    {
+      "title": "Anna Shackley returns to Canyon-SRAM in sports director role that provides 'purpose that's allowed me to stay in the sport'",
+      "summary": "Former U23 British ITT Champion has spent last three seasons learning DS craft with Continental programmes",
+      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/anna-shackley-returns-to-canyon-sram-in-sports-director-role-that-provides-purpose-thats-allowed-me-to-stay-in-the-sport/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-07T19:31:44+00:00"
+    },
+    {
+      "title": "From financial analyst to full-time gravel racing pro | Maddy Büchner-Nutt is our Rider of the Year",
+      "summary": "The gravel stage-racing pro pivoted to ultra-racing in 2026 with extraordinary results, winning The Traka Adventure and coming second at Unbound XL",
+      "url": "https://www.bikeradar.com/features/maddy-nutt-rider-of-the-year",
+      "source": "BikeRadar Gravel",
+      "lang": "EN",
+      "category": "Gravel",
+      "published": "2026-12-07T15:00:00+00:00"
+    },
+    {
+      "title": "Shopping for a kids’ bike this Christmas? Pair it with the MET Crackerjack helmet – it's up to 30% off at Balfe's Bikes",
+      "summary": "The Crackerjack kids' helmet ticked all the boxes with my own mini tester, and comes with a load of safety features, including a very cool built-in LED light",
+      "url": "https://www.cyclingnews.com/cycling-kit-accessories/helmets/shopping-for-a-kids-bike-this-christmas-pair-it-with-the-met-crackerjack-helmet-its-up-to-30-percent-off-at-balfes-bikes/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-07T14:33:41+00:00"
+    },
+    {
+      "title": "Paul Seixas reveals early-season Italian race schedule and major World Championships focus, but no decision yet on Grand Tour plans",
+      "summary": "No full confirmation of 2027 race program for French star at Decathlon CMA CGM's official team presentation",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/paul-seixas-reveals-early-season-italian-race-schedule-and-major-world-championships-focus-but-no-decision-yet-on-grand-tour-plans/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-07T12:46:43+00:00"
+    },
+    {
+      "title": "Transfer saga brewing as Soudal-QuickStep dispute contract termination of rising star Henrique Bravo",
+      "summary": "Belgian team reportedly lodging legal dispute with Court of Arbitration for Sport, as 20-year-old Brazilian's agent says he has agreed to join a new team",
+      "url": "https://www.cyclingnews.com/pro-cycling/transfers/transfer-saga-brewing-as-soudal-quickstep-dispute-contract-termination-of-rising-star-henrique-bravo/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-07T11:45:57+00:00"
+    },
+    {
       "title": "Decathlon CMA CGM launch women's team for 2027 with 13 riders on board",
-      "summary": "New ProTeam featuring Julie Bego and Laura Molenaar will have 'a strong focus on training and supporting its riders.'",
+      "summary": "New ProTeam featuring Julie Bego and Laura Molenaar will have 'a strong focus on training and supporting its riders'",
       "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/decathlon-cma-cgm-launch-womens-team-for-2027-with-13-riders-on-board/",
       "source": "Cyclingnews",
       "lang": "EN",
@@ -20,12 +74,30 @@
       "published": "2026-12-07T09:47:19+00:00"
     },
     {
+      "title": "Pells Raw Carbon 2027: Český gravel nabral na šířce i ambicích",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/pells-raw-2-0/kategorie/tech-news",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "Gravel",
+      "published": "2026-12-07"
+    },
+    {
       "title": "Pirelli potvrzuje brzký nástup 32\" XC i gravel plášťů",
       "summary": "",
       "url": "https://mtbs.cz/clanek/pirelli-potvrzuje-nastup-32-plastu-dorazi-i-gravelove/kategorie/testy-recenze",
       "source": "MTBS.cz",
       "lang": "CS",
       "category": "Gravel",
+      "published": "2026-12-07"
+    },
+    {
+      "title": "Seixas plánuje start na Strade Bianche, ale Grand Tour si ještě nevybral. Kooij chce zase na Tour de France",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/seixas-planuje-start-na-strade-bianche-ale-grand-tour-si-jeste-nevybral-kooij-chce-zase-na-tour-de-france",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
       "published": "2026-12-07"
     },
     {
@@ -902,15 +974,6 @@
       "published": "2026-12-02"
     },
     {
-      "title": "Malevil Cup 2027: Po 14 letech se do Lužických hor vrací Mistrovství ČR v MTB maratonu",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/malevil-cup-2027-po-14-letech-se-do-luzickych-hor-vraci-mistrovstvi-cr-v-mtb-maratonu",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Technika",
-      "published": "2026-12-02"
-    },
-    {
       "title": "French team's sponsor honours 'panache, determination, fighting spirit' with renewal through 2030",
       "summary": "Cofidis aiming to rejoin WorldTour in 2029",
       "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/french-teams-sponsor-honours-panache-determination-fighting-spirit-with-renewal-through-2030/",
@@ -1073,19 +1136,19 @@
       "published": "2026-12-01"
     },
     {
-      "title": "Atherton Bikes plánuje po požáru obnovit výrobu již v lednu 2027",
+      "title": "Jak na skialp: Kratší, nebo delší lyže? A co šířka?",
       "summary": "",
-      "url": "https://mtbs.cz/clanek/atherton-bikes-planuje-po-pozaru-obnovit-vyrobu-jiz-v-lednu-2027/kategorie/testy-recenze",
-      "source": "MTBS.cz",
+      "url": "https://www.mtbiker.cz/clanky/132150/jak-na-skialp-kratsi-nebo-delsi-lyze-a-co-sirka.html",
+      "source": "MTBIKER.cz",
       "lang": "CS",
       "category": "MTB",
       "published": "2026-12-01"
     },
     {
-      "title": "Jak na skialp: Kratší, nebo delší lyže? A co šířka?",
+      "title": "Atherton Bikes plánuje po požáru obnovit výrobu již v lednu 2027",
       "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132150/jak-na-skialp-kratsi-nebo-delsi-lyze-a-co-sirka.html",
-      "source": "MTBIKER.cz",
+      "url": "https://mtbs.cz/clanek/atherton-bikes-planuje-po-pozaru-obnovit-vyrobu-jiz-v-lednu-2027/kategorie/testy-recenze",
+      "source": "MTBS.cz",
       "lang": "CS",
       "category": "MTB",
       "published": "2026-12-01"
@@ -2835,69 +2898,6 @@
       "lang": "EN",
       "category": "Závody",
       "published": "2026-11-18T15:45:42+00:00"
-    },
-    {
-      "title": "COMMENCAL – Příběh značky, která si vždycky jela po svém! (VIDEO + fotogalerie)",
-      "summary": "Od legendárního SUNNu přes první model Supernormal až po úspěchy na světových tratích v DH. Francouzský Commencal je dnes jednou",
-      "url": "https://www.bikeandride.cz/2026/11/commencal-pribeh-znacky-ktera-si-vzdycky-jela-po-svem-video-fotogalerie/",
-      "source": "BikeAndRide.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-11-18T15:02:00+00:00"
-    },
-    {
-      "title": "'I'd say it’s costing people’s lives' – Safer technology is here, so why hasn’t the cycling industry implemented tougher helmet testing yet?",
-      "summary": "Manufacturer inertia, headform disputes and committee politics, we ask the experts why Europe’s helmet standard still doesn’t test for rotation, as some say manufacturers are 'not just thinking about how they protect peo",
-      "url": "https://www.cyclingnews.com/cycling-kit-accessories/helmets/id-say-its-costing-peoples-lives-safer-technology-is-here-so-why-hasnt-the-cycling-industry-implemented-tougher-helmet-testing-yet/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Technika",
-      "published": "2026-11-18T14:03:06+00:00"
-    },
-    {
-      "title": "Castelli Alpha 150 jacket review: Warm and comfortable, but not right for the deep freeze",
-      "summary": "The suggested temperature range is a little off, but it’s still a decent jacket if you get the layers right",
-      "url": "https://www.cyclingnews.com/cycling-kit-accessories/clothing-shoes/castelli-alpha-150-winter-jacket-review/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Technika",
-      "published": "2026-11-18T12:50:35+00:00"
-    },
-    {
-      "title": "'Significant for cycling in the country' – British Cycling Ventures adds backing to City of London Nocturne in a bid to expand across Britain",
-      "summary": "The 2027 event will take place in mid-June",
-      "url": "https://www.cyclingnews.com/pro-cycling/racing/significant-for-cycling-in-the-country-british-cycling-ventures-adds-backing-to-city-of-london-nocturne-in-a-bid-to-expand-across-britain/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-11-18T12:31:31+00:00"
-    },
-    {
-      "title": "Winspace's new C6 'performance endurance' bike costs $4,499 with Shimano Di2. Here's what you need to know",
-      "summary": "Winspace claims its new bike has fast handling and comfort for longer rides",
-      "url": "https://www.bikeradar.com/news/2026-winspace-c6",
-      "source": "BikeRadar",
-      "lang": "EN",
-      "category": "Technika",
-      "published": "2026-11-18T11:57:00+00:00"
-    },
-    {
-      "title": "One inspired transfer and one glaring miss – We analysed the data to see who won and lost in the women's 2025-2026 transfer market",
-      "summary": "From Franzi Koch to Sandrine Tas, here are the moves that made the most for WorldTour and ProTeams",
-      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/one-inspired-transfer-and-one-glaring-miss-we-analysed-the-data-to-see-who-won-and-lost-in-the-womens-2025-2026-transfer-market/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-11-18T11:16:37+00:00"
-    },
-    {
-      "title": "Gent Six opening night drawn to a close early after heavy crash involving Jasper De Buyst",
-      "summary": "Retiring Belgian in hospital with fractured collarbone and internal bleeding around spleen",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/gent-six-opening-night-drawn-to-a-close-early-after-heavy-crash-involving-jasper-de-buyst/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-11-18T11:10:29+00:00"
     },
     {
       "title": "Proč měnit řetěz?",
