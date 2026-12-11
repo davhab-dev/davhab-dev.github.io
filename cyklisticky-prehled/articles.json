@@ -1,6 +1,177 @@
 {
-  "updated": "2026-12-11T01:39:34.608550+00:00",
+  "updated": "2026-12-11T18:21:13.757068+00:00",
   "articles": [
+    {
+      "title": "BnR – Do Vánoc ještě tři velké testy!",
+      "summary": "Přestože se letošní sezóna pomalu chýlí ke svému konci, v redakci BikeAndRide.cz rozhodně ještě nezavíráme krám! Do Vánoc (Silvestra) pro",
+      "url": "https://www.bikeandride.cz/2026/12/bnr-do-vanoc-jeste-tri-velke-testy/",
+      "source": "BikeAndRide.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-11T15:12:59+00:00"
+    },
+    {
+      "title": "'The status quo is not an option' – UCI issues roadmap for professional cycling reform over next four years",
+      "summary": "Working groups with focus on financial rules, economic model aiming at 2030",
+      "url": "https://www.cyclingnews.com/pro-cycling/rules/the-status-quo-is-not-an-option-uci-issues-roadmap-for-professional-cycling-reform-over-next-four-years/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-11T15:08:33+00:00"
+    },
+    {
+      "title": "RockShox issues global recall of certain ZEB suspension forks – here's how to check if yours is affected",
+      "summary": "There’s a risk of an out-of-spec upper tube, where the air assembly snap ring’s could pop loose",
+      "url": "https://www.bikeradar.com/news/rockshox-zeb-my27-recall",
+      "source": "BikeRadar",
+      "lang": "EN",
+      "category": "Technika",
+      "published": "2026-12-11T14:40:43+00:00"
+    },
+    {
+      "title": "Trek recalls Marlin mountain bikes over risk of head tube cracking",
+      "summary": "More than 8,000 Trek Marlin mountain bikes are affected",
+      "url": "https://www.bikeradar.com/news/trek-marlin-recall-2026-2027",
+      "source": "BikeRadar",
+      "lang": "EN",
+      "category": "MTB",
+      "published": "2026-12-11T14:20:02+00:00"
+    },
+    {
+      "title": "SD Worx-Protime debut colourful new Sportful kit for 2027",
+      "summary": "Italian brand's first design modelled by Lotte Kopecky, Mischa Bredewold, and Carina Schrempf",
+      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/sd-worx-protime-debut-with-sportful-for-a-refreshed-2027-kit/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-11T12:51:45+00:00"
+    },
+    {
+      "title": "Remco Evenepoel to make Milan-San Remo debut in 2027 as he expands Classics calendar ahead of Tour de France bid",
+      "summary": "European champion outlines his plans at Red Bull-Bora-Hansgrohe's training camp",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/remco-evenepoel-to-make-milan-san-remo-debut-in-2027-as-he-expands-classics-calendar-ahead-of-tour-de-france-bid/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Trénink",
+      "published": "2026-12-11T12:42:48+00:00"
+    },
+    {
+      "title": "'All the pressure definitely comes from me' – Oscar Onley on getting back to his best, his relationship with Dave Brailsford, and how Ineos should manage their newest super talent",
+      "summary": "Scottish rider hopes to 'be back to where I want to be' after disappointing 2026 season plagued by illness and crashes",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/all-the-pressure-definitely-comes-from-me-oscar-onley-on-getting-back-to-his-best-his-relationship-with-dave-brailsford-and-how-ineos-should-manage-their-newest-super-talent/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-11T12:12:00+00:00"
+    },
+    {
+      "title": "Genesis and Saracen appeal for help after 44 bikes stolen in Oxfordshire",
+      "summary": "The bikes are worth a total of £114,000 and were stolen from a shipping container near Abingdon",
+      "url": "https://www.bikeradar.com/news/genesis-and-saracan-appeal-for-help-after-44-bikes-stolen-in-oxfordshire",
+      "source": "BikeRadar",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-11T11:50:02+00:00"
+    },
+    {
+      "title": "'Renewal discussions have been slowed yet remain ongoing' – AlUla's future in cycling remains up in the air as Jayco GreenEdge appear on UCI 2027 registration list",
+      "summary": "Saudi region previously reported to be stepping away from sponsorship of Australian teams and organisation of AlUla Tour",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/ucis-list-of-confirmed-2027-worldtour-teams-appears-to-confirm-alulas-exit-from-cycling-sponsorship-with-jayco-greenedge/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-11T11:21:28+00:00"
+    },
+    {
+      "title": "Picnic-PostNL begin legal battle with UCI after 'shock' rejection of WorldTour licences for 2027",
+      "summary": "Dutch team says: 'We do not agree with it and will appeal to the Court of Arbitration for Sport immediately'",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/picnic-postnl-begin-legal-battle-with-uci-after-shock-rejection-of-worldtour-licences-for-2027/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-11T10:13:59+00:00"
+    },
+    {
+      "title": "UCI confirms rejection of Picnic-PostNL's WorldTour licences",
+      "summary": "Dutch men's and women's squads now have a 'set period' to apply for ProTeam registration, as other teams also receive conditional licences",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/uci-confirms-rejection-of-picnic-postnls-worldtour-licenses/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-11T08:38:44+00:00"
+    },
+    {
+      "title": "Castelli's new Perfetto 4 jacket aims to be a little warmer, and thankfully hasn't got any racier",
+      "summary": "The latest version of Castelli's popular cycling jacket is in for testing",
+      "url": "https://www.bikeradar.com/first-look-friday/castelli-perfetto-4",
+      "source": "BikeRadar",
+      "lang": "EN",
+      "category": "Technika",
+      "published": "2026-12-11T07:00:00+00:00"
+    },
+    {
+      "title": "První dojmy: Stoll P32. Honza Škarnitzl hledal slabiny dvaatřicítek. A nenašel",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/prvni-dojmy-stoll-p32-honza-skarnitzl-hledal-slabiny-dvaatricitek-a-nenasel/kategorie/testy-recenze",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Janev Cup míří do finále. Ve Veselí pojede Bukovská, Konwa má na dosah celkový triumf",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/janev-cup-miri-do-finale-ve-veseli-pojede-bukovska-konwa-ma-na-dosah-celkovy-triumf/kategorie/cyklokros-cesky-pohar",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Lipowitz má v příštím roce nové cíle. Vynechat Tour de France a soustředit se na Giro d'Italia byl jeho vlastní nápad",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/lipowitz-ma-v-pristim-roce-nove-cile-vynechat-tour-de-france-a-soustredit-se-na-giro-ditalia-byl-jeho-vlastni-napad",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Zastaví někdo Poláka Konwu před třetí loupeží české cyklokrosové trofeje v jihočeském Koksijde?",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/zastavi-nekdo-polaka-konwu-pred-treti-loupezi-ceske-cyklokrosove-trofeje-v-jihoceskem-koksijde",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Evenepoel se vrátí na start Tour de France. Poprvé si vyzkouší Milán-Sanremo, ale Roubaix radši vynechá",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/evenepoel-se-vrati-na-start-tour-de-france-poprve-si-vyzkousi-milan-sanremo-ale-roubaix-radsi-vynecha",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Tým Picnic PostNL přišel o licenci WorldTour. Ztratil záruku startu na velkých závodech",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/tym-picnic-postnl-prisel-o-licenci-worldtour-ztratil-zaruku-startu-na-velkych-zavodech",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Tým XDS Astana hlavního sponzora neztratil a pokračuje v kategorii WorldTour",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/tym-xds-astana-hlavniho-sponzora-neztratil-a-pokracuje-v-kategorii-worldtour",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-11"
+    },
     {
       "title": "Picnic-PostNL teams reportedly denied WorldTour licences for 2027",
       "summary": "Men and women affected by financial woes",
@@ -144,6 +315,15 @@
       "lang": "EN",
       "category": "Závody",
       "published": "2026-12-10T03:18:51+00:00"
+    },
+    {
+      "title": "Zemětřesení ve světovém XCO pokračuje: Wilier a Mondraker opouštějí své projekty",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/zemetreseni-ve-svetovem-xco-pokracuje-wilier-a-mondraker-opousteji-sve-projekty/kategorie/tymy-a-kluby",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-10"
     },
     {
       "title": "TEST cyklistických aku minikompresorů",
@@ -488,12 +668,12 @@
       "published": "2026-12-08T16:09:28+00:00"
     },
     {
-      "title": "All the new WorldTour team kits for 2027 – The first teams unveil striking new designs for the new season",
+      "title": "All the new WorldTour team kits for 2027 – Fresh designs roll in quickly as teams head to year-end training camps",
       "summary": "Our roundup of all the kit reveals and new designs so far",
       "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/all-the-new-worldtour-team-kits-for-2027-the-first-teams-unveil-striking-new-designs-for-the-new-season/",
       "source": "Cyclingnews",
       "lang": "EN",
-      "category": "Závody",
+      "category": "Trénink",
       "published": "2026-12-08T15:07:59+00:00"
     },
     {
@@ -632,6 +812,15 @@
       "published": "2026-12-08"
     },
     {
+      "title": "Vánoční tipy - dárky, které cyklista opravdu využije",
+      "summary": "",
+      "url": "https://www.mtbiker.cz/clanky/132225/vanocni-tipy-darky-ktere-cyklista-opravdu-vyuzije.html",
+      "source": "MTBIKER.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-08"
+    },
+    {
       "title": "Pokud chceme mít z cyklistiky mezinárodní sport, musíme se dostat na nové trhy, do Indie, Číny a dalších zemí, myslí si ředitel týmu UAE",
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/pokud-chceme-mit-z-cyklistiky-mezinarodni-sport-musime-se-dostat-na-nove-trhy-do-indie-ciny-a-dalsich-zemi-mysli-si-reditel-tymu-uae",
@@ -758,21 +947,12 @@
       "published": "2026-12-07"
     },
     {
-      "title": "Pells Raw Carbon 2027: Český gravel nabral na šířce i ambicích",
+      "title": "Jak na skialp: Lyžáky jako nejdůležitější prvek výbavy",
       "summary": "",
-      "url": "https://mtbs.cz/clanek/pells-raw-2-0/kategorie/tech-news",
-      "source": "MTBS.cz",
+      "url": "https://www.mtbiker.cz/clanky/132149/jak-na-skialp-lyzaky-jako-nejdulezitejsi-prvek-vybavy.html",
+      "source": "MTBIKER.cz",
       "lang": "CS",
-      "category": "Gravel",
-      "published": "2026-12-07"
-    },
-    {
-      "title": "Pirelli potvrzuje brzký nástup 32\" XC i gravel plášťů",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/pirelli-potvrzuje-nastup-32-plastu-dorazi-i-gravelove/kategorie/doplnky",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "Gravel",
+      "category": "MTB",
       "published": "2026-12-07"
     },
     {
@@ -791,6 +971,24 @@
       "source": "RoadCycling.cz",
       "lang": "CS",
       "category": "Závody",
+      "published": "2026-12-07"
+    },
+    {
+      "title": "Pells Raw Carbon 2027: Český gravel nabral na šířce i ambicích",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/pells-raw-2-0/kategorie/tech-news",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "Gravel",
+      "published": "2026-12-07"
+    },
+    {
+      "title": "Pirelli potvrzuje brzký nástup 32\" XC i gravel plášťů",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/pirelli-potvrzuje-nastup-32-plastu-dorazi-i-gravelove/kategorie/doplnky",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "Gravel",
       "published": "2026-12-07"
     },
     {
@@ -911,24 +1109,6 @@
       "published": "2026-12-06T07:23:18+00:00"
     },
     {
-      "title": "Hůř obsazenou cyklokrosovou Superprestige v Ruddervoorde vyhrál Vanthourenhout",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/hur-obsazenou-cyklokrosovou-superprestige-v-ruddervoorde-vyhral-vanthourenhout",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-06"
-    },
-    {
-      "title": "V Kolíně na překážkách Bažant přetrhnul řetěz. Vyhrál Polák Konwa a míří k třetímu celkovému triumfu v českém poháru. Poprvé si ve spurtu už teď zajistila Hladíková",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/v-koline-na-prekazkach-bazant-pretrhnul-retez-vyhral-polak-konwa-a-miri-k-tretimu-celkovemu-triumfu-v-ceskem-poharu-poprve-si-ve-spurtu-uz-ted-zajistila-hladikova",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-06"
-    },
-    {
       "title": "Kam na gravel v okolí Brna? 3 ověřené trasy od rychlovky po celodenní švih",
       "summary": "",
       "url": "https://www.mtbiker.cz/clanky/132179/kam-na-gravel-v-okoli-brna-3-overene-trasy-od-rychlovky-po-celodenni-svih.html",
@@ -1016,24 +1196,6 @@
       "source": "Cykl.cz",
       "lang": "CS",
       "category": "Cyklistika",
-      "published": "2026-12-05"
-    },
-    {
-      "title": "Světový cyklokros v ostravské euforii. Příště chtějí do záře světel pod věže železáren Pogačara i mistrovství světa",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/svetovy-cyklokros-v-ostravske-euforii-priste-chteji-do-zare-svetel-pod-veze-zelezaren-pogacara-i-mistrovstvi-sveta",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-05"
-    },
-    {
-      "title": "Táborský cyklokros oceňuje fanoušky i závodníky. A vidí (zatím) dva roky dopředu k mistrovství Evropy",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/taborsky-cyklokros-ocenuje-fanousky-i-zavodniky-a-vidi-zatim-dva-roky-dopredu-k-mistrovstvi-evropy",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
       "published": "2026-12-05"
     },
     {
@@ -1205,15 +1367,6 @@
       "source": "MTBS.cz",
       "lang": "CS",
       "category": "Technika",
-      "published": "2026-12-04"
-    },
-    {
-      "title": "Pogačar zahájí příští sezónu na UAE Tour, tvrdí Gianetti. O Grand Tours zatím v týmu UAE rozhodnuto není",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/pogacar-zahaji-pristi-sezonu-na-uae-tour-tvrdi-gianetti-o-grand-tours-zatim-v-tymu-uae-rozhodnuto-neni",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
       "published": "2026-12-04"
     },
     {
@@ -1397,6 +1550,15 @@
       "published": "2026-12-03"
     },
     {
+      "title": "Moje desatero zimního ježdění",
+      "summary": "",
+      "url": "https://www.mtbiker.cz/clanky/132166/moje-desatero-zimniho-jezdeni.html",
+      "source": "MTBIKER.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-03"
+    },
+    {
       "title": "Zemřel Yozo Shimano, muž za vznikem sady Deore XT",
       "summary": "",
       "url": "https://cyklorepublic.cz/clanky/01a23c2c-19d0-7369-8d80-932e69fb8d63/zemrel-yozo-shimano-muz-za-vznikem-sady-deore-xt",
@@ -1437,15 +1599,6 @@
       "summary": "",
       "url": "https://mtbs.cz/clanek/legendarni-ct-a-u-t-h-o-r-jizercup-jede-dal-dalsim-triceti-letum-vstric/kategorie/xcm-cesky-pohar",
       "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-03"
-    },
-    {
-      "title": "Moje desatero zimního ježdění",
-      "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132166/moje-desatero-zimniho-jezdeni.html",
-      "source": "MTBIKER.cz",
       "lang": "CS",
       "category": "MTB",
       "published": "2026-12-03"
@@ -1946,21 +2099,21 @@
       "published": "2026-11-30T01:35:57+00:00"
     },
     {
-      "title": "Van Aert odtajnil svůj cyklokrosový program. Na domácím MS chce bojovat o čtvrtý titul",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a22ca2-b559-71b0-a265-fd86f792132b/van-aert-odtajnil-svuj-cyklokrosovy-program-na-domacim-ms-chce-bojovat-o-ctvrty-titul",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-11-30"
-    },
-    {
       "title": "Když je venku škaredě - trenažéry a výbava k nim",
       "summary": "",
       "url": "https://www.mtbiker.cz/clanky/132145/kdyz-je-venku-skarede-trenazery-a-vybava-k-nim.html",
       "source": "MTBIKER.cz",
       "lang": "CS",
       "category": "MTB",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Van Aert odtajnil svůj cyklokrosový program. Na domácím MS chce bojovat o čtvrtý titul",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a22ca2-b559-71b0-a265-fd86f792132b/van-aert-odtajnil-svuj-cyklokrosovy-program-na-domacim-ms-chce-bojovat-o-ctvrty-titul",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Závody",
       "published": "2026-11-30"
     },
     {
@@ -2090,21 +2243,21 @@
       "published": "2026-11-28T06:24:02+00:00"
     },
     {
-      "title": "SP CX Ostrava 2026: Výsledky Ženy & Muži Elite",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a2235e-165c-7173-90fc-e1004f48effb/sp-cx-ostrava-2026-vysledky-zeny-muzi-elite",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Cyklistika",
-      "published": "2026-11-28"
-    },
-    {
       "title": "Kolik stojí zvědavost?",
       "summary": "",
       "url": "https://www.mtbiker.cz/clanky/132164/kolik-stoji-zvedavost.html",
       "source": "MTBIKER.cz",
       "lang": "CS",
       "category": "MTB",
+      "published": "2026-11-28"
+    },
+    {
+      "title": "SP CX Ostrava 2026: Výsledky Ženy & Muži Elite",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a2235e-165c-7173-90fc-e1004f48effb/sp-cx-ostrava-2026-vysledky-zeny-muzi-elite",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Cyklistika",
       "published": "2026-11-28"
     },
     {
@@ -2405,15 +2558,6 @@
       "published": "2026-11-26"
     },
     {
-      "title": "Test Sportful G-SUIT: když kombinéza dává smysl i pro hobby jezdce",
-      "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132092/test-sportful-g-suit-kdyz-kombineza-dava-smysl-i-pro-hobby-jezdce.html",
-      "source": "MTBIKER.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-11-26"
-    },
-    {
       "title": "TEST MTB brzd: Shimano XTR M9220 – Japonský etalon",
       "summary": "",
       "url": "https://mtbs.cz/clanek/test-mtb-brzd-shimano-xtr-m9220/kategorie/testy-recenze",
@@ -2594,15 +2738,6 @@
       "published": "2026-11-25T04:06:17+00:00"
     },
     {
-      "title": "Marin Gestalt 3 - do třetice ten nejlepší? (unboxing)",
-      "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132146/marin-gestalt-3-do-tretice-ten-nejlepsi-unboxing.html",
-      "source": "MTBIKER.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-11-25"
-    },
-    {
       "title": "700 světel, 120 stožárů a bezesné noci. Jak se rozsvěcí Světový pohár v Ostravě?",
       "summary": "",
       "url": "https://mtbs.cz/clanek/700-svetel-120-stozaru-a-bezesne-noci-jak-se-rozsveci-svetovy-pohar-v-ostrave/kategorie/cyklokros-svetovy-pohar",
@@ -2754,141 +2889,6 @@
       "lang": "EN",
       "category": "Gravel",
       "published": "2026-11-24T11:35:16+00:00"
-    },
-    {
-      "title": "TEST: set kraťasů/dresu Poc Motion MTB",
-      "summary": "Biková turistika v Polsku, trailové dovádění v Davosu, gravel v Rakousku i takové to klasické domácí ježdění. Tenhle set švédského Pocu ... The post TEST: set kraťasů/dresu Poc Motion MTB appeared first on iVELO .",
-      "url": "https://www.ivelo.cz/test-poc-motion-mtb/",
-      "source": "iVELO.cz",
-      "lang": "CS",
-      "category": "Gravel",
-      "published": "2026-11-24T07:09:28+00:00"
-    },
-    {
-      "title": "SP v cyklokrosu startuje v Česku. Tábor přivítá světovou elitu už podvacáté",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a20f06-de79-73a1-b2df-dc1cead9a04d/sp-v-cyklokrosu-startuje-v-cesku-tabor-privita-svetovou-elitu-uz-podvacate",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-11-24"
-    },
-    {
-      "title": "Nys se těší na sníh, Del Grosso hlásí návrat. Česko čeká cyklokrosový víkend plný hvězd",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/nys-se-tesi-na-snih-del-grosso-hlasi-navrat-cesko-ceka-cyklokrosovy-vikend-plny-hvezd/kategorie/cyklokros-svetovy-pohar",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-11-24"
-    },
-    {
-      "title": "V Táboře odstartuje cyklokrosová Liga mistrů. Mekka českého cyklokrosu slaví dvacet let Světového poháru",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/v-tabore-odstartuje-cyklokrosova-liga-mistru-mekka-ceskeho-cyklokrosu-slavi-dvacet-let-svetoveho-poharu/kategorie/cyklokros-svetovy-pohar",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-11-24"
-    },
-    {
-      "title": "Astral Travelers: Gaspiho recept na únik z každodenní reality",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/astral-travelers-gaspiho-recept-na-unik-z-kazdodenni-reality/kategorie/clanky-ostatni",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-11-24"
-    },
-    {
-      "title": "Lapierre a Raleigh míří k novému majiteli. Dohoda čeká na schválení soudů",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/raleigh-a-lapierre-miri-k-novemu-majiteli-dohoda-ceka-na-schvaleni-soudu/kategorie/servis",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-11-24"
-    },
-    {
-      "title": "From Roglič to Niewiadoma-Phinney: How key transfers could shake up the power balance in the pro peloton in 2027",
-      "summary": "NSN Cycling could challenge superteams, look for Lidl-Trek women to gain ground",
-      "url": "https://www.cyclingnews.com/pro-cycling/transfers/from-roglic-to-niewiadoma-phinney-how-key-transfers-could-shake-up-the-power-balance-in-the-pro-peloton-in-2027/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-11-23T20:59:18+00:00"
-    },
-    {
-      "title": "Astral Travelers: GASPIho vesmírné cestování po rumunských horách",
-      "summary": "Co mají společného meditace, astrální cestování a horská cyklistika? Na první pohled nic. Pro Richarda Gasperottiho se ale staly inspirací",
-      "url": "https://www.bikeandride.cz/2026/11/astral-travelers-gaspiho-vesmirne-cestovani-po-rumunskych-horach/",
-      "source": "BikeAndRide.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-11-23T19:15:56+00:00"
-    },
-    {
-      "title": "Nová lávka přes Labe zkrátila cestu mezi Hradišťkem a Kostomlaty: jaké jsou (ne)dostatky?",
-      "summary": "The post Nová lávka přes Labe zkrátila cestu mezi Hradišťkem a Kostomlaty: jaké jsou (ne)dostatky? appeared first on Městem na kole .",
-      "url": "https://mestemnakole.cz/2026/11/nova-lavka-pres-labe-zkratila-cestu-mezi-hradistkem-a-kostomlaty-jake-jsou-nedostatky/",
-      "source": "Městem na kole",
-      "lang": "CS",
-      "category": "Cyklodoprava",
-      "published": "2026-11-23T16:52:40+00:00"
-    },
-    {
-      "title": "'My body can respond to a greater load than we have given it' – Mads Pedersen steps up the work in search of Monument win",
-      "summary": "The Dane is using the lessons of his injury-hit 2026 spring Classics campaign",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/my-body-can-respond-to-a-greater-load-than-we-have-given-it-mads-pedersen-steps-up-the-work-in-search-of-monument-win/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-11-23T16:07:44+00:00"
-    },
-    {
-      "title": "The best winter cycling jackets for 2026: 5 of the best windproof and water-resistant winter jackets",
-      "summary": "Outer layers that will keep you warm and dry",
-      "url": "https://www.bikeradar.com/advice/buyers-guides/best-winter-cycling-jackets",
-      "source": "BikeRadar Gravel",
-      "lang": "EN",
-      "category": "Gravel",
-      "published": "2026-11-23T15:00:00+00:00"
-    },
-    {
-      "title": "12 of the best Black Friday deals at Balfe’s Bikes – save up to 60% on clothing",
-      "summary": "Grab yourself a Black Friday deal on everything from electric bikes and smart trainers to helmets and clothing",
-      "url": "https://www.bikeradar.com/advertising-feature/balfes-bikes-black-friday-2026",
-      "source": "BikeRadar",
-      "lang": "EN",
-      "category": "Technika",
-      "published": "2026-11-23T14:15:00+00:00"
-    },
-    {
-      "title": "Wild card fortunes for Cameron Jones, Mārtinš Blūms in Life Time Grand Prix path for adjusted 'Challenger' Sea Otter call-ups for 2027 series",
-      "summary": "Head-to-head qualifying at two Sea Otter Classic races to determine entries vying for $400,000 prize purse while new head-to-head format also determining roster for the U23 Series",
-      "url": "https://www.cyclingnews.com/pro-cycling/racing/wild-card-fortunes-for-cameron-smith-martins-blums-in-life-time-grand-prix-path-for-adjusted-challenger-sea-otter-call-ups-for-2027-series/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-11-23T14:11:26+00:00"
-    },
-    {
-      "title": "Maryland Cycling Classic stops for good with lack of funding preventing its return after years of turmoil",
-      "summary": "After repeated cancellations America's highest ranked race will not return",
-      "url": "https://www.cyclingnews.com/pro-cycling/racing/maryland-cycling-classic-hits-the-buffers-with-lack-of-funding-preventing-its-return-after-years-of-turmoil/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-11-23T13:37:15+00:00"
-    },
-    {
-      "title": "Former pro cyclist Mel Sutcliffe strikes deal to save Raleigh and Lapierre",
-      "summary": "The ex-international cyclist's Quanta Capital has secured the two brands from bankrupt Accell Group",
-      "url": "https://www.bikeradar.com/news/former-pro-cyclist-mel-sutcliffe-strikes-deal-to-save-raleigh-and-lapierre",
-      "source": "BikeRadar",
-      "lang": "EN",
-      "category": "Technika",
-      "published": "2026-11-23T12:19:32+00:00"
     },
     {
       "title": "Znamená více potu lepší hubnutí?",
@@ -3153,7 +3153,6 @@
     }
   ],
   "source_errors": [
-    "NaKole.cz: HTTP Error 403: Forbidden",
-    "MTBIKER.cz: HTTP Error 403: Forbidden"
+    "NaKole.cz: HTTP Error 403: Forbidden"
   ]
 }
