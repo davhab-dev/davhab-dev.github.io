@@ -1,9 +1,45 @@
 {
-  "updated": "2026-12-12T10:36:05.048736+00:00",
+  "updated": "2026-12-13T04:38:02.307614+00:00",
   "articles": [
     {
+      "title": "US Cyclocross National Championships: Eric Brunner solos to back-to-back elite men’s title",
+      "summary": "Ivan Sippy is second and Dylan Zakrajsek takes third in Fayetteville",
+      "url": "https://www.cyclingnews.com/races/usa-cycling-cyclocross-national-championships-2026/elite-men/results/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-12T23:23:08+00:00"
+    },
+    {
+      "title": "US Cyclocross National Championships: Pan-Am champion Alyssa Sarkisov dedicates elite women's title to Tofik Bashir",
+      "summary": "Bloodied-knee Lidia Cusack is second and Mia Aseltine takes third in Fayetteville",
+      "url": "https://www.cyclingnews.com/races/usa-cycling-cyclocross-national-championships-2026/elite-women/results/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-12T22:20:12+00:00"
+    },
+    {
+      "title": "'The knockout blow that will be our undoing' - Warren Barguil downbeat on Picnic PostNL status as UCI reject WorldTour license application",
+      "summary": "Doubt over future of team persists following a difficult year for the Dutch organisation",
+      "url": "https://www.cyclingnews.com/pro-cycling/the-knockout-blow-that-will-be-our-undoing-warren-barguil-downbeat-on-picnic-postnl-status-as-uci-reject-worldtour-license-application/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-12T13:26:25+00:00"
+    },
+    {
+      "title": "USA Cycling Cyclocross National Championships: Garrett Beshore holds off strong field to clinch U23 title",
+      "summary": "Second-year U23 Beshore holds his nerve to fend off challengers in Fayetteville",
+      "url": "https://www.cyclingnews.com/races/usa-cycling-cyclocross-national-championships-2026/u23-men/results/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-12T11:02:02+00:00"
+    },
+    {
       "title": "USA Cycling Cyclocross National Championships: Kaya Musgrave powers to U23 title",
-      "summary": "Musgrave puts in dominant display to secure honours at second time of asking",
+      "summary": "Musgrave puts in dominant display to secure honours ahead of Knight and Watson",
       "url": "https://www.cyclingnews.com/races/usa-cycling-cyclocross-national-championships-2026/u23-women/results/",
       "source": "Cyclingnews",
       "lang": "EN",
@@ -27,6 +63,24 @@
       "lang": "EN",
       "category": "Technika",
       "published": "2026-12-12T07:00:00+00:00"
+    },
+    {
+      "title": "Van der Poel se cyklokrosu nevzdá! Pojede šest světových pohárů i mistrovství světa v Ostende",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/van-der-poel-se-cyklokrosu-nevzda-pojede-sest-svetovych-poharu-i-mistrovstvi-sveta-v-ostende",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-12"
+    },
+    {
+      "title": "Na Giru bych měl větší šanci vyhrát, myslí si Evenepoel. Před Tour si proti Pogačarovi moc nevěří",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/na-giru-bych-mel-vetsi-sanci-vyhrat-mysli-si-evenepoel-pred-tour-si-proti-pogacarovi-moc-neveri",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-12"
     },
     {
       "title": "Your chance to ask Sean Kelly anything about his legendary career, modern cycling, and life behind the mic - AskCN",
@@ -677,6 +731,15 @@
       "published": "2026-12-09"
     },
     {
+      "title": "Malevil Cup 2027: Po 14 letech se do Lužických hor vrací Mistrovství ČR v MTB maratonu",
+      "summary": "",
+      "url": "https://www.mtbiker.cz/clanky/132206/malevil-cup-2027-po-14-letech-se-do-luzickych-hor-vraci-mistrovstvi-cr-v-mtb-maratonu.html",
+      "source": "MTBIKER.cz",
+      "lang": "CS",
+      "category": "Technika",
+      "published": "2026-12-09"
+    },
+    {
       "title": "Musím se zlepšit ve sprintu, říká Pidcock. Představil první návrh svého závodního kalendáře",
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/musim-se-zlepsit-ve-sprintu-rika-pidcock-predstavil-prvni-navrh-sveho-zavodniho-kalendare",
@@ -1034,24 +1097,6 @@
       "source": "MTBIKER.cz",
       "lang": "CS",
       "category": "MTB",
-      "published": "2026-12-07"
-    },
-    {
-      "title": "Seixas plánuje start na Strade Bianche, ale Grand Tour si ještě nevybral. Kooij chce zase na Tour de France",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/seixas-planuje-start-na-strade-bianche-ale-grand-tour-si-jeste-nevybral-kooij-chce-zase-na-tour-de-france",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-07"
-    },
-    {
-      "title": "Na skok zpět do terénu. Gianni Vermeersch a Tim Merlier se pokusí nominovat na světový šampionát v cyklokrosu",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/na-skok-zpet-do-terenu-gianni-vermeersch-a-tim-merlier-se-pokusi-nominovat-na-svetovy-sampionat-v-cyklokrosu",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
       "published": "2026-12-07"
     },
     {
@@ -2324,15 +2369,6 @@
       "published": "2026-11-28T06:24:02+00:00"
     },
     {
-      "title": "Kolik stojí zvědavost?",
-      "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132164/kolik-stoji-zvedavost.html",
-      "source": "MTBIKER.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-11-28"
-    },
-    {
       "title": "SP CX Ostrava 2026: Výsledky Ženy & Muži Elite",
       "summary": "",
       "url": "https://cyklorepublic.cz/clanky/01a2235e-165c-7173-90fc-e1004f48effb/sp-cx-ostrava-2026-vysledky-zeny-muzi-elite",
@@ -2853,42 +2889,6 @@
       "lang": "EN",
       "category": "Trénink",
       "published": "2026-11-24T20:16:04+00:00"
-    },
-    {
-      "title": "Black Friday Rapha: Huge discounts on winter jackets, summer jerseys and more",
-      "summary": "The best deals from the Rapha Archive sale in the run-up to Black Friday",
-      "url": "https://www.cyclingnews.com/cycling-kit-accessories/black-friday-rapha-huge-discounts-on-winter-jackets-summer-jerseys-and-more/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-11-24T17:17:37+00:00"
-    },
-    {
-      "title": "Connor Swift leads seven contract extensions as Netcompany-Ineos boost their 2027 roster",
-      "summary": "The team have space for one more rider to fill their roster",
-      "url": "https://www.cyclingnews.com/pro-cycling/transfers/connor-swift-leads-seven-contract-extensions-as-netcompany-ineos-boost-their-2027-roster/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-11-24T17:04:36+00:00"
-    },
-    {
-      "title": "'How I've found my perfect warm-up' - US EuroCrossAcademy rider Elsie Linton makes the winning tweak to her routine",
-      "summary": "Junior rider wins Vam-berg nieuwelingen category in first outing in Europe",
-      "url": "https://www.cyclingnews.com/pro-cycling/emerging-talents/how-ive-found-my-perfect-warm-up-us-eurocrossacademy-rider-elsie-linton-makes-the-winning-tweak-to-her-routine/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-11-24T16:59:07+00:00"
-    },
-    {
-      "title": "Prevelo Zulu Four review: Probably the most complete kids' 24-inch bike on the market",
-      "summary": "If you want a thoroughbred mountain bike for your child, then look no further than the Zulu Four, it's almost perfect, with an attention to detail that is hard to beat",
-      "url": "https://www.cyclingnews.com/bikes/prevelo-zulu-four-review/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "MTB",
-      "published": "2026-11-24T15:58:07+00:00"
     },
     {
       "title": "Znamená více potu lepší hubnutí?",
