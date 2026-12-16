@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-16T15:28:18.384275+00:00",
+  "updated": "2026-12-16T23:06:55.198220+00:00",
   "articles": [
+    {
+      "title": "'Don't call us old' - Ted King, Alison Tetrick, Peter Stetina reflect on evolutions and revolutions of gravel through to emergence of 'an actual professional landscape'",
+      "summary": "Once just a melting pot of road, MTB and cyclo-cross riders, gravel has morphed into 'much more of a hellbent penchant for racing'",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/dont-call-us-old-ted-king-alison-tetrick-peter-stetina-reflect-on-evolutions-and-revolutions-of-gravel-through-to-emergence-of-an-actual-professional-landscape/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Gravel",
+      "published": "2026-12-16T21:09:09+00:00"
+    },
+    {
+      "title": "Lease a Bike team gets more honeycomb in 2027 kit to 'maintain a strong and recognisable visual identity'",
+      "summary": "Men's and women's jerseys revealed with consistent look for trio of programmes",
+      "url": "https://www.cyclingnews.com/pro-cycling/training-camps/lease-a-bike-team-gets-more-honeycomb-in-2027-kit-to-maintain-a-strong-and-recognisable-visual-identity/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-16T19:45:32+00:00"
+    },
+    {
+      "title": "Col d'Eze time trial returns for final weekend plot twist in 2027 Paris-Nice route",
+      "summary": "Eight days of racing includes 29 classified climbs on 1,201km eight-day journey between Yvelines and Nice",
+      "url": "https://www.cyclingnews.com/races/paris-nice-2027/map/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-16T18:24:42+00:00"
+    },
+    {
+      "title": "XEFI names eight new signings including top Danish rider",
+      "summary": "Gil Gelders' move confirmed with latest transfer dump from former TotalEnergies team",
+      "url": "https://www.cyclingnews.com/pro-cycling/transfers/xefi-names-eight-new-signings-including-top-danish-rider/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-16T17:15:31+00:00"
+    },
+    {
+      "title": "Cannondale embraces retro gaming nostalgia with the 2027 EF SuperSix Team Edition bike design",
+      "summary": "Like video games and race bikes? This one could be for you",
+      "url": "https://www.cyclingnews.com/bikes/pro-bikes/cannondale-embraces-retro-gaming-nostalgia-with-the-2027-ef-supersix-team-edition-bike-design/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-16T16:37:42+00:00"
+    },
+    {
+      "title": "'This is not a game' –EF Pro Cycling unveil 16-bit retro gaming-inspired look for 2027",
+      "summary": "'It’s loud, it’s pink, and we had fun with it. That’s always been part of who we are' says CEO Jonathan Vaughters",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/this-is-not-a-game-ef-pro-cycling-unveil-16-bit-retro-gaming-inspired-look-for-2027/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-16T16:32:02+00:00"
+    },
     {
       "title": "'It was unthinkable not to be at the starting line' - Paul Seixas confirms second Tour de France appearance in 2027",
       "summary": "French phenom to aim for repeat Il Lombardia, World Championships as major goals alongside home Grand Tour",
@@ -146,12 +200,30 @@
       "published": "2026-12-16T00:00:57+00:00"
     },
     {
+      "title": "Mathieu van der Poel přece jen vyvětrá osmý duhový dres. S Van Aertem se utká až šestkrát!",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/mathieu-van-der-poel-prece-jen-vyvetra-osmy-duhovy-dres-s-van-aertem-se-utka-az-sestkrat/kategorie/cyklokros-svetovy-pohar",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-16"
+    },
+    {
       "title": "Ježíšku, hlavně mi nekupuj nic na kolo!",
       "summary": "",
       "url": "https://mtbs.cz/clanek/jezisku-hlavne-mi-nekupuj-nic-na-kolo/kategorie/clanky-ostatni",
       "source": "MTBS.cz",
       "lang": "CS",
       "category": "MTB",
+      "published": "2026-12-16"
+    },
+    {
+      "title": "Tour de France si ujít nenechá. Seixas se vrátí na start nejprestižnějšího závodu, pojede také všechny ardenské klasiky",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/tour-de-france-si-ujit-nenecha-seixas-se-vrati-na-start-nejprestiznejsiho-zavodu-pojede-take-vsechny-ardenske-klasiky",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
       "published": "2026-12-16"
     },
     {
@@ -167,6 +239,15 @@
       "title": "Pedersen se nehodlá dělit o roli lídra pro klasiky. Simmonsovi rád pomůže vyhrát etapu na Tour de France",
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/pedersen-se-nehodla-delit-o-roli-lidra-pro-klasiky-simmonsovi-rad-pomuze-vyhrat-etapu-na-tour-de-france",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-16"
+    },
+    {
+      "title": "RoadCycling.cz vyrazil na teambuilding. V TEPfactoru jsme prověřili fyzičku, důvtip i týmovou spolupráci",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/roadcyclingcz-vyrazil-na-teambuilding-v-tepfactoru-jsme-proverili-fyzicku-duvtip-i-tymovou-spolupraci",
       "source": "RoadCycling.cz",
       "lang": "CS",
       "category": "Závody",
@@ -713,6 +794,15 @@
       "published": "2026-12-13"
     },
     {
+      "title": "Bikepacking bez filtrů: Z Gravel Wednesday až na Grossglockner",
+      "summary": "",
+      "url": "https://www.mtbiker.cz/clanky/132219/bikepacking-bez-filtru-z-gravel-wednesday-az-na-grossglockner.html",
+      "source": "MTBIKER.cz",
+      "lang": "CS",
+      "category": "Gravel",
+      "published": "2026-12-13"
+    },
+    {
       "title": "Ve Veselí nad Lužnicí na cyklokrosovém písku kralovali Hojka a Bukovská, pohárovou trofej pozdvihli Konwa a Hladíková",
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/ve-veseli-nad-luznici-na-cyklokrosovem-pisku-kralovali-hojka-a-bukovska-poharovou-trofej-pozdvihli-konwa-a-hladikova",
@@ -1016,24 +1106,6 @@
       "source": "MTBS.cz",
       "lang": "CS",
       "category": "MTB",
-      "published": "2026-12-11"
-    },
-    {
-      "title": "Lipowitz má v příštím roce nové cíle. Vynechat Tour de France a soustředit se na Giro d'Italia byl jeho vlastní nápad",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/lipowitz-ma-v-pristim-roce-nove-cile-vynechat-tour-de-france-a-soustredit-se-na-giro-ditalia-byl-jeho-vlastni-napad",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-11"
-    },
-    {
-      "title": "Zastaví někdo Poláka Konwu před třetí loupeží české cyklokrosové trofeje v jihočeském Koksijde?",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/zastavi-nekdo-polaka-konwu-pred-treti-loupezi-ceske-cyklokrosove-trofeje-v-jihoceskem-koksijde",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
       "published": "2026-12-11"
     },
     {
@@ -1406,15 +1478,6 @@
       "published": "2026-12-09T07:35:31+00:00"
     },
     {
-      "title": "SP CX 2027: Po české premiéře další nováček. Glasgow přivítá svěťák bez obou lídrů, z Čechů jen Zemanová",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/sp-cx-2027-po-ceske-premiere-dalsi-novacek-glasgow-privita-svetak-bez-obou-lidru-z-cechu-jen-zemanova/kategorie/cyklokros-svetovy-pohar",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-09"
-    },
-    {
       "title": "Malevil Cup 2027: Po 14 letech se do Lužických hor vrací Mistrovství ČR v MTB maratonu",
       "summary": "",
       "url": "https://www.mtbiker.cz/clanky/132206/malevil-cup-2027-po-14-letech-se-do-luzickych-hor-vraci-mistrovstvi-cr-v-mtb-maratonu.html",
@@ -1439,6 +1502,15 @@
       "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Cyklistika",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "SP CX 2027: Po české premiéře další nováček. Glasgow přivítá svěťák bez obou lídrů, z Čechů jen Zemanová",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/sp-cx-2027-po-ceske-premiere-dalsi-novacek-glasgow-privita-svetak-bez-obou-lidru-z-cechu-jen-zemanova/kategorie/cyklokros-svetovy-pohar",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
       "published": "2026-12-09"
     },
     {
@@ -2531,15 +2603,6 @@
       "published": "2026-12-02T04:53:14+00:00"
     },
     {
-      "title": "Rock Machine Riff TR 24 – dárek pod stromeček? (unboxing)",
-      "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132165/rock-machine-riff-tr-24-darek-pod-stromecek-unboxing.html",
-      "source": "MTBIKER.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-02"
-    },
-    {
       "title": "Kdyby věděli, kolik mi je, svěťák by mě nenechali dělat, směje se Tomáš Ježek",
       "summary": "",
       "url": "https://mtbs.cz/clanek/kdyby-vedeli-kolik-mi-je-svetak-by-me-nenechali-delat-smeje-se-tomas-jezek/kategorie/clanky-ostatni",
@@ -2817,69 +2880,6 @@
       "lang": "EN",
       "category": "Závody",
       "published": "2026-11-30T10:39:45+00:00"
-    },
-    {
-      "title": "Cyber Monday Bike Deals 2026 LIVE: Fresh finds from the final day of the sale weekend",
-      "summary": "Tech, hardware, clothing and hacks; it's all here",
-      "url": "https://www.cyclingnews.com/cycling-tech-components/live/cyber-monday-bike-deals-live/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Technika",
-      "published": "2026-11-30T09:26:09+00:00"
-    },
-    {
-      "title": "Wout van Aert reveals nine-race cyclo-cross calendar leading up to bid for fourth World Championships title",
-      "summary": "Belgian star set to kick-off return to mud at UCI World Cup double-header in Antwerp and Koksijde on December 19",
-      "url": "https://www.cyclingnews.com/pro-cycling/racing/wout-van-aert-reveals-nine-race-cyclo-cross-calendar-leading-up-to-bid-for-fourth-world-championships-title/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-11-30T09:24:59+00:00"
-    },
-    {
-      "title": "ODJEŽDĚNO: 3D tištěné sedlo Trek Aeolus RSL Airloom",
-      "summary": "Kolik radosti dokáže udělat tenká slupka potažená rovněž tenkou vrstvou měkčího materiálu? Hodně, ovšem za předpokladu, že ta tenká slupka je ... The post ODJEŽDĚNO: 3D tištěné sedlo Trek Aeolus RSL Airloom appeared firs",
-      "url": "https://www.ivelo.cz/test-3d-sedlo-trek-aeolus-rsl-airloom/",
-      "source": "iVELO.cz",
-      "lang": "CS",
-      "category": "Technika",
-      "published": "2026-11-30T07:06:34+00:00"
-    },
-    {
-      "title": "ODJEŽDĚNO: 3D tištěné sedlo Trek Aeolus RSL Airloom",
-      "summary": "Kolik radosti dokáže udělat tenká slupka potažená rovněž tenkou vrstvou měkčího materiálu? Hodně, ovšem za předpokladu, že ta tenká slupka je ... The post ODJEŽDĚNO: 3D tištěné sedlo Trek Aeolus RSL Airloom appeared firs",
-      "url": "https://www.ivelo.cz/test-sedlo-trek-aeolus-rsl-airloom/",
-      "source": "iVELO.cz",
-      "lang": "CS",
-      "category": "Technika",
-      "published": "2026-11-30T07:06:34+00:00"
-    },
-    {
-      "title": "Zpráva o rozvoji cyklistické infrastruktury v Říčanech",
-      "summary": "The post Zpráva o rozvoji cyklistické infrastruktury v Říčanech appeared first on Městem na kole .",
-      "url": "https://mestemnakole.cz/2026/11/zprava-o-rozvoji-cyklisticke-infrastruktury-v-ricanech/",
-      "source": "Městem na kole",
-      "lang": "CS",
-      "category": "Cyklodoprava",
-      "published": "2026-11-30T06:00:14+00:00"
-    },
-    {
-      "title": "Blinduro Podzim 2026 – Víkend pod proudem s Bosch eBike Systems",
-      "summary": "První říjnový víkend, okolí Vírské přehrady, takřka letní počasí a dva dny bikování v rámci jubilejního desátého ročníku Blinduro Podzim.",
-      "url": "https://www.bikeandride.cz/2026/11/blinduro-podzim-2026-vikend-pod-proudem-s-bosch-ebike-systems/",
-      "source": "BikeAndRide.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-11-30T05:58:40+00:00"
-    },
-    {
-      "title": "Demi Vollering and Michael Matthews celebrate at BEKING Monaco criteriums as Tadej Pogačar pins on a number to take second",
-      "summary": "Retiring rider Tiffany Cromwell claims women's criterium runner-up spot",
-      "url": "https://www.cyclingnews.com/pro-cycling/racing/demi-vollering-and-michael-matthews-celebrate-at-beking-monaco-criteriums-as-tadej-pogacar-pins-on-a-number-to-take-second/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-11-30T01:35:57+00:00"
     },
     {
       "title": "Co nabízí Mapy.com premium?",
