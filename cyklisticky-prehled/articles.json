@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T23:06:55.198220+00:00",
+  "updated": "2026-12-17T06:04:47.527623+00:00",
   "articles": [
+    {
+      "title": "Gift Mathieu van der Poel’s secret recovery weapon – Whoop 5.0 memberships are 15% off for Christmas",
+      "summary": "Track your strain, sleep, and recovery like a World Champion with a smaller design, two-week battery life, and zero smartwatch distractions with Whoop 5.0",
+      "url": "https://www.cyclingnews.com/cycling-tech-components/gift-mathieu-van-der-poels-secret-recovery-weapon-whoop-5-0-memberships-are-15-percent-off-for-christmas/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Trénink",
+      "published": "2026-12-17T00:00:00+00:00"
+    },
     {
       "title": "'Don't call us old' - Ted King, Alison Tetrick, Peter Stetina reflect on evolutions and revolutions of gravel through to emergence of 'an actual professional landscape'",
       "summary": "Once just a melting pot of road, MTB and cyclo-cross riders, gravel has morphed into 'much more of a hellbent penchant for racing'",
@@ -218,6 +227,15 @@
       "published": "2026-12-16"
     },
     {
+      "title": "Alpecin-Premier Tech představil dresy pro rok 2027. Místo Kalasu oblékne Ekoï",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a27f55-f4a7-70ac-9acf-754362855824/alpecin-premier-tech-predstavil-dresy-pro-rok-2027-misto-kalasu-oblekne-ekoi",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Technika",
+      "published": "2026-12-16"
+    },
+    {
       "title": "Tour de France si ujít nenechá. Seixas se vrátí na start nejprestižnějšího závodu, pojede také všechny ardenské klasiky",
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/tour-de-france-si-ujit-nenecha-seixas-se-vrati-na-start-nejprestiznejsiho-zavodu-pojede-take-vsechny-ardenske-klasiky",
@@ -260,15 +278,6 @@
       "source": "RoadCycling.cz",
       "lang": "CS",
       "category": "Závody",
-      "published": "2026-12-16"
-    },
-    {
-      "title": "Alpecin-Premier Tech představil dresy pro rok 2027. Místo Kalasu oblékne Ekoï",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a27f55-f4a7-70ac-9acf-754362855824/alpecin-premier-tech-predstavil-dresy-pro-rok-2027-misto-kalasu-oblekne-ekoi",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Technika",
       "published": "2026-12-16"
     },
     {
@@ -2873,15 +2882,6 @@
       "published": "2026-11-30T10:56:17+00:00"
     },
     {
-      "title": "'Somewhere along the way I lost myself' – Harm Vanhoucke ends career at 29 amid depression",
-      "summary": "Belgian climber says he needs 'to take care of myself – not as a cyclist, but as a human being'",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/somewhere-along-the-way-i-lost-myself-harm-vanhoucke-ends-career-at-29-amid-depression/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-11-30T10:39:45+00:00"
-    },
-    {
       "title": "Co nabízí Mapy.com premium?",
       "summary": "Mapy.com (dříve Mapy.cz) se pořád vylepšují a v tomhle videu se podíváme na to nejzajímavější, co přinesly poslední aktualizace a jestli už byly opraveny výškové nesrovnalosti. V rychlosti se mrkneme na to co z toho najd",
       "url": "https://kolemskolem.cz/co-nabizi-mapy-com-premium/?utm_source=rss&utm_medium=rss&utm_campaign=co-nabizi-mapy-com-premium",
@@ -3153,6 +3153,8 @@
     }
   ],
   "source_errors": [
-    "NaKole.cz: HTTP Error 403: Forbidden"
+    "NaKole.cz: HTTP Error 403: Forbidden",
+    "Bikepacking.cz: <urlopen error [Errno 101] Network is unreachable>",
+    "RoadCycling.cz: <urlopen error timed out>"
   ]
 }
