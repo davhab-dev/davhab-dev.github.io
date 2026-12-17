@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-17T19:06:59.306414+00:00",
+  "updated": "2026-12-17T23:41:12.199602+00:00",
   "articles": [
+    {
+      "title": "🚴 Poznej Prahu z jiné perspektivy: 40 km z Holešovic do Braníka bez aut a stresu",
+      "summary": "Hledáte pohodovou trasu na kolo, kde se vyhnete autům, a přitom si užijete přírodu, klid a spoustu zajímavých míst? Mám pro vás tip na cyklotrasu napříč Prahou ze severu na jih. Vede po cyklostezkách, podél potoků, kolem",
+      "url": "https://cyklocestovatel.cz/%f0%9f%9a%b4-poznej-prahu-z-jine-perspektivy-40-km-z-holesovic-do-branika-bez-aut-a-stresu/",
+      "source": "Cyklocestovatel.cz",
+      "lang": "CS",
+      "category": "Cyklistika",
+      "published": "2026-12-17T22:04:09+00:00"
+    },
+    {
+      "title": "Vánoční tip – Knížka od Pepy Dresslera pro malé bikery a bikerky!",
+      "summary": "Ještě stále přemýšlíte, čím udělat pod stromečkem radost svým malým bikerům a bikerkám? Co třeba sáhnout po trochu jiné cyklistické",
+      "url": "https://www.bikeandride.cz/2026/12/vanocni-tip-knizka-od-pepy-dresslera-pro-male-bikery-a-bikerky/",
+      "source": "BikeAndRide.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-17T19:53:56+00:00"
+    },
     {
       "title": "Laurens Sweeck back on top in HG Cross in Mol",
       "summary": "Birthday win and 1-2 for Crelan-Corendon",
@@ -2873,24 +2891,6 @@
       "published": "2026-12-01T17:03:33+00:00"
     },
     {
-      "title": "US gains a third Continental women's team in 2027; USA fields five riders at Cycling eSports Worlds - North American Roundup",
-      "summary": "Canada lands Pan American Cyclo-cross Championships for next two years and two days of live broadcasts announced for USA Cycling Cyclo-cross Nationals",
-      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/us-gains-a-third-continental-women-team-in-2027-usa-fields-five-riders-at-cycling-esports-worlds-north-american-roundup/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-01T16:11:19+00:00"
-    },
-    {
-      "title": "You can now give your dog a profile in Garmin Connect",
-      "summary": "Garmin's latest software update brings dog tracking to its Connect app and a host of new Edge bicycle computer features",
-      "url": "https://www.bikeradar.com/news/you-can-now-give-your-dog-a-profile-in-garmin-connect",
-      "source": "BikeRadar",
-      "lang": "EN",
-      "category": "Technika",
-      "published": "2026-12-01T15:30:46+00:00"
-    },
-    {
       "title": "Co nabízí Mapy.com premium?",
       "summary": "Mapy.com (dříve Mapy.cz) se pořád vylepšují a v tomhle videu se podíváme na to nejzajímavější, co přinesly poslední aktualizace a jestli už byly opraveny výškové nesrovnalosti. V rychlosti se mrkneme na to co z toho najd",
       "url": "https://kolemskolem.cz/co-nabizi-mapy-com-premium/?utm_source=rss&utm_medium=rss&utm_campaign=co-nabizi-mapy-com-premium",
@@ -3153,7 +3153,6 @@
     }
   ],
   "source_errors": [
-    "NaKole.cz: HTTP Error 403: Forbidden",
-    "Bikepacking.cz: <urlopen error [Errno 101] Network is unreachable>"
+    "NaKole.cz: HTTP Error 403: Forbidden"
   ]
 }
