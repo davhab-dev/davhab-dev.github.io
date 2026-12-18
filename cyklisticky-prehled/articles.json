@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-18T05:33:50.913093+00:00",
+  "updated": "2026-12-18T12:57:43.148988+00:00",
   "articles": [
+    {
+      "title": "'I wouldn't sacrifice so much if I didn't think winning was possible' – Matteo Jorgenson on his Giro d'Italia leadership 'gift' and how he plans to 'transform' himself into a Grand Tour contender",
+      "summary": "US racer talks stepping up to Grand Tour leadership, the specialised preparation that lies ahead, and learning from the best as he bids for the maglia rosa next May",
+      "url": "https://www.cyclingnews.com/pro-cycling/training-camps/whether-i-can-do-it-or-not-remains-to-be-seen-but-thats-whats-special-about-it-matteo-jorgenson-steps-into-the-unknown-as-lease-a-bikes-giro-d-italia-leader/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-18T12:30:45+00:00"
+    },
+    {
+      "title": "'This fire feels like it’s gone out' - Stefan Küng reveals he thought about leaving the sport after his devastating injury during the 2026 Classics",
+      "summary": "Swiss racer will return to the scene of his broken leg at 2027 Omloop Het Nieuwsblad",
+      "url": "https://www.cyclingnews.com/pro-cycling/training-camps/this-fire-feels-like-its-gone-out-stefan-kung-reveals-he-thought-about-leaving-the-sport-after-his-devastating-injury-during-the-2026-classics/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-18T11:44:51+00:00"
+    },
+    {
+      "title": "Rapha Men's Core Cargo Winter Tights review: all the features and quality you need at a lower price",
+      "summary": "A good execution of what really matters",
+      "url": "https://www.bikeradar.com/reviews/clothing/tights-and-leggings/rapha-mens-core-cargo-winter-tights",
+      "source": "BikeRadar Gravel",
+      "lang": "EN",
+      "category": "Technika",
+      "published": "2026-12-18T11:00:00+00:00"
+    },
+    {
+      "title": "YETI – Převodovka namísto kladky jako budoucnost high-pivotů?!",
+      "summary": "Zdá se, že klasické vodicí kladce řetězu, tolik charakteristické pro moderní biky s high-pivot řešením zadní stavby, pomalu zvoní hrana. Leda",
+      "url": "https://www.bikeandride.cz/2026/12/yeti-prevodovka-namisto-kladky-jako-budoucnost-high-pivotu/",
+      "source": "BikeAndRide.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-18T10:00:00+00:00"
+    },
+    {
+      "title": "'That’s going to be the future in cycling' – Jonas Vingegaard is strength training for the first time as a pro, but can the gym close the gap to Tadej Pogačar?",
+      "summary": "'I think the stronger you can get, the better a cyclist you are, actually. More power, hopefully, or better efficiency'",
+      "url": "https://www.cyclingnews.com/pro-cycling/training-camps/thats-going-to-be-the-future-in-cycling-jonas-vingegaard-is-strength-training-for-the-first-time-as-a-pro-but-can-the-gym-close-the-gap-to-tadej-pogacar/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Trénink",
+      "published": "2026-12-18T09:45:06+00:00"
+    },
+    {
+      "title": "'I want to do everything' – Introducing Oda Aune Gissinger, the powerful Norwegian teenager about to join the WorldTour",
+      "summary": "19-year-old joins Uno-X Mobility in 2027, with big ambitions for the Classics and time trialling",
+      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/i-want-to-do-everything-introducing-oda-aune-gissinger-the-powerful-norwegian-teenager-about-to-join-the-worldtour/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-18T09:23:15+00:00"
+    },
+    {
+      "title": "These Albion jackets could transform my ultra-racing and bikepacking setup",
+      "summary": "Get the lowdown on an Albion waterproof, two insulated jackets and an intriguing hoodie",
+      "url": "https://www.bikeradar.com/first-look-friday/albion-kit",
+      "source": "BikeRadar MTB",
+      "lang": "EN",
+      "category": "Gravel",
+      "published": "2026-12-18T07:00:00+00:00"
+    },
+    {
+      "title": "'Because I want to race' - Lotte Kopecky’s Tour Down Under debut set to break training camp monotony as Belgian superstar gets ready for a busy spring",
+      "summary": "The 2023 and 2024 World Champion announces her early season race calendar across the road and track",
+      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/because-i-want-to-race-lotte-kopeckys-tour-down-under-debut-set-to-break-training-camp-monotony-as-belgian-superstar-gets-ready-for-a-busy-spring/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Trénink",
+      "published": "2026-12-18T05:56:25+00:00"
+    },
     {
       "title": "Giant set to resume sending products manufactured in Taiwan to United States after lifting of order that has blocked supply for over a year",
       "summary": "'Giant's high-end manufacturing sites in Taiwan are once again fully integrated into our global production network, restoring steady supply of flagship models to the U.S. market' says the company",
@@ -9,6 +81,15 @@
       "lang": "EN",
       "category": "Závody",
       "published": "2026-12-18T04:14:27+00:00"
+    },
+    {
+      "title": "Přestoupí Seixas do týmu Lease a Bike? Vingegaard by s francouzským supertalentem závodil rád",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/prestoupi-seixas-do-tymu-lease-a-bike-vingegaard-by-s-francouzskym-supertalentem-zavodil-rad",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-18"
     },
     {
       "title": "🚴 Poznej Prahu z jiné perspektivy: 40 km z Holešovic do Braníka bez aut a stresu",
@@ -225,6 +306,15 @@
       "lang": "EN",
       "category": "Trénink",
       "published": "2026-12-17T00:00:00+00:00"
+    },
+    {
+      "title": "Víte, že Pepa Dressler je vlastně Jirka? A napsal o něm knížku pro děti",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/vite-ze-pepa-dressler-je-vlastne-jirka-a-napsal-o-nem-knizku-pro-deti/kategorie/clanky-ostatni",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-17"
     },
     {
       "title": "SP XCM 2027 posiluje. Přichází Lidl-Trek, Scott-Sram i Pinarello, ve hře je rekordních 100 tisíc eur",
@@ -965,15 +1055,6 @@
       "published": "2026-12-14"
     },
     {
-      "title": "Nešťastná třináctka Zemanové v cyklokrosové premiéře v Glasgowě. Vyletěla až mezi diváky… Ženám letos vládne její italská kamarádka Casasola",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/nestastna-trinactka-zemanove-v-cyklokrosove-premiere-v-glasgowe-vyletela-az-mezi-divaky…-zenam-letos-vladne-jeji-italska-kamaradka-casasola",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-14"
-    },
-    {
       "title": "‘I didn't expect it’ – Emiel Verstrynge surprises himself with second at Glasgow World Cup in first cyclo-cross race this season",
       "summary": "Belgian is looking ahead to a busy Christmas campaign racing after two-month break",
       "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-didnt-expect-it-emiel-verstrynge-surprises-himself-with-second-in-glasgow-in-first-cyclo-cross-race-this-season/",
@@ -1514,15 +1595,6 @@
       "published": "2026-12-10T03:18:51+00:00"
     },
     {
-      "title": "Zemětřesení ve světovém XCO pokračuje: Wilier a Mondraker opouštějí své projekty",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/zemetreseni-ve-svetovem-xco-pokracuje-wilier-a-mondraker-opousteji-sve-projekty/kategorie/tymy-a-kluby",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-10"
-    },
-    {
       "title": "Poslední rozloučení s Karlem Říhou",
       "summary": "",
       "url": "https://cykl.cz/posledni-rozlouceni-s-karlem-rihou",
@@ -1547,6 +1619,15 @@
       "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Závody",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Zemětřesení ve světovém XCO pokračuje: Wilier a Mondraker opouštějí své projekty",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/zemetreseni-ve-svetovem-xco-pokracuje-wilier-a-mondraker-opousteji-sve-projekty/kategorie/tymy-a-kluby",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
       "published": "2026-12-10"
     },
     {
@@ -2808,87 +2889,6 @@
       "lang": "EN",
       "category": "Gravel",
       "published": "2026-12-02T13:21:14+00:00"
-    },
-    {
-      "title": "'What stood out was how he reads a race' – Mattie Dodd gets call-up from Netcompany Ineos in first graduation from development squad",
-      "summary": "22-year-old all-rounder says he grew up 'idolising Team Sky'",
-      "url": "https://www.cyclingnews.com/pro-cycling/transfers/what-stood-out-was-how-he-reads-a-race-mattie-dodd-gets-call-up-from-netcompany-ineos-in-first-graduation-from-development-squad/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-02T12:00:12+00:00"
-    },
-    {
-      "title": "Merida confirms development of a lighter Reacto race bike for Soudal-QuickStep and AG Insurance-Soudal teams for 2027",
-      "summary": "Jasper Stuyven has already been spotted testing the new bike, which sheds 150g from the frame and fork",
-      "url": "https://www.bikeradar.com/news/merida-confirms-new-reacto-team-bike",
-      "source": "BikeRadar",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-02T09:59:34+00:00"
-    },
-    {
-      "title": "VYZKOUŠENO: bunda Mons Royale Diversion Merino Wind Jacket",
-      "summary": "Jsou svršky, které umí jasně vypovědět o svých vlastnostech už na pohled, a jízda je pak jen jemně upřesní. Přesně do ... The post VYZKOUŠENO: bunda Mons Royale Diversion Merino Wind Jacket appeared first on iVELO .",
-      "url": "https://www.ivelo.cz/test-bunda-mons-royale-diversion-merino-wind-jacket-2/",
-      "source": "iVELO.cz",
-      "lang": "CS",
-      "category": "Technika",
-      "published": "2026-12-02T07:09:11+00:00"
-    },
-    {
-      "title": "Malevil Cup 2027 po 14 letech do Lužických hor vrací Mistrovství ČR v MTB maratonu",
-      "summary": "Osmadvacátý ročník Malevil Cupu nabídne v sobotu 12. června 2027 souboj o domácí mistrovské tituly. Na startu se potkají elitní závodníci, ... The post Malevil Cup 2027 po 14 letech do Lužických hor vrací Mistrovství ČR ",
-      "url": "https://www.ivelo.cz/malevil-cup-2027-mistrovstvi-cr-mtb-maratonu/",
-      "source": "iVELO.cz",
-      "lang": "CS",
-      "category": "Technika",
-      "published": "2026-12-02T06:51:07+00:00"
-    },
-    {
-      "title": "Moravskoslezský kraj dá obcím na cyklostezky 33 milionů, méně než loni",
-      "summary": "The post Moravskoslezský kraj dá obcím na cyklostezky 33 milionů, méně než loni appeared first on Městem na kole .",
-      "url": "https://mestemnakole.cz/2026/12/moravskoslezsky-kraj-da-obcim-na-cyklostezky-33-milionu-mene-nez-loni/",
-      "source": "Městem na kole",
-      "lang": "CS",
-      "category": "Cyklodoprava",
-      "published": "2026-12-02T04:53:14+00:00"
-    },
-    {
-      "title": "Kdyby věděli, kolik mi je, svěťák by mě nenechali dělat, směje se Tomáš Ježek",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/kdyby-vedeli-kolik-mi-je-svetak-by-me-nenechali-delat-smeje-se-tomas-jezek/kategorie/clanky-ostatni",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-02"
-    },
-    {
-      "title": "Po světových pohárech zpět na domácí scénu. Seriál Janev Cup míří do Kolína",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/po-svetovych-poharech-zpet-na-domaci-scenu-serial-janev-cup-miri-do-kolina/kategorie/cyklokros-cesky-pohar",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-02"
-    },
-    {
-      "title": "Whyte – britský recept na zábavu v terénu",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/whyte-britsky-recept-na-zabavu-v-terenu/kategorie/tech-news",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-02"
-    },
-    {
-      "title": "French team's sponsor honours 'panache, determination, fighting spirit' with renewal through 2030",
-      "summary": "Cofidis aiming to rejoin WorldTour in 2029",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/french-teams-sponsor-honours-panache-determination-fighting-spirit-with-renewal-through-2030/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-01T17:04:39+00:00"
     },
     {
       "title": "Co nabízí Mapy.com premium?",
