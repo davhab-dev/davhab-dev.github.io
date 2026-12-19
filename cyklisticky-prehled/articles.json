@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:45:35.475155+00:00",
+  "updated": "2026-12-19T05:25:28.661439+00:00",
   "articles": [
     {
       "title": "NUKEPROOF Mega V4 „Zimblake“ – Famózní limitka!",
@@ -3153,7 +3153,6 @@
     }
   ],
   "source_errors": [
-    "NaKole.cz: HTTP Error 403: Forbidden",
-    "Bikepacking.cz: <urlopen error [Errno 101] Network is unreachable>"
+    "NaKole.cz: HTTP Error 403: Forbidden"
   ]
 }
