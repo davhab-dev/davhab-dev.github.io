@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:33:45.997809+00:00",
+  "updated": "2026-12-20T23:40:52.433255+00:00",
   "articles": [
     {
       "title": "Stan Dewulf sustained multiple fractures and ligament tear in training crash",
@@ -110,6 +110,15 @@
       "published": "2026-12-20T04:42:49+00:00"
     },
     {
+      "title": "Písečné duny v Koksijde cyklokrosový svět nezměnily. Dál kraluje Van der Poel a Casasola. Nejlepší Češka Zemanová potvrdila top 10",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/pisecne-duny-v-koksijde-cyklokrosovy-svet-nezmenily-dal-kraluje-van-der-poel-a-casasola-nejlepsi-ceska-zemanova-potvrdila-top-10",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-20"
+    },
+    {
       "title": "Nemůžeme mít dvacet vítězek. Pokud prohrajeme, ale budeme bojovat jako tygři, budu spokojený, říká Stam",
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/nemuzeme-mit-dvacet-vitezek-pokud-prohrajeme-ale-budeme-bojovat-jako-tygri-budu-spokojeny-rika-stam",
@@ -134,6 +143,24 @@
       "source": "RoadCycling.cz",
       "lang": "CS",
       "category": "Závody",
+      "published": "2026-12-20"
+    },
+    {
+      "title": "Konec krosového Cruxu. Specialized vsadil všechno na gravel, co to znamená pro krosaře?",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a29545-c5d4-71da-af26-fa1e2b97d440/konec-krosoveho-cruxu-specialized-vsadil-vsechno-na-gravel-co-to-znamena-pro-krosare",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Gravel",
+      "published": "2026-12-20"
+    },
+    {
+      "title": "Bukovský třetí v Koksijde, Zemanová zpět v elitní desítce. Český junior smazal ztrátu na čelo Světového poháru",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a294e3-4bc3-7348-8469-1ef549d7c378/bukovsky-treti-v-koksijde-zemanova-zpet-v-elitni-desitce",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Cyklistika",
       "published": "2026-12-20"
     },
     {
@@ -243,6 +270,15 @@
       "lang": "CS",
       "category": "Autorské blogy",
       "published": "2026-12-19T09:00:00+00:00"
+    },
+    {
+      "title": "Hlavní město diamantů Antverpy oslnil záblesk toho největšího Van der Poela. Aneb cyklokrosový král všech dob je zpátky. Van Aerta předjel ještě Del Grosso. Ženám dál vládne Casasola",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/hlavni-mesto-diamantu-antverpy-oslnil-zablesk-toho-nejvetsiho-van-der-poela-aneb-cyklokrosovy-kral-vsech-dob-je-zpatky-van-aerta-predjel-jeste-del-grosso-zenam-dal-vladne-casasola",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-19"
     },
     {
       "title": "Už je zcela zdravý, zranění mu výkonnost nesnížila, říkají o Pogačarovi jeho trenéři",
@@ -737,24 +773,6 @@
       "source": "RoadCycling.cz",
       "lang": "CS",
       "category": "Gravel",
-      "published": "2026-12-17"
-    },
-    {
-      "title": "Chci to ještě jednou zkusit, říká Vingegaard, který se v příštím roce opět zaměří na Tour de France",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/chci-to-jeste-jednou-zkusit-rika-vingegaard-ktery-se-v-pristim-roce-opet-zameri-na-tour-de-france",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-17"
-    },
-    {
-      "title": "Tudor představil cíle na příští rok. Na Giru bude lídrem Rondel, na Tour se pojede na Storera a De Lie se soustředí na klasiky",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/tudor-predstavil-cile-na-pristi-rok-na-giru-bude-lidrem-rondel-na-tour-se-pojede-na-storera-a-de-lie-se-soustredi-na-klasiky",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
       "published": "2026-12-17"
     },
     {
@@ -2894,24 +2912,6 @@
       "title": "Cannondale SuperX LTD – poprvé s technologií Classified",
       "summary": "",
       "url": "https://mtbs.cz/clanek/cannondale-superx-ltd-poprve-s-technologii-classified/kategorie/tech-news",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "Technika",
-      "published": "2026-12-04"
-    },
-    {
-      "title": "Zemřel Yozo Shimano, muž, který stál u zrodu legendární sady XT",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/zemrel-yozo-shimano-muz-ktery-stal-u-zrodu-legendarni-sady-xt/kategorie/clanky-ostatni",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-04"
-    },
-    {
-      "title": "Malevil Cup 2027: Po 14 letech se do Lužických hor vrací Mistrovství ČR v MTB maratonu",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/malevil-cup-2027-po-14-letech-se-do-luzickych-hor-vraci-mistrovstvi-cr-v-mtb-maratonu/kategorie/xcm-ostatni-zavody",
       "source": "MTBS.cz",
       "lang": "CS",
       "category": "Technika",
