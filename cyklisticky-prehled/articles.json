@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:40:52.433255+00:00",
+  "updated": "2026-12-21T05:51:55.863622+00:00",
   "articles": [
     {
       "title": "Stan Dewulf sustained multiple fractures and ligament tear in training crash",
@@ -110,6 +110,24 @@
       "published": "2026-12-20T04:42:49+00:00"
     },
     {
+      "title": "Konec krosového Cruxu. Specialized vsadil všechno na gravel, co to znamená pro krosaře?",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a29545-c5d4-71da-af26-fa1e2b97d440/konec-krosoveho-cruxu-specialized-vsadil-vsechno-na-gravel-co-to-znamena-pro-krosare",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Gravel",
+      "published": "2026-12-20"
+    },
+    {
+      "title": "Bukovský třetí v Koksijde, Zemanová zpět v elitní desítce. Český junior smazal ztrátu na čelo Světového poháru",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a294e3-4bc3-7348-8469-1ef549d7c378/bukovsky-treti-v-koksijde-zemanova-zpet-v-elitni-desitce",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Cyklistika",
+      "published": "2026-12-20"
+    },
+    {
       "title": "Písečné duny v Koksijde cyklokrosový svět nezměnily. Dál kraluje Van der Poel a Casasola. Nejlepší Češka Zemanová potvrdila top 10",
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/pisecne-duny-v-koksijde-cyklokrosovy-svet-nezmenily-dal-kraluje-van-der-poel-a-casasola-nejlepsi-ceska-zemanova-potvrdila-top-10",
@@ -143,24 +161,6 @@
       "source": "RoadCycling.cz",
       "lang": "CS",
       "category": "Závody",
-      "published": "2026-12-20"
-    },
-    {
-      "title": "Konec krosového Cruxu. Specialized vsadil všechno na gravel, co to znamená pro krosaře?",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a29545-c5d4-71da-af26-fa1e2b97d440/konec-krosoveho-cruxu-specialized-vsadil-vsechno-na-gravel-co-to-znamena-pro-krosare",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Gravel",
-      "published": "2026-12-20"
-    },
-    {
-      "title": "Bukovský třetí v Koksijde, Zemanová zpět v elitní desítce. Český junior smazal ztrátu na čelo Světového poháru",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a294e3-4bc3-7348-8469-1ef549d7c378/bukovsky-treti-v-koksijde-zemanova-zpet-v-elitni-desitce",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Cyklistika",
       "published": "2026-12-20"
     },
     {
@@ -767,21 +767,21 @@
       "published": "2026-12-17"
     },
     {
-      "title": "Klasiky, návrat na Tour de France a Vueltu, ale také gravel. Van Aert představil svoje plány na příští rok",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/klasiky-navrat-na-tour-de-france-a-vueltu-ale-take-gravel-van-aert-predstavil-svoje-plany-na-pristi-rok",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Gravel",
-      "published": "2026-12-17"
-    },
-    {
       "title": "Lidl-Trek nastínil plány pro rok 2027. Na každé Grand Tour vsadí na dva lídry",
       "summary": "",
       "url": "https://cyklorepublic.cz/clanky/01a28504-ab48-723b-aa77-06221364092b/lidl-trek-nastinil-plany-pro-rok-2027-na-kazde-grand-tour-vsadi-na-dva-lidry",
       "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Cyklistika",
+      "published": "2026-12-17"
+    },
+    {
+      "title": "Klasiky, návrat na Tour de France a Vueltu, ale také gravel. Van Aert představil svoje plány na příští rok",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/klasiky-navrat-na-tour-de-france-a-vueltu-ale-take-gravel-van-aert-predstavil-svoje-plany-na-pristi-rok",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Gravel",
       "published": "2026-12-17"
     },
     {
@@ -3153,6 +3153,7 @@
     }
   ],
   "source_errors": [
-    "NaKole.cz: HTTP Error 403: Forbidden"
+    "NaKole.cz: HTTP Error 403: Forbidden",
+    "RoadCycling.cz: <urlopen error timed out>"
   ]
 }
