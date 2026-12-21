@@ -1,6 +1,96 @@
 {
-  "updated": "2026-12-21T05:51:55.863622+00:00",
+  "updated": "2026-12-21T15:42:21.589367+00:00",
   "articles": [
+    {
+      "title": "This £80 Patagonia sun hoody got me round a scorching 850km ultra-endurance race in Spain | Oscar Huckle’s Gear of the Year 2026",
+      "summary": "This sun hoody has become a hot-weather gravel and mountain-biking staple – and it isn’t cycling-specific",
+      "url": "https://www.bikeradar.com/features/opinion/oscar-huckle-gear-of-the-year-2026",
+      "source": "BikeRadar MTB",
+      "lang": "EN",
+      "category": "Gravel",
+      "published": "2026-12-21T15:00:00+00:00"
+    },
+    {
+      "title": "Wout van Aert adds an extra Cyclo-cross World Cup to his calendar – and it's one that Mathieu van der Poel isn't racing",
+      "summary": "Belgian will race in Namur on December 27, in a potential bid to grab a win in a Van der Poel-free race",
+      "url": "https://www.cyclingnews.com/pro-cycling/racing/wout-van-aert-adds-an-extra-cyclo-cross-world-cup-to-his-calendar-and-its-one-that-mathieu-van-der-poel-isnt-racing/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-21T13:22:07+00:00"
+    },
+    {
+      "title": "NUKEPROOF Tracker FS – Mega DNA za SUPER peníze!",
+      "summary": "Po pátečním představení barevné speciality Nukeproof Mega V4 „Zimblake“ přicházíme s další zajímavou novinkou z této „nukleární“ stáje. Tentokrát v",
+      "url": "https://www.bikeandride.cz/2026/12/nukeproof-tracker-fs-mega-dna-za-super-penize/",
+      "source": "BikeAndRide.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-21T11:22:41+00:00"
+    },
+    {
+      "title": "Crankbrothers Stamp EVO review: pricey flat pedals with replaceable bashguards, but you'll find more grip elsewhere",
+      "summary": "Well-considered flat pedals that are designed to last",
+      "url": "https://www.bikeradar.com/pedals/crankbrothers-stamp-evo-flat-pedals",
+      "source": "BikeRadar MTB",
+      "lang": "EN",
+      "category": "Technika",
+      "published": "2026-12-21T10:00:00+00:00"
+    },
+    {
+      "title": "'What we're doing is not simple' – Jonathan Vaughters says underdog EF Education-EasyPost are going 'back to the future' to beat the big-budget teams in 2027",
+      "summary": "Team boss reflects on cycling's reform efforts, Richard Carapaz's departure, and a roster of riders taking their first or second chance at results",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/what-were-doing-is-not-simple-jonathan-vaughters-says-underdog-ef-education-easypost-are-going-back-to-the-future-to-beat-the-big-budget-teams-in-2027/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-21T09:15:34+00:00"
+    },
+    {
+      "title": "TEST: umožní rukavice 100% ITRACK dokonale vnímat kolo?",
+      "summary": "Jistota a citlivost úchopu gripu bez jakékoli známky omezení, to jsou rukavice iTrack z nabídky značky 100%. Cílí na uživatele, kteří ... The post TEST: umožní rukavice 100% ITRACK dokonale vnímat kolo? appeared first on",
+      "url": "https://www.ivelo.cz/test-rukavice-100-itrack/",
+      "source": "iVELO.cz",
+      "lang": "CS",
+      "category": "Technika",
+      "published": "2026-12-21T07:36:53+00:00"
+    },
+    {
+      "title": "Magnetické pedály? Ano! Magped Sport2 nejsou nášlapy ani platformy",
+      "summary": "Platformy mi nesedí, neumím to na nich, ale bojím se nášlapných pedálů. Co budu dělat? O těchto obavách cyklistů uvažoval rakouský ... The post Magnetické pedály? Ano! Magped Sport2 nejsou nášlapy ani platformy appeared ",
+      "url": "https://www.ivelo.cz/test-pedaly-magped-sport2/",
+      "source": "iVELO.cz",
+      "lang": "CS",
+      "category": "Technika",
+      "published": "2026-12-21T06:24:32+00:00"
+    },
+    {
+      "title": "VIDEO: Andy Mitaš – Till The Thaw - poslední pojezd před zimou",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/video-andy-mitas-till-the-thaw-posledni-pojezd-pred-zimou/kategorie/clanky-ostatni",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-21"
+    },
+    {
+      "title": "Scott Voltage LE – první Avinox u Scottu, ale na úkor originality?",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/scott-voltage-le-prvni-avinox-u-scottu-ale-na-ukor-originality/kategorie/tech-news",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-21"
+    },
+    {
+      "title": "Brennan sní o vítězství v úvodní etapě Tour de France. Je to možná jeho jediná příležitost obléknout žlutý dres před britskými fanoušky",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/brennan-sni-o-vitezstvi-v-uvodni-etape-tour-de-france-je-to-mozna-jeho-jedina-prilezitost-obleknout-zluty-dres-pred-britskymi-fanousky",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-21"
+    },
     {
       "title": "Stan Dewulf sustained multiple fractures and ligament tear in training crash",
       "summary": "Belgian set for lengthy recovery adding to an injury-hit year ahead of his move to Lotto Intermarché.",
@@ -110,24 +200,6 @@
       "published": "2026-12-20T04:42:49+00:00"
     },
     {
-      "title": "Konec krosového Cruxu. Specialized vsadil všechno na gravel, co to znamená pro krosaře?",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a29545-c5d4-71da-af26-fa1e2b97d440/konec-krosoveho-cruxu-specialized-vsadil-vsechno-na-gravel-co-to-znamena-pro-krosare",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Gravel",
-      "published": "2026-12-20"
-    },
-    {
-      "title": "Bukovský třetí v Koksijde, Zemanová zpět v elitní desítce. Český junior smazal ztrátu na čelo Světového poháru",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a294e3-4bc3-7348-8469-1ef549d7c378/bukovsky-treti-v-koksijde-zemanova-zpet-v-elitni-desitce",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Cyklistika",
-      "published": "2026-12-20"
-    },
-    {
       "title": "Písečné duny v Koksijde cyklokrosový svět nezměnily. Dál kraluje Van der Poel a Casasola. Nejlepší Češka Zemanová potvrdila top 10",
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/pisecne-duny-v-koksijde-cyklokrosovy-svet-nezmenily-dal-kraluje-van-der-poel-a-casasola-nejlepsi-ceska-zemanova-potvrdila-top-10",
@@ -161,6 +233,24 @@
       "source": "RoadCycling.cz",
       "lang": "CS",
       "category": "Závody",
+      "published": "2026-12-20"
+    },
+    {
+      "title": "Konec krosového Cruxu. Specialized vsadil všechno na gravel, co to znamená pro krosaře?",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a29545-c5d4-71da-af26-fa1e2b97d440/konec-krosoveho-cruxu-specialized-vsadil-vsechno-na-gravel-co-to-znamena-pro-krosare",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Gravel",
+      "published": "2026-12-20"
+    },
+    {
+      "title": "Bukovský třetí v Koksijde, Zemanová zpět v elitní desítce. Český junior smazal ztrátu na čelo Světového poháru",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a294e3-4bc3-7348-8469-1ef549d7c378/bukovsky-treti-v-koksijde-zemanova-zpet-v-elitni-desitce",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Cyklistika",
       "published": "2026-12-20"
     },
     {
@@ -270,6 +360,15 @@
       "lang": "CS",
       "category": "Autorské blogy",
       "published": "2026-12-19T09:00:00+00:00"
+    },
+    {
+      "title": "TEST: cenově atraktivní cyklocomputer Coospo CS600 GPS Bike",
+      "summary": "Zařízení Coospo CS600 jsem měl na kole zhruba dva a půl měsíce a za tu dobu se mnou absolvoval kratší vyjížďky ... The post TEST: cenově atraktivní cyklocomputer Coospo CS600 GPS Bike appeared first on iVELO .",
+      "url": "https://www.ivelo.cz/test-cyklocomputer-coospo-cs600-gps-bike/",
+      "source": "iVELO.cz",
+      "lang": "CS",
+      "category": "Technika",
+      "published": "2026-12-19T06:22:47+00:00"
     },
     {
       "title": "Hlavní město diamantů Antverpy oslnil záblesk toho největšího Van der Poela. Aneb cyklokrosový král všech dob je zpátky. Van Aerta předjel ještě Del Grosso. Ženám dál vládne Casasola",
@@ -407,8 +506,8 @@
       "published": "2026-12-18T11:00:00+00:00"
     },
     {
-      "title": "YETI – Převodovka namísto kladky jako budoucnost high-pivotů?!",
-      "summary": "Zdá se, že klasické vodicí kladce řetězu, tolik charakteristické pro moderní biky s high-pivot řešením zadní stavby, pomalu zvoní hrana. Leda",
+      "title": "YETI – Převodovka namísto kladky jako budoucnost High-pivotů?!",
+      "summary": "Zdá se, že klasické vodicí kladce řetězu, tolik charakteristické pro moderní biky s High-pivot řešením zadní stavby, pomalu zvoní hrana. Leda",
       "url": "https://www.bikeandride.cz/2026/12/yeti-prevodovka-namisto-kladky-jako-budoucnost-high-pivotu/",
       "source": "BikeAndRide.cz",
       "lang": "CS",
@@ -459,6 +558,15 @@
       "lang": "EN",
       "category": "Závody",
       "published": "2026-12-18T04:14:27+00:00"
+    },
+    {
+      "title": "TEST: Specialized Crux 5 S-Level",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/test-specialized-crux-5-level/kategorie/testy-recenze",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "Technika",
+      "published": "2026-12-18"
     },
     {
       "title": "Cyklokrosový svěťák se vrací do své Mekky. Belgický dvoják okoření Van der Poel i Van Aert",
@@ -773,15 +881,6 @@
       "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Cyklistika",
-      "published": "2026-12-17"
-    },
-    {
-      "title": "Klasiky, návrat na Tour de France a Vueltu, ale také gravel. Van Aert představil svoje plány na příští rok",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/klasiky-navrat-na-tour-de-france-a-vueltu-ale-take-gravel-van-aert-predstavil-svoje-plany-na-pristi-rok",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Gravel",
       "published": "2026-12-17"
     },
     {
@@ -1370,15 +1469,6 @@
       "published": "2026-12-14"
     },
     {
-      "title": "Bývalý viceprezident Specializedu rozjíždí nový byznys s levnými koly",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/byvaly-viceprezident-specializedu-rozjizdi-novy-byznys-s-levnymi-koly/kategorie/tech-news",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-14"
-    },
-    {
       "title": "Řídítka Deda úsporně i pro náročné",
       "summary": "",
       "url": "https://cykl.cz/riditka-deda-usporne-i-pro-narocne",
@@ -1392,6 +1482,15 @@
       "summary": "",
       "url": "https://www.mtbiker.cz/clanky/132244/detska-kola-pod-stromecek-od-prvnich-metru-az-po-horsky-trail.html",
       "source": "MTBIKER.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "Bývalý viceprezident Specializedu rozjíždí nový byznys s levnými koly",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/byvaly-viceprezident-specializedu-rozjizdi-novy-byznys-s-levnymi-koly/kategorie/tech-news",
+      "source": "MTBS.cz",
       "lang": "CS",
       "category": "MTB",
       "published": "2026-12-14"
@@ -1514,21 +1613,21 @@
       "published": "2026-12-13T11:32:03+00:00"
     },
     {
-      "title": "Sam Gaze končí v Alpecinu. Od roku 2027 se naplno vrací na biky",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/sam-gaze-konci-v-alpecinu-od-roku-2027-se-naplno-vraci-na-biky/kategorie/tymy-a-kluby",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-13"
-    },
-    {
       "title": "Bikepacking bez filtrů: Z Gravel Wednesday až na Grossglockner",
       "summary": "",
       "url": "https://www.mtbiker.cz/clanky/132219/bikepacking-bez-filtru-z-gravel-wednesday-az-na-grossglockner.html",
       "source": "MTBIKER.cz",
       "lang": "CS",
       "category": "Gravel",
+      "published": "2026-12-13"
+    },
+    {
+      "title": "Sam Gaze končí v Alpecinu. Od roku 2027 se naplno vrací na biky",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/sam-gaze-konci-v-alpecinu-od-roku-2027-se-naplno-vraci-na-biky/kategorie/tymy-a-kluby",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
       "published": "2026-12-13"
     },
     {
@@ -1620,6 +1719,15 @@
       "lang": "EN",
       "category": "Závody",
       "published": "2026-12-11T20:58:03+00:00"
+    },
+    {
+      "title": "Král Šumavy otevřel registrace. Nové trasy zavedou bikery do staronového cíle",
+      "summary": "V sobotu 29. května 2027 se v Klatovech pojede 34. ročník maratonu horských kol AUTHOR Král Šumavy, memoriálu Františka Šraita. Registrace ... The post Král Šumavy otevřel registrace. Nové trasy zavedou bikery do starono",
+      "url": "https://www.ivelo.cz/kral-sumavy-2027-otevrel-registrace/",
+      "source": "iVELO.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-11T19:58:01+00:00"
     },
     {
       "title": "Král Šumavy otevřel registrace. Nové trasy zavedou bikery do staronového cíle",
@@ -2810,114 +2918,6 @@
       "published": "2026-12-04T16:36:04+00:00"
     },
     {
-      "title": "'I sometimes felt there was a lack of listening' – David Gaudu says Groupama-FDJ United team didn't understand 'severe fatigue' which held him back in 2026",
-      "summary": "'These were underlying feelings that didn't show up in the medical data' French racer says",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-sometimes-felt-there-was-a-lack-of-listening-david-gaudu-says-groupama-fdj-united-team-didnt-understand-severe-fatigue-which-held-him-back-in-2026/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-04T16:29:31+00:00"
-    },
-    {
-      "title": "TEST: gripy Ergon GDH Vali Höll Edition",
-      "summary": "Říká vám něco jméno Vali Höll v názvu gripů Ergon? Na jejich vývoji se podílel například australský sjezdař Troy Brosnan nebo ... The post TEST: gripy Ergon GDH Vali Höll Edition appeared first on iVELO .",
-      "url": "https://www.ivelo.cz/test-gripy-ergon-gdh-vali-holl-edition/",
-      "source": "iVELO.cz",
-      "lang": "CS",
-      "category": "Technika",
-      "published": "2026-12-04T15:09:58+00:00"
-    },
-    {
-      "title": "27km of gravel in store as more details of 2028 Tour de France opening stages emerge",
-      "summary": "Expect time gaps early in the race with gravel trails and punchy climbs confirmed for Grand Départ in Champagne country",
-      "url": "https://www.cyclingnews.com/pro-cycling/racing/27km-of-gravel-in-store-as-more-details-of-2028-tour-de-france-opening-stages-emerge/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Gravel",
-      "published": "2026-12-04T14:37:52+00:00"
-    },
-    {
-      "title": "Meet Kerry MacPhee: the ultra-distance racer who's taking the world's toughest ultra-races by storm",
-      "summary": "We speak to the inspirational ultra-racer from the Outer Hebrides to find out more about what makes her tick",
-      "url": "https://www.bikeradar.com/features/kerry-macphee-newcomer-of-the-year-2026",
-      "source": "BikeRadar MTB",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-04T14:00:00+00:00"
-    },
-    {
-      "title": "'Excited to find my feet again' – Down but far from out as 2025 Australian champion Lucinda Stewart sweeps up Tour of Bright women's criterium",
-      "summary": "National criterium champion Jensen Plowright claims men's victory after crash at front and lapping of field leaves four fighting for the win",
-      "url": "https://www.cyclingnews.com/pro-cycling/racing/excited-to-find-my-feet-again-down-but-far-from-out-as-2025-australian-champion-lucinda-stewart-sweeps-up-tour-of-bright-womens-criterium/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-04T13:37:48+00:00"
-    },
-    {
-      "title": "Chilean race ends in chaos as traffic jam stops the breakaway and finish line is laid with seconds to spare",
-      "summary": "No riders were injured in the incidents during race's second stage in Concepción",
-      "url": "https://www.cyclingnews.com/pro-cycling/racing/chilean-race-ends-in-chaos-as-traffic-jam-stops-the-breakaway-and-finish-line-is-laid-with-seconds-to-spare/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-04T12:54:46+00:00"
-    },
-    {
-      "title": "'A mixture of grief and relief' – Olympic, World, and European champion Elinor Barker retires from racing after training crash",
-      "summary": "Welsh track and road racer decides to retire at the age of 32",
-      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/a-mixture-of-grief-and-relief-olympic-world-and-european-champion-elinor-barker-retires-from-racing-after-training-crash/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Trénink",
-      "published": "2026-12-04T11:14:55+00:00"
-    },
-    {
-      "title": "'I'm confident it will give us more options to challenge them' – Kasper Asgreen hopes strength in depth at NSN can challenge Van der Poel and Pogačar in the Classics",
-      "summary": "Former Tour of Flanders winner will link up with Biniam Girmay at new team while also setting sights on time trials",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/im-confident-it-will-give-us-more-options-to-challenge-them-kasper-asgreen-hopes-strength-in-depth-at-nsn-can-challenge-van-der-poel-and-pogacar-in-the-classics/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-04T10:47:13+00:00"
-    },
-    {
-      "title": "Aurélien Paret-Peintre undergoing cancer treatment after lymphoma diagnosis",
-      "summary": "Decathlon CMA CGM rider has been diagnosed with lymphoma",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/aurelien-paret-peintre-undergoing-cancer-treatment-after-lymphoma-diagnosis/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-04T10:15:58+00:00"
-    },
-    {
-      "title": "'Me and Tadej had the idea to dye our hair blonde...' – Michael Matthews answers your questions about the World Championships, Peter Sagan, motivation and more",
-      "summary": "In the latest installment of AskCN, we put our readers' questions to Michael Matthews, on everything from his new hairstyle to the races that define his career",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/me-and-tadej-had-the-idea-to-dye-our-hair-blonde-michael-matthews-answers-your-questions-about-the-world-championships-peter-sagan-motivation-and-more/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-04T02:03:27+00:00"
-    },
-    {
-      "title": "What is it about the Tour of Bright? – The terrain, firepower and future stars that elevate the Australian club-run race into a calendar highlight",
-      "summary": "Mount Buffalo stage gets even bigger in 2026 with extension of men's A stage by another 7km to include gravel section to The Horn",
-      "url": "https://www.cyclingnews.com/pro-cycling/racing/what-is-it-about-the-tour-of-bright-the-terrain-firepower-and-future-stars-that-elevate-the-australian-club-run-race-into-a-calendar-highlight/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Gravel",
-      "published": "2026-12-04T00:15:52+00:00"
-    },
-    {
-      "title": "Cannondale SuperX LTD – poprvé s technologií Classified",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/cannondale-superx-ltd-poprve-s-technologii-classified/kategorie/tech-news",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "Technika",
-      "published": "2026-12-04"
-    },
-    {
       "title": "Co nabízí Mapy.com premium?",
       "summary": "Mapy.com (dříve Mapy.cz) se pořád vylepšují a v tomhle videu se podíváme na to nejzajímavější, co přinesly poslední aktualizace a jestli už byly opraveny výškové nesrovnalosti. V rychlosti se mrkneme na to co z toho najd",
       "url": "https://kolemskolem.cz/co-nabizi-mapy-com-premium/?utm_source=rss&utm_medium=rss&utm_campaign=co-nabizi-mapy-com-premium",
@@ -3153,7 +3153,6 @@
     }
   ],
   "source_errors": [
-    "NaKole.cz: HTTP Error 403: Forbidden",
-    "RoadCycling.cz: <urlopen error timed out>"
+    "NaKole.cz: HTTP Error 403: Forbidden"
   ]
 }
