@@ -1,11 +1,20 @@
 {
-  "status": "verified",
-  "checked_at": "2026-12-21T15:31:37Z",
+  "status": "unknown",
+  "checked_at": "2026-12-22T14:10:30Z",
   "parameter_year": 2026,
   "check_type": "official_source_and_calculator_code_audit",
-  "message": "Všechny kontrolované hodnoty i sledované části implementace odpovídají pravidlům nalezeným na oficiálních zdrojích.",
+  "message": "Nepodařilo se načíst všechny oficiální zdroje; aktuálnost nelze potvrdit.",
   "changed_sources": [],
-  "errors": [],
+  "errors": [
+    {
+      "source": "financni_sprava",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "financni_sprava_qa",
+      "message": "HTTP Error 403: Forbidden"
+    }
+  ],
   "checks": [
     {
       "parameter": "employee social insurance 7.1%",
@@ -20,27 +29,27 @@
     {
       "parameter": "taxpayer credit 30,840 CZK/year",
       "source": "financni_sprava",
-      "matched": true
+      "matched": false
     },
     {
       "parameter": "taxpayer credit 2,570 CZK/month",
       "source": "financni_sprava",
-      "matched": true
+      "matched": false
     },
     {
       "parameter": "child credit 1,267 CZK/month",
       "source": "financni_sprava",
-      "matched": true
+      "matched": false
     },
     {
       "parameter": "child credit 1,860 CZK/month",
       "source": "financni_sprava",
-      "matched": true
+      "matched": false
     },
     {
       "parameter": "child credit 2,320 CZK/month",
       "source": "financni_sprava",
-      "matched": true
+      "matched": false
     },
     {
       "parameter": "minimum wage / health minimum base 22,400 CZK",
@@ -55,22 +64,22 @@
     {
       "parameter": "15%/23% tax threshold 146,901 CZK/month",
       "source": "financni_sprava",
-      "matched": true
+      "matched": false
     },
     {
       "parameter": "tax base rounds upward to hundreds above 100 CZK",
       "source": "financni_sprava",
-      "matched": true
+      "matched": false
     },
     {
       "parameter": "minimum child bonus 50 CZK",
       "source": "financni_sprava_qa",
-      "matched": true
+      "matched": false
     },
     {
       "parameter": "child bonus income threshold 11,200 CZK",
       "source": "financni_sprava_qa",
-      "matched": true
+      "matched": false
     },
     {
       "parameter": "code: social rate implementation",
@@ -123,8 +132,18 @@
       "matched": true
     }
   ],
-  "failed_parameters": [],
-  "review_required": false,
+  "failed_parameters": [
+    "taxpayer credit 30,840 CZK/year",
+    "taxpayer credit 2,570 CZK/month",
+    "child credit 1,267 CZK/month",
+    "child credit 1,860 CZK/month",
+    "child credit 2,320 CZK/month",
+    "15%/23% tax threshold 146,901 CZK/month",
+    "tax base rounds upward to hundreds above 100 CZK",
+    "minimum child bonus 50 CZK",
+    "child bonus income threshold 11,200 CZK"
+  ],
+  "review_required": true,
   "automatic_parameter_updates": false,
   "automatic_update_policy": "Legal constants are never rewritten from loosely matched web text; source drift fails closed to manual review."
 }
