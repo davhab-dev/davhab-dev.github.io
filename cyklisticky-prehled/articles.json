@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T23:05:28.734317+00:00",
+  "updated": "2026-12-22T06:50:31.138426+00:00",
   "articles": [
     {
       "title": "MarathonMan Europe 2027 expanduje do Polska, nově se bude počítat každý kilometr",
@@ -641,15 +641,6 @@
       "published": "2026-12-18"
     },
     {
-      "title": "Dárky na poslední chvíli – tohle ještě stihneš koupit",
-      "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132242/darky-na-posledni-chvili-tohle-jeste-stihnes-koupit.html",
-      "source": "MTBIKER.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-18"
-    },
-    {
       "title": "Pogačar prozradil víc o svém závodním programu. O účasti na Vueltě se rozhodne až po Tour de France",
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/pogacar-prozradil-vic-o-svem-zavodnim-programu-o-ucasti-na-vuelte-se-rozhodne-az-po-tour-de-france",
@@ -701,6 +692,15 @@
       "source": "RoadCycling.cz",
       "lang": "CS",
       "category": "Závody",
+      "published": "2026-12-18"
+    },
+    {
+      "title": "Dárky na poslední chvíli – tohle ještě stihneš koupit",
+      "summary": "",
+      "url": "https://www.mtbiker.cz/clanky/132242/darky-na-posledni-chvili-tohle-jeste-stihnes-koupit.html",
+      "source": "MTBIKER.cz",
+      "lang": "CS",
+      "category": "MTB",
       "published": "2026-12-18"
     },
     {
@@ -1172,21 +1172,21 @@
       "published": "2026-12-16"
     },
     {
-      "title": "Fyzika cyklistiky: jak nás brzdí aerodynamika",
-      "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132256/fyzika-cyklistiky-jak-nas-brzdi-aerodynamika.html",
-      "source": "MTBIKER.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-16"
-    },
-    {
       "title": "Alpecin-Premier Tech představil dresy pro rok 2027. Místo Kalasu oblékne Ekoï",
       "summary": "",
       "url": "https://cyklorepublic.cz/clanky/01a27f55-f4a7-70ac-9acf-754362855824/alpecin-premier-tech-predstavil-dresy-pro-rok-2027-misto-kalasu-oblekne-ekoi",
       "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Technika",
+      "published": "2026-12-16"
+    },
+    {
+      "title": "Fyzika cyklistiky: jak nás brzdí aerodynamika",
+      "summary": "",
+      "url": "https://www.mtbiker.cz/clanky/132256/fyzika-cyklistiky-jak-nas-brzdi-aerodynamika.html",
+      "source": "MTBIKER.cz",
+      "lang": "CS",
+      "category": "MTB",
       "published": "2026-12-16"
     },
     {
@@ -2126,21 +2126,21 @@
       "published": "2026-12-10"
     },
     {
-      "title": "Tip na výlet: Výstup na nejvyšší horu Kamnicko-Savinjských Alp – větrem ošlehaný Grintovec (2 558 m)",
-      "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132186/tip-na-vylet-vystup-na-nejvyssi-horu-kamnicko-savinjskych-alp-vetrem-oslehany-grintovec-2-558-m.html",
-      "source": "MTBIKER.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-10"
-    },
-    {
       "title": "Picnic PostNL údajně přichází o licenci WorldTour pro rok 2027",
       "summary": "",
       "url": "https://cyklorepublic.cz/clanky/01a261fa-9da1-71a8-97c5-b1ddfb26fa79/picnic-postnl-udajne-prichazi-o-licenci-worldtour-pro-rok-2027",
       "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Závody",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Tip na výlet: Výstup na nejvyšší horu Kamnicko-Savinjských Alp – větrem ošlehaný Grintovec (2 558 m)",
+      "summary": "",
+      "url": "https://www.mtbiker.cz/clanky/132186/tip-na-vylet-vystup-na-nejvyssi-horu-kamnicko-savinjskych-alp-vetrem-oslehany-grintovec-2-558-m.html",
+      "source": "MTBIKER.cz",
+      "lang": "CS",
+      "category": "MTB",
       "published": "2026-12-10"
     },
     {
@@ -2351,15 +2351,6 @@
       "published": "2026-12-09T06:54:48+00:00"
     },
     {
-      "title": "Malevil Cup 2027: Po 14 letech se do Lužických hor vrací Mistrovství ČR v MTB maratonu",
-      "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132206/malevil-cup-2027-po-14-letech-se-do-luzickych-hor-vraci-mistrovstvi-cr-v-mtb-maratonu.html",
-      "source": "MTBIKER.cz",
-      "lang": "CS",
-      "category": "Technika",
-      "published": "2026-12-09"
-    },
-    {
       "title": "MarathonMan Europe 2027: Šest závodů, čtyři země a nová výzva v Polsku!",
       "summary": "",
       "url": "https://cyklorepublic.cz/clanky/01a25c96-9529-706e-8499-5dbce1f4ffa4/marathonman-europe-2027-sest-zavodu-ctyri-zeme-a-nova-vyzva-v-polsku",
@@ -2375,6 +2366,15 @@
       "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Cyklistika",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Malevil Cup 2027: Po 14 letech se do Lužických hor vrací Mistrovství ČR v MTB maratonu",
+      "summary": "",
+      "url": "https://www.mtbiker.cz/clanky/132206/malevil-cup-2027-po-14-letech-se-do-luzickych-hor-vraci-mistrovstvi-cr-v-mtb-maratonu.html",
+      "source": "MTBIKER.cz",
+      "lang": "CS",
+      "category": "Technika",
       "published": "2026-12-09"
     },
     {
@@ -3153,6 +3153,7 @@
     }
   ],
   "source_errors": [
-    "NaKole.cz: HTTP Error 403: Forbidden"
+    "NaKole.cz: HTTP Error 403: Forbidden",
+    "MTBIKER.cz: HTTP Error 403: Forbidden"
   ]
 }
