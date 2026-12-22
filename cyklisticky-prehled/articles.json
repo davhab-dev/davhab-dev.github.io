@@ -1,9 +1,18 @@
 {
-  "updated": "2026-12-22T15:57:05.566099+00:00",
+  "updated": "2026-12-22T21:32:35.976045+00:00",
   "articles": [
     {
+      "title": "Ireland and Mongolia among nations hosting debut events on 2027 UCI Gravel World Series calendar",
+      "summary": "Belgian Waffle Ride Utah newest among four events in North America for UCI Super Worlds qualification",
+      "url": "https://www.cyclingnews.com/pro-cycling/racing/ireland-and-mongolia-among-nations-hosting-debut-events-on-2027-uci-gravel-world-series-calendar/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Gravel",
+      "published": "2026-12-22T19:46:52+00:00"
+    },
+    {
       "title": "X2O Trofee Hofstade: Gerben Kuypers stuns with powerful late-race attack to secure solo victory in elite men's race",
-      "summary": "Joris Nieuwenhuis second, series leader Vanthourenhout third in chase-group sprint",
+      "summary": "Joris Nieuwenhuis second, series leader Michael Vanthourenhout third in chase-group sprint",
       "url": "https://www.cyclingnews.com/races/x2o-trofee-hofstade-plage-cross-2026/elite-men/results/",
       "source": "Cyclingnews",
       "lang": "EN",
@@ -47,7 +56,7 @@
       "published": "2026-12-22T13:40:05+00:00"
     },
     {
-      "title": "Gravel cycling was handed a blank sheet of paper and copied road racing's homework – here's how I'd fix it before it's too late",
+      "title": "Gravel cycling was handed a blank sheet of paper and copied road racing's homework – Here's how I'd fix it before it's too late",
       "summary": "In less than a decade, gravel has fallen into the same traps as road cycling – a power imbalance, mismatched priorities, and an illogical calendar. It's still in diapers, though, and has the chance to start afresh, write",
       "url": "https://www.cyclingnews.com/pro-cycling/racing/gravel-cycling-was-handed-a-blank-sheet-of-paper-and-copied-road-racings-homework-heres-how-id-fix-it-before-its-too-late/",
       "source": "Cyclingnews",
@@ -92,6 +101,15 @@
       "published": "2026-12-22T09:14:53+00:00"
     },
     {
+      "title": "Česká Enduro Serie slaví patnáctiny. Otěže přebírá Kamil Tatarkovič",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/ceska-enduro-serie-slavi-patnactiny-oteze-prebira-kamil-tatarkovic/kategorie/enduro-ostatni-zavody",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-22"
+    },
+    {
       "title": "Sven Nys znovu s číslem na zádech!",
       "summary": "",
       "url": "https://mtbs.cz/clanek/sven-nys-znovu-s-cislem-na-zadech-hofstade-ceka-velka-show-na-startu-i-jedenact-cechu/kategorie/cyklokros-ostatni-zavody",
@@ -123,6 +141,15 @@
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/podcast-qa-special-ktere-tymy-jsou-nasemu-srdci-nejblize",
       "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-22"
+    },
+    {
+      "title": "Tour de France v Česku? Praha schválila memorandum o spolupráci se dvěma kraji",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a29eb7-eba9-7337-97e8-28f3c6c72745/tour-de-france-v-cesku-praha-schvalila-memorandum-o-spolupraci-se-dvema-kraji",
+      "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Závody",
       "published": "2026-12-22"
@@ -558,6 +585,15 @@
       "lang": "CS",
       "category": "Technika",
       "published": "2026-12-19T06:22:47+00:00"
+    },
+    {
+      "title": "Test: Cyklopočítač Magene C706 - vlajková loď, která nezruinuje tvou peněženku",
+      "summary": "",
+      "url": "https://www.mtbiker.cz/clanky/132167/test-cyklopocitac-magene-c706-vlajkova-lod-ktera-nezruinuje-tvou-penezenku.html",
+      "source": "MTBIKER.cz",
+      "lang": "CS",
+      "category": "Technika",
+      "published": "2026-12-19"
     },
     {
       "title": "Hlavní město diamantů Antverpy oslnil záblesk toho největšího Van der Poela. Aneb cyklokrosový král všech dob je zpátky. Van Aerta předjel ještě Del Grosso. Ženám dál vládne Casasola",
@@ -1046,21 +1082,21 @@
       "published": "2026-12-17"
     },
     {
-      "title": "SP XCM 2027 posiluje. Přichází Lidl-Trek, Scott-Sram i Pinarello, ve hře je rekordních 100 tisíc eur",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/sp-xcm-2027-posiluje-prichazi-lidl-trek-scott-sram-i-pinarello-ve-hre-je-rekordnich-100-tisic-eur/kategorie/xcm-svetovy-pohar",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-17"
-    },
-    {
       "title": "Lidl-Trek nastínil plány pro rok 2027. Na každé Grand Tour vsadí na dva lídry",
       "summary": "",
       "url": "https://cyklorepublic.cz/clanky/01a28504-ab48-723b-aa77-06221364092b/lidl-trek-nastinil-plany-pro-rok-2027-na-kazde-grand-tour-vsadi-na-dva-lidry",
       "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Cyklistika",
+      "published": "2026-12-17"
+    },
+    {
+      "title": "SP XCM 2027 posiluje. Přichází Lidl-Trek, Scott-Sram i Pinarello, ve hře je rekordních 100 tisíc eur",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/sp-xcm-2027-posiluje-prichazi-lidl-trek-scott-sram-i-pinarello-ve-hre-je-rekordnich-100-tisic-eur/kategorie/xcm-svetovy-pohar",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
       "published": "2026-12-17"
     },
     {
@@ -2468,15 +2504,6 @@
       "published": "2026-12-09T06:54:48+00:00"
     },
     {
-      "title": "Malevil Cup 2027: Po 14 letech se do Lužických hor vrací Mistrovství ČR v MTB maratonu",
-      "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132206/malevil-cup-2027-po-14-letech-se-do-luzickych-hor-vraci-mistrovstvi-cr-v-mtb-maratonu.html",
-      "source": "MTBIKER.cz",
-      "lang": "CS",
-      "category": "Technika",
-      "published": "2026-12-09"
-    },
-    {
       "title": "MarathonMan Europe 2027: Šest závodů, čtyři země a nová výzva v Polsku!",
       "summary": "",
       "url": "https://cyklorepublic.cz/clanky/01a25c96-9529-706e-8499-5dbce1f4ffa4/marathonman-europe-2027-sest-zavodu-ctyri-zeme-a-nova-vyzva-v-polsku",
@@ -2889,33 +2916,6 @@
       "lang": "EN",
       "category": "Závody",
       "published": "2026-12-06T13:44:25+00:00"
-    },
-    {
-      "title": "'I told myself that I would go all-in' - After a week in intensive care, Mikkel Honoré went against medical advice to continue 2026 season",
-      "summary": "Danish rider signed two-year contract with Jayco-AlUla after his impressive end to the year",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-told-myself-that-i-would-go-all-in-after-a-week-in-intensive-care-mikkel-honore-went-against-medical-advice-to-continue-2026-season/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-06T12:31:39+00:00"
-    },
-    {
-      "title": "Tipy na dárky pro cyklisty a bikery",
-      "summary": "Dal jsem dohromady 25 tipů na užitečné věci na kolo, které jsem letos sám aktivně používal a osvědčily se. Jsou",
-      "url": "https://www.trailhunter.cz/tipy-na-darky-pro-cyklisty-a-bikery/",
-      "source": "TrailHunter.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-06T12:07:14+00:00"
-    },
-    {
-      "title": "'I hope I can have a little more freedom' - Maëva Squiban wants to aim for general classification results in 2027",
-      "summary": "Frenchwoman played a support role in 2026 but hopes for more leadership opportunities following Blasi departure",
-      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/i-hope-i-can-have-a-little-more-freedom-maeva-squiban-wants-to-aim-for-general-classification-results-in-2027/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-06T11:49:28+00:00"
     },
     {
       "title": "Co nabízí Mapy.com premium?",
