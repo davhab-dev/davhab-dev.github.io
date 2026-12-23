@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-23T11:36:33.897691+00:00",
+  "updated": "2026-12-23T19:06:02.838060+00:00",
   "articles": [
+    {
+      "title": "Two new coaches join Modern Adventure Factor Racing for season start in Colombia after 'debut season that exceeded expectations'",
+      "summary": "Clark Sheehan moves from Human Powered Health to boost ProTeam's DS roster to four",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/two-new-coaches-join-modern-adventure-factor-racing-for-season-start-in-colombia-after-debut-season-that-exceeded-expectations/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-23T17:37:53+00:00"
+    },
+    {
+      "title": "Luxury, melodrama, and a WorldTour vision – Reflections from Tudor Pro Cycling'straining camp as Cancellara's team try to balance long-term ambition with short-term pragmatism",
+      "summary": "We visited the team in south east Spain and encountered a slick operation navigating the tension between the team they want to become and the team they need to be to get there",
+      "url": "https://www.cyclingnews.com/pro-cycling/training-camps/luxury-melodrama-and-a-worldtour-vision-reflections-from-tudor-pro-cyclings-training-camp-as-cancellaras-team-try-to-balance-long-term-ambition-with-short-term-pragmatism/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Trénink",
+      "published": "2026-12-23T15:59:23+00:00"
+    },
+    {
+      "title": "Campagnolo tweak board of directors bringing in more talent from outside the family company's core",
+      "summary": "The announcement comes after an investment company bought a minority share in the historic brand",
+      "url": "https://www.cyclingnews.com/cycling-tech-components/campagnolo-tweak-board-of-directors-bringing-in-more-talent-from-outside-the-family-companys-core/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-23T15:42:56+00:00"
+    },
+    {
+      "title": "X2O Trofee Loenhout: Joris Nieuwenhuis flawless through mud to secure elite men's victory",
+      "summary": "Jente Michels surges for second place, Gerben Kuypers takes third",
+      "url": "https://www.cyclingnews.com/races/x2o-trofee-loenhout-azencross-2026/elite-men/results/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-23T15:20:39+00:00"
+    },
+    {
+      "title": "X2O Trofee Loenhout: Lucinda Brand powers her way to a second consecutive victory after brilliant fight at Azencross",
+      "summary": "Sara Casasola finishes second in the two-up sprint with Marie Schreiber third",
+      "url": "https://www.cyclingnews.com/races/x2o-trofee-loenhout-azencross-2026/elite-women/results/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-23T13:56:52+00:00"
+    },
+    {
+      "title": "Scott Endurance Warm ++ Men's Bib Tights review: they live up to their name – most of the time",
+      "summary": "Warm tights in average winter conditions, but there are better options when the mercury drops",
+      "url": "https://www.bikeradar.com/reviews/clothing/tights-and-leggings/scott-endurance-warm-mens-bib-tights",
+      "source": "BikeRadar Gravel",
+      "lang": "EN",
+      "category": "Technika",
+      "published": "2026-12-23T12:30:00+00:00"
+    },
     {
       "title": "Netcompany Ineos complete their 2027 roster with late signings of German duo",
       "summary": "Joining the British team on one-year contracts are Max Schachmann and Jasha Sütterlin",
@@ -53,6 +107,33 @@
       "source": "RoadCycling.cz",
       "lang": "CS",
       "category": "Závody",
+      "published": "2026-12-23"
+    },
+    {
+      "title": "Michael Boroš přestupuje do ATT Investments. O devátý titul pojede 10. ledna v Mladé Boleslavi",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a2a43a-98e8-7a18-a83f-fe6e5f6a1cbc/michael-boros-prestupuje-do-att-investments-o-devaty-titul-pojede-10-ledna-v-mlade-boleslavi",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Cyklistika",
+      "published": "2026-12-23"
+    },
+    {
+      "title": "Brno má nový kontinentální tým. Bullets Cycling Team bude závodit na kolech Eddy Merckx",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a2a434-3746-7f99-9e1f-b9e5c7b524a3/brno-ma-novy-kontinentalni-tym-bullets-cycling-team-pojede-na-kolech-eddy-merckx",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-23"
+    },
+    {
+      "title": "Wout van Aert je Flandrienem roku 2026. Evenepoela porazil o 19 bodů",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a2a437-9ea8-7195-92d1-bf563600fdc0/van-aert-konecne-pretlacil-evenepoela-belgicky-peloton-ho-zvolil-flandrienem-roku",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Cyklistika",
       "published": "2026-12-23"
     },
     {
@@ -468,6 +549,15 @@
       "lang": "CS",
       "category": "Cyklodoprava",
       "published": "2026-12-20T04:42:49+00:00"
+    },
+    {
+      "title": "Kolem blízkých rakouských kopců a pohoří - Schneeberg a Rax",
+      "summary": "",
+      "url": "https://www.mtbiker.cz/clanky/132223/kolem-blizkych-rakouskych-kopcu-a-pohori-schneeberg-a-rax.html",
+      "source": "MTBIKER.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-20"
     },
     {
       "title": "Písečné duny v Koksijde cyklokrosový svět nezměnily. Dál kraluje Van der Poel a Casasola. Nejlepší Češka Zemanová potvrdila top 10",
@@ -1340,15 +1430,6 @@
       "source": "MTBIKER.cz",
       "lang": "CS",
       "category": "MTB",
-      "published": "2026-12-16"
-    },
-    {
-      "title": "Alpecin-Premier Tech představil dresy pro rok 2027. Místo Kalasu oblékne Ekoï",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a27f55-f4a7-70ac-9acf-754362855824/alpecin-premier-tech-predstavil-dresy-pro-rok-2027-misto-kalasu-oblekne-ekoi",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Technika",
       "published": "2026-12-16"
     },
     {
@@ -2315,24 +2396,6 @@
       "published": "2026-12-10"
     },
     {
-      "title": "Tip na výlet: Výstup na nejvyšší horu Kamnicko-Savinjských Alp – větrem ošlehaný Grintovec (2 558 m)",
-      "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132186/tip-na-vylet-vystup-na-nejvyssi-horu-kamnicko-savinjskych-alp-vetrem-oslehany-grintovec-2-558-m.html",
-      "source": "MTBIKER.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-10"
-    },
-    {
-      "title": "Picnic PostNL údajně přichází o licenci WorldTour pro rok 2027",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a261fa-9da1-71a8-97c5-b1ddfb26fa79/picnic-postnl-udajne-prichazi-o-licenci-worldtour-pro-rok-2027",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-10"
-    },
-    {
       "title": "Zemětřesení ve světovém XCO pokračuje: Wilier a Mondraker opouštějí své projekty",
       "summary": "",
       "url": "https://mtbs.cz/clanek/zemetreseni-ve-svetovem-xco-pokracuje-wilier-a-mondraker-opousteji-sve-projekty/kategorie/tymy-a-kluby",
@@ -2387,7 +2450,7 @@
       "published": "2026-12-09T16:42:15+00:00"
     },
     {
-      "title": "39 of the best mountain bike pedals tested by BikeRadar – and the four we'd actually buy",
+      "title": "The best mountain bike pedals for all budgets, tested by BikeRadar",
       "summary": "Our pick of the best flat and clipless pedals",
       "url": "https://www.bikeradar.com/advice/buyers-guides/best-mountain-bike-pedals",
       "source": "BikeRadar MTB",
@@ -2853,69 +2916,6 @@
       "lang": "CS",
       "category": "Technika",
       "published": "2026-12-07T09:47:19+00:00"
-    },
-    {
-      "title": "ODJEŽDĚNO: plášť Specialized Eliminator Grid Gravity T7/T9 TLR",
-      "summary": "Letos se mi konečně naskytla možnost vyzkoušet pořádně nějakou tu pryž od stejného výrobce, jehož logo vozím na hlavové trubce fullu. ... The post ODJEŽDĚNO: plášť Specialized Eliminator Grid Gravity T7/T9 TLR appeared f",
-      "url": "https://www.ivelo.cz/test-plast-specialized-eliminator-grid-gravity-t7t9-tlr/",
-      "source": "iVELO.cz",
-      "lang": "CS",
-      "category": "Technika",
-      "published": "2026-12-07T08:23:08+00:00"
-    },
-    {
-      "title": "TEST: Kenda Dagger – ostrá dýka s maratonským rodokmenem",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/test-kenda-dagger-ostra-dyka-s-maratonskym-rodokmenem/kategorie/testy-recenze",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "Technika",
-      "published": "2026-12-07"
-    },
-    {
-      "title": "Pells Raw Carbon 2027: Český gravel nabral na šířce i ambicích",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/pells-raw-2-0/kategorie/tech-news",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "Gravel",
-      "published": "2026-12-07"
-    },
-    {
-      "title": "Pirelli potvrzuje brzký nástup 32\" XC i gravel plášťů",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/pirelli-potvrzuje-nastup-32-plastu-dorazi-i-gravelove/kategorie/doplnky",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "Gravel",
-      "published": "2026-12-07"
-    },
-    {
-      "title": "Pirelli potvrzuje brzký nástup 32\" XC i gravel plášťů",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/pirelli-potvrzuje-nastup-32-plastu-dorazi-i-gravelove/kategorie/testy-recenze",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "Gravel",
-      "published": "2026-12-07"
-    },
-    {
-      "title": "‘I have a great understanding with Pedersen’ - Jonathan Milan dismisses internal competition fears at Lidl-Trek",
-      "summary": "Italian welcomes new addition Jordi Meeus who ‘will be part of my team’",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-have-a-great-understanding-with-pedersen-jonathan-milan-dismisses-internal-competition-fears-at-lidl-trek/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-06T18:22:55+00:00"
-    },
-    {
-      "title": "‘I didn't have any money’ - Afonso Eulálio went from considering quitting cycling to Giro d’Italia breakthrough",
-      "summary": "After spending nine days in maglia rosa in 2026, Bahrain Victorious rider is ready for ‘more responsibility’ next season",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-didnt-have-any-money-afonso-eulalio-went-from-considering-quitting-cycling-to-giro-ditalia-breakthrough/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-06T17:22:48+00:00"
     },
     {
       "title": "Co nabízí Mapy.com premium?",
