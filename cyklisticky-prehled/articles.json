@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T02:33:24.276160+00:00",
+  "updated": "2026-12-23T11:36:33.897691+00:00",
   "articles": [
+    {
+      "title": "Netcompany Ineos complete their 2027 roster with late signings of German duo",
+      "summary": "Joining the British team on one-year contracts are Max Schachmann and Jasha Sütterlin",
+      "url": "https://www.cyclingnews.com/pro-cycling/transfers/netcompany-ineos-complete-their-2027-roster-with-late-signings-of-german-duo/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-23T10:36:55+00:00"
+    },
     {
       "title": "'Try not to put myself in a box' – Jack Ward may have tongues wagging across both road and mountain biking but the young Australian is adamant that it's silly to choose",
       "summary": "\"I reckon what Pidcock does seems like what I want to do, yeah, I want to be that sort of rider\"",
@@ -11,12 +20,39 @@
       "published": "2026-12-23T00:31:16+00:00"
     },
     {
+      "title": "Force Stormpack: Na bikepacking s šestnácti litry pod dva tisíce",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/force-stormpack-na-bikepacking-s-sestnacti-litry-pod-dva-tisice/kategorie/testy-recenze",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "Gravel",
+      "published": "2026-12-23"
+    },
+    {
       "title": "Sven Nys znovu s číslem na zádech!",
       "summary": "",
       "url": "https://mtbs.cz/clanek/sven-nys-znovu-s-cislem-na-zadech-hofstade-ceka-velka-show-na-startu-i-jedenact-cechu/kategorie/cyklokros-ostatni-zavody",
       "source": "MTBS.cz",
       "lang": "CS",
       "category": "MTB",
+      "published": "2026-12-23"
+    },
+    {
+      "title": "Eddy Merckx míří do Čech. Kola této značky bude sedlat nově vzniklý kontinentální Bullets Cycling Team. S ambicí stát se devo týmem WorldTour stáje",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/eddy-merckx-miri-do-cech-kola-teto-znacky-bude-sedlat-nove-vznikly-kontinentalni-bullets-cycling-team-s-ambici-stat-se-devo-tymem-worldtour-staje",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-23"
+    },
+    {
+      "title": "Nys letos poprvé padl na Plage crossu. Radoval se Kuypers. Naopak po delší době vytasila vítězné gesto loňská královna Brand",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/nys-letos-poprve-padl-na-plage-crossu-radoval-se-kuypers-naopak-po-delsi-dobe-vytasila-vitezne-gesto-lonska-kralovna-brand",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
       "published": "2026-12-23"
     },
     {
@@ -117,6 +153,15 @@
       "lang": "CS",
       "category": "Závody",
       "published": "2026-12-22T09:14:53+00:00"
+    },
+    {
+      "title": "TEST: Lezyne Radar Pro 300 – druhá generace napravuje neduhy té první",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/76096/kategorie/testy-recenze",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "Technika",
+      "published": "2026-12-22"
     },
     {
       "title": "Česká Enduro Serie slaví patnáctiny. Otěže přebírá Kamil Tatarkovič",
@@ -812,15 +857,6 @@
       "published": "2026-12-18"
     },
     {
-      "title": "Trek slaví 50 let od založení",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/trek-slavi-50-let-od-zalozeni/kategorie/retro",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-18"
-    },
-    {
       "title": "Dárky na poslední chvíli – tohle ještě stihneš koupit",
       "summary": "",
       "url": "https://www.mtbiker.cz/clanky/132242/darky-na-posledni-chvili-tohle-jeste-stihnes-koupit.html",
@@ -848,21 +884,12 @@
       "published": "2026-12-18"
     },
     {
-      "title": "Pogačar se pokusí o rekordní šesté vítězství na Tour de France! Lídrem na Giro d'Italia bude Del Toro",
+      "title": "Trek slaví 50 let od založení",
       "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/pogacar-se-pokusi-o-rekordni-seste-vitezstvi-na-tour-de-france-lidrem-na-giro-ditalia-bude-del-toro",
-      "source": "RoadCycling.cz",
+      "url": "https://mtbs.cz/clanek/trek-slavi-50-let-od-zalozeni/kategorie/retro",
+      "source": "MTBS.cz",
       "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-18"
-    },
-    {
-      "title": "Studený krocan Van Aert a nadcházející otec Van der Poel jdou do boje ve světovém double víkendu v Antverpách a Koksijde",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/studeny-krocan-van-aert-a-nadchazejici-otec-van-der-poel-jdou-do-boje-ve-svetovem-double-vikendu-v-antverpach-a-koksijde",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
+      "category": "MTB",
       "published": "2026-12-18"
     },
     {
@@ -1082,21 +1109,21 @@
       "published": "2026-12-17T00:00:00+00:00"
     },
     {
-      "title": "Víte, že Pepa Dressler je vlastně Jirka? A napsal o něm knížku pro děti",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/vite-ze-pepa-dressler-je-vlastne-jirka-a-napsal-o-nem-knizku-pro-deti/kategorie/clanky-ostatni",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-17"
-    },
-    {
       "title": "Lidl-Trek nastínil plány pro rok 2027. Na každé Grand Tour vsadí na dva lídry",
       "summary": "",
       "url": "https://cyklorepublic.cz/clanky/01a28504-ab48-723b-aa77-06221364092b/lidl-trek-nastinil-plany-pro-rok-2027-na-kazde-grand-tour-vsadi-na-dva-lidry",
       "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Cyklistika",
+      "published": "2026-12-17"
+    },
+    {
+      "title": "Víte, že Pepa Dressler je vlastně Jirka? A napsal o něm knížku pro děti",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/vite-ze-pepa-dressler-je-vlastne-jirka-a-napsal-o-nem-knizku-pro-deti/kategorie/clanky-ostatni",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
       "published": "2026-12-17"
     },
     {
@@ -1487,19 +1514,19 @@
       "published": "2026-12-15T06:48:46+00:00"
     },
     {
-      "title": "Newmen připravil super odolné výplety na motory s 200 Nm",
+      "title": "Jak na skialp: Co všechno zkontrolovat před sezónou?",
       "summary": "",
-      "url": "https://mtbs.cz/clanek/newmen-pripravil-super-odolne-vyplety-na-motory-s-200-nm/kategorie/doplnky",
-      "source": "MTBS.cz",
+      "url": "https://www.mtbiker.cz/clanky/132252/jak-na-skialp-co-vsechno-zkontrolovat-pred-sezonou.html",
+      "source": "MTBIKER.cz",
       "lang": "CS",
       "category": "MTB",
       "published": "2026-12-15"
     },
     {
-      "title": "Jak na skialp: Co všechno zkontrolovat před sezónou?",
+      "title": "Newmen připravil super odolné výplety na motory s 200 Nm",
       "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132252/jak-na-skialp-co-vsechno-zkontrolovat-pred-sezonou.html",
-      "source": "MTBIKER.cz",
+      "url": "https://mtbs.cz/clanek/newmen-pripravil-super-odolne-vyplety-na-motory-s-200-nm/kategorie/doplnky",
+      "source": "MTBS.cz",
       "lang": "CS",
       "category": "MTB",
       "published": "2026-12-15"
@@ -2891,33 +2918,6 @@
       "published": "2026-12-06T17:22:48+00:00"
     },
     {
-      "title": "From annihilating his knee to clinching back-to-back World Cup wins, Jordan Williams is our MTB Rider of the Year",
-      "summary": "Britain’s top male DH racer is only getting better",
-      "url": "https://www.bikeradar.com/features/jordan-williams-mtb-rider-of-the-year",
-      "source": "BikeRadar MTB",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-06T16:00:00+00:00"
-    },
-    {
-      "title": "Telenet Superprestige - Ruddervoorde: Michael Vanthourenhout takes back to back Sinterklaascross victories",
-      "summary": "Belgian claims 40th pro win in three-way battle with Kevin Kuhn abd Joran Wyseure",
-      "url": "https://www.cyclingnews.com/races/superprestige-ruddervoorde-2026/elite-men/results/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-06T15:47:32+00:00"
-    },
-    {
-      "title": "Jensen Plowright hands over a wheel so Olympic rowing silver medallist Harry Leask doesn't miss chance to test his mettle on Mount Buffalo at Tour of Bright",
-      "summary": "Even with a puncture at beginning of climb Leask manages to claw back ground to snare sixth on stage 3 but time loss sends him from second to fourth on GC",
-      "url": "https://www.cyclingnews.com/pro-cycling/racing/jensen-plowright-hands-over-a-wheel-so-olympic-silver-medallist-harry-leask-doesnt-miss-chance-to-test-his-mettle-on-mount-buffalo-at-tour-of-bright/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Technika",
-      "published": "2026-12-06T13:52:37+00:00"
-    },
-    {
       "title": "Co nabízí Mapy.com premium?",
       "summary": "Mapy.com (dříve Mapy.cz) se pořád vylepšují a v tomhle videu se podíváme na to nejzajímavější, co přinesly poslední aktualizace a jestli už byly opraveny výškové nesrovnalosti. V rychlosti se mrkneme na to co z toho najd",
       "url": "https://kolemskolem.cz/co-nabizi-mapy-com-premium/?utm_source=rss&utm_medium=rss&utm_campaign=co-nabizi-mapy-com-premium",
@@ -2973,7 +2973,7 @@
     },
     {
       "title": "Nová kniha \"Šest tisíc v úniku\" a film \"Ultra Tour\"",
-      "summary": "<p>V červenci 2025 jsem se pustil do jedné z nejšílenějších cyklistických výzev – projektu <strong><a href=\"https://danielpolman.com/blog/ultra-tour-aneb-6013-km-v-uniku-ohlednuti\">Ultra Tour</a></strong>. Bez jakékoli p",
+      "summary": "V červenci 2025 jsem se pustil do jedné z nejšílenějších cyklistických výzev – projektu Ultra Tour. Bez jakékoli podpory jsem objel kompletní trasu Tour de France a k tomu absolvoval i transfery mezi všemi 21 etapami, kt",
       "url": "https://danielpolman.com/blog/nova-kniha-sest-tisic-v-uniku-a-film-ultra-tour",
       "source": "Daniel Polman",
       "lang": "CS",
@@ -3018,7 +3018,7 @@
     },
     {
       "title": "Sezóna 2026 - další tři desítky zářezů na pažbě",
-      "summary": "<p class=\"text_block\"><em>Začínal jsem ji jako vyladěný sporťák a končil s výkonem starý feliny s dvakrát přetočeným tachákem... Sezóna byla dlouhá, náročná a nechal jsem v ní hodně sil. Ale hlavně - byla to další nezapo",
+      "summary": "Začínal jsem ji jako vyladěný sporťák a končil s výkonem starý feliny s dvakrát přetočeným tachákem... Sezóna byla dlouhá, náročná a nechal jsem v ní hodně sil. Ale hlavně - byla to další nezapomenutelná jízda, která stá",
       "url": "https://danielpolman.com/blog/sezona-2026-dalsi-tri-desitky-zavodu-na-pazbe",
       "source": "Daniel Polman",
       "lang": "CS",
@@ -3054,7 +3054,7 @@
     },
     {
       "title": "Přednáškové turné 2026 / 2027",
-      "summary": "<p class=\"text_block\">Jako každý podzim se těším, až se rozjedu za váma! Příležitostí setkat se a užít si dobré nálady bude opravdu hodně. Kromě stand-upové klasiky <em>\"Ze života ultrapaka\"</em> se na pár místech objeví",
+      "summary": "Jako každý podzim se těším, až se rozjedu za váma! Příležitostí setkat se a užít si dobré nálady bude opravdu hodně. Kromě stand-upové klasiky \"Ze života ultrapaka\" se na pár místech objevím i s přednáškou a filmem \"Rych",
       "url": "https://danielpolman.com/blog/prednaskove-turne-2026-2027",
       "source": "Daniel Polman",
       "lang": "CS",
@@ -3135,7 +3135,7 @@
     },
     {
       "title": "1000 Miles Adventure v nejrychlejším čase",
-      "summary": "<p>Po <a href=\"https://danielpolman.com/blog/1000-miles-adventure-na-plne-pecky-v-blate\">absolvování severní trasy 1000 Miles Adventure v roce 2024</a> jsem se rozhodl ochutnat tu jižní. Myslel jsem si, že jih bude určit",
+      "summary": "Po absolvování severní trasy 1000 Miles Adventure v roce 2024 jsem se rozhodl ochutnat tu jižní. Myslel jsem si, že jih bude určitě lehčí a rychlejší. Ale… …znovu jsem si ověřil, co znamená „myslet“. Teď už vím! Vím, že ",
       "url": "https://danielpolman.com/blog/1000-miles-adventure-v-nejrychlejsim-case",
       "source": "Daniel Polman",
       "lang": "CS",
@@ -3144,7 +3144,7 @@
     },
     {
       "title": "Letos okusím jižní trasu 1000 Miles Adventure, startujeme 5. 7. 2026",
-      "summary": "<p class=\"text_block\">Ahoj, tak je to tu, v neděli 5. července nás úderem 15. hodiny odmávne Honza Kopka v <strong>Nové Sedlici</strong> na hranici Slovenska s Ukrajinou. Po <a href=\"https://danielpolman.com/blog/1000-mi",
+      "summary": "Ahoj, tak je to tu, v neděli 5. července nás úderem 15. hodiny odmávne Honza Kopka v Nové Sedlici na hranici Slovenska s Ukrajinou. Po absolvování severní trasy 1000 Miles Adventure v roce 2024 jsem se letos rozhodl ochu",
       "url": "https://danielpolman.com/blog/letos-okusim-jizni-trasu-1000-miles-adventure-startujeme-5-7-2026",
       "source": "Daniel Polman",
       "lang": "CS",
