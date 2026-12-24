@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-24T17:20:21.495339+00:00",
+  "updated": "2026-12-24T23:03:06.041714+00:00",
   "articles": [
+    {
+      "title": "Sven Nys znovu s číslem na zádech!",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/sven-nys-znovu-s-cislem-na-zadech-hofstade-ceka-velka-show-na-startu-i-jedenact-cechu/kategorie/cyklokros-ostatni-zavody",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-25"
+    },
+    {
+      "title": "'Fin wasn’t just an incredibly talented cyclist; he was also a really good friend' - 19-year-old Rory Gravelle named first recipient of scholarship to honour Finlay Tarling",
+      "summary": "Young Welshman earns non-racing spot on NSN Development Team in 2027",
+      "url": "https://www.cyclingnews.com/pro-cycling/emerging-talents/fin-wasnt-just-an-incredibly-talented-cyclist-he-was-also-a-really-good-friend-19-year-old-rory-gravelle-named-first-recipient-of-scholarship-to-honour-finlay-tarling/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Gravel",
+      "published": "2026-12-24T18:22:43+00:00"
+    },
     {
       "title": "'On their 100% top level it's almost impossible to beat them' - Thibau Nys realistic ahead of cyclo-cross World Cup battles against Mathieu van der Poel and Wout van Aert",
       "summary": "Belgian rider announces Cobbled Classics debut for 2027",
@@ -56,12 +74,21 @@
       "published": "2026-12-24T09:00:00+00:00"
     },
     {
-      "title": "Sven Nys znovu s číslem na zádech!",
+      "title": "Tom Morgan prezident Ibisu odchází do důchodu",
       "summary": "",
-      "url": "https://mtbs.cz/clanek/sven-nys-znovu-s-cislem-na-zadech-hofstade-ceka-velka-show-na-startu-i-jedenact-cechu/kategorie/cyklokros-ostatni-zavody",
+      "url": "https://mtbs.cz/clanek/tom-morgan-prezident-ibisu-odchazi-do-duchodu/kategorie/clanky-ostatni",
       "source": "MTBS.cz",
       "lang": "CS",
       "category": "MTB",
+      "published": "2026-12-24"
+    },
+    {
+      "title": "Force Stormpack: Na bikepacking s šestnácti litry pod dva tisíce",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/force-stormpack-na-bikepacking-s-sestnacti-litry-pod-dva-tisice/kategorie/testy-recenze",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "Gravel",
       "published": "2026-12-24"
     },
     {
@@ -171,24 +198,6 @@
       "lang": "EN",
       "category": "MTB",
       "published": "2026-12-23T00:31:16+00:00"
-    },
-    {
-      "title": "Tom Morgan prezident Ibisu odchází do důchodu",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/tom-morgan-prezident-ibisu-odchazi-do-duchodu/kategorie/clanky-ostatni",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-23"
-    },
-    {
-      "title": "Force Stormpack: Na bikepacking s šestnácti litry pod dva tisíce",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/force-stormpack-na-bikepacking-s-sestnacti-litry-pod-dva-tisice/kategorie/testy-recenze",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "Gravel",
-      "published": "2026-12-23"
     },
     {
       "title": "Eddy Merckx míří do Čech. Kola této značky bude sedlat nově vzniklý kontinentální Bullets Cycling Team. S ambicí stát se devo týmem WorldTour stáje",
@@ -528,6 +537,24 @@
       "summary": "",
       "url": "https://mtbs.cz/clanek/belgicke-pisecne-kralovstvi-patri-van-der-poelovi-a-casasole-bukovsky-opet-na-bedne/kategorie/cyklokros-svetovy-pohar",
       "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-21"
+    },
+    {
+      "title": "Jak na skialp: Výběr skialpového batohu – vejde se všechno, co potřebuješ?",
+      "summary": "",
+      "url": "https://www.mtbiker.cz/clanky/132200/jak-na-skialp-vyber-skialpoveho-batohu-vejde-se-vsechno-co-potrebujes.html",
+      "source": "MTBIKER.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-21"
+    },
+    {
+      "title": "Soutěž s MTBIKER: Tohle na Vánoce nekupuj – raději to vyhraj!",
+      "summary": "",
+      "url": "https://www.mtbiker.cz/clanky/132326/soutez-s-mtbiker-tohle-na-vanoce-nekupuj-radeji-to-vyhraj.html",
+      "source": "MTBIKER.cz",
       "lang": "CS",
       "category": "MTB",
       "published": "2026-12-21"
@@ -2889,33 +2916,6 @@
       "lang": "EN",
       "category": "MTB",
       "published": "2026-12-08T09:40:00+00:00"
-    },
-    {
-      "title": "Širší, rychlejší? Vittoria posílá 2,6\" pláště na závodní XC tratě",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/sirsi-rychlejsi-vittoria-posila-2-6-plaste-na-zavodni-xc-trate/kategorie/doplnky",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-08"
-    },
-    {
-      "title": "Sinter mění balení brzdových destiček. Ekologie především",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/sinter-meni-baleni-brzdovych-desticek-ekologie-predevsim/kategorie/doplnky",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-08"
-    },
-    {
-      "title": "Brian Lopes ukázal svůj nový netradiční titanový mullet bike",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/brian-lopes-ukazal-svuj-novy-netradicni-titanovy-mullet-bike/kategorie/preview",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-08"
     },
     {
       "title": "Co nabízí Mapy.com premium?",
