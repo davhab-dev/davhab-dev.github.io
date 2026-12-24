@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:29:01.737387+00:00",
+  "updated": "2026-12-24T08:58:09.266107+00:00",
   "articles": [
     {
       "title": "Sven Nys znovu s číslem na zádech!",
@@ -99,6 +99,15 @@
       "lang": "EN",
       "category": "MTB",
       "published": "2026-12-23T00:31:16+00:00"
+    },
+    {
+      "title": "Tom Morgan prezident Ibisu odchází do důchodu",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/tom-morgan-prezident-ibisu-odchazi-do-duchodu/kategorie/clanky-ostatni",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-23"
     },
     {
       "title": "Force Stormpack: Na bikepacking s šestnácti litry pod dva tisíce",
@@ -956,15 +965,6 @@
       "published": "2026-12-18"
     },
     {
-      "title": "Cyklokrosový svěťák se vrací do své Mekky. Belgický dvoják okoření Van der Poel i Van Aert",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/cyklokrosovy-svetak-se-vraci-do-sve-mekky-belgicky-dvojak-okoreni-van-der-poel-i-van-aert/kategorie/cyklokros-svetovy-pohar",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-18"
-    },
-    {
       "title": "Dárky na poslední chvíli – tohle ještě stihneš koupit",
       "summary": "",
       "url": "https://www.mtbiker.cz/clanky/132242/darky-na-posledni-chvili-tohle-jeste-stihnes-koupit.html",
@@ -987,6 +987,15 @@
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/znovu-na-vrchol-tour-de-france-sd-worx-protime-predstavuje-plan-jak-porazit-nejlepsi-cyklistku-soucasnosti",
       "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-18"
+    },
+    {
+      "title": "Cyklokrosový svěťák se vrací do své Mekky. Belgický dvoják okoření Van der Poel i Van Aert",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/cyklokrosovy-svetak-se-vraci-do-sve-mekky-belgicky-dvojak-okoreni-van-der-poel-i-van-aert/kategorie/cyklokros-svetovy-pohar",
+      "source": "MTBS.cz",
       "lang": "CS",
       "category": "Závody",
       "published": "2026-12-18"
@@ -2907,15 +2916,6 @@
       "lang": "EN",
       "category": "Závody",
       "published": "2026-12-07T12:46:43+00:00"
-    },
-    {
-      "title": "Transfer saga brewing as Soudal-QuickStep dispute contract termination of rising star Henrique Bravo",
-      "summary": "Belgian team reportedly lodging legal dispute with Court of Arbitration for Sport, as 20-year-old Brazilian's agent says he has agreed to join a new team",
-      "url": "https://www.cyclingnews.com/pro-cycling/transfers/transfer-saga-brewing-as-soudal-quickstep-dispute-contract-termination-of-rising-star-henrique-bravo/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-07T11:45:57+00:00"
     },
     {
       "title": "Co nabízí Mapy.com premium?",
