@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T15:49:10.565429+00:00",
+  "updated": "2026-12-25T21:22:19.265389+00:00",
   "articles": [
     {
       "title": "Superprestige Heusden-Zolder: Joran Wyseure extends overall series lead with Christmas Day victory in elite men's race",
@@ -413,6 +413,15 @@
       "source": "MTBS.cz",
       "lang": "CS",
       "category": "MTB",
+      "published": "2026-12-22"
+    },
+    {
+      "title": "MarathonMan Europe 2027: Šest závodů, čtyři země a nová výzva v Polsku",
+      "summary": "",
+      "url": "https://www.mtbiker.cz/clanky/132260/marathonman-europe-2027-sest-zavodu-ctyri-zeme-a-nova-vyzva-v-polsku.html",
+      "source": "MTBIKER.cz",
+      "lang": "CS",
+      "category": "Závody",
       "published": "2026-12-22"
     },
     {
@@ -2189,15 +2198,6 @@
       "published": "2026-12-12T07:00:00+00:00"
     },
     {
-      "title": "Test doplňků Sportful: Šikovná vesta pod bundu, návleky z top materiálu a jeden střih, který se nepovedl",
-      "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132214/test-doplnku-sportful-sikovna-vesta-pod-bundu-navleky-z-top-materialu-a-jeden-strih-ktery-se-nepovedl.html",
-      "source": "MTBIKER.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-12"
-    },
-    {
       "title": "Your chance to ask Sean Kelly anything about his legendary career, modern cycling, and life behind the mic - AskCN",
       "summary": "A rare opportunity to put a question to one of cycling's greatest Classics riders of all time",
       "url": "https://www.cyclingnews.com/cycling-culture/your-chance-to-ask-sean-kelly-anything-about-his-legendary-career-modern-cycling-and-life-behind-the-mic-askcn/",
@@ -3153,7 +3153,6 @@
     }
   ],
   "source_errors": [
-    "NaKole.cz: HTTP Error 403: Forbidden",
-    "Bikepacking.cz: <urlopen error [Errno 101] Network is unreachable>"
+    "NaKole.cz: HTTP Error 403: Forbidden"
   ]
 }
