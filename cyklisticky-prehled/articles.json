@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-26T11:03:37.559366+00:00",
+  "updated": "2026-12-26T17:43:52.975304+00:00",
   "articles": [
+    {
+      "title": "‘It was just about surviving’ - Wout van Aert on his fifth place at Gavere Cyclo-cross World Cup",
+      "summary": "Not able to capitalize on second-row start, Belgian was chasing for most of the race",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/it-was-just-about-surviving-wout-van-aert-on-his-fifth-place-at-gavere-cyclo-cross-world-cup/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-26T17:12:42+00:00"
+    },
+    {
+      "title": "World Cup Gavere: Mathieu van der Poel drops Thibau Nys in thrilling final lap battle to keep winning streak alive",
+      "summary": "Tibor Del Grosso takes third as Emiel Verstrynge drops Wout van Aert for fourth",
+      "url": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-gavere-2026/elite-men/results/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-26T15:31:23+00:00"
+    },
+    {
+      "title": "Madison DTE Men's Thermal Bib Tights review: comfortable tights, but too thin for chilly rides",
+      "summary": "Madison's bib tights are relatively low-cost, but best suited to spring and autumn",
+      "url": "https://www.bikeradar.com/reviews/clothing/tights-and-leggings/madison-dte-mens-thermal-bib-tights-with-eit-pad",
+      "source": "BikeRadar",
+      "lang": "EN",
+      "category": "Technika",
+      "published": "2026-12-26T14:00:00+00:00"
+    },
+    {
+      "title": "World Cup Gavere: Another cyclo-cross masterclass nets Sara Casasola fifth straight victory, increases series overall lead",
+      "summary": "Zoe Bäckstedt powers to second place in two-up sprint against Lucinda Brand",
+      "url": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-gavere-2026/elite-women/results/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-26T13:56:51+00:00"
+    },
+    {
+      "title": "How to assemble a bike in 10 steps",
+      "summary": "New bike day is one of the best of the year, don’t let putting together the bike ruin the party",
+      "url": "https://www.bikeradar.com/advice/workshop/how-to-assemble-a-bike",
+      "source": "BikeRadar Gravel",
+      "lang": "EN",
+      "category": "Gravel",
+      "published": "2026-12-26T11:00:00+00:00"
+    },
     {
       "title": "These were the 6 bike-tech trends that surprised and impressed me in 2026",
       "summary": "Big wheels, big tyres, clever lights and no more front derailleurs were Warren's highlights",
@@ -38,6 +83,15 @@
       "published": "2026-12-26"
     },
     {
+      "title": "Tadej Pogačar je nejlepším sportovcem Evropy za rok 2026. Klæba porazil o 23 bodů",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a2b2a9-0d99-70f1-ae16-255d47e117e0/tadej-pogacar-je-nejlepsim-sportovcem-evropy-za-rok-2026-klaeba-porazil-o-23-bodu",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Cyklistika",
+      "published": "2026-12-26"
+    },
+    {
       "title": "🥾 Za vyhlídkami nad Vltavou: pěšky z Libčic do Prahy – 25 km blátem, ale se spoustou výhledů",
       "summary": "Využil jsem volného svátečního dne a vyrazil na výlet kousek za Prahu. Tentokrát pěšky, protože po pár propršených dnech mi bylo líto totálně zašpinit svoje čisté kolo. 🚲➡️🥾 Kolo mělo štěstí, moje boty už méně. 😄 Cíl byl",
       "url": "https://cyklocestovatel.cz/%f0%9f%a5%bez-libcic-do-prahy/",
@@ -72,6 +126,15 @@
       "lang": "EN",
       "category": "Závody",
       "published": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "title": "Van der Poel, Van Aert i Nys pojedou v sobotu Světový pohár v Gavere. Na startovce je i Zemanová a Boroš",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a2adbc-b256-70a7-aa0e-c6b380597027/van-der-poel-van-aert-i-nys-pojedou-v-sobotu-svetovy-pohar-v-gavere-na-startovce-je-i-zemanova-a-boros",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-25"
     },
     {
       "title": "Jarrad Drizners z Red Bullu řídil v Andoře opilý. Policie mu naměřila 2,8 promile",
@@ -281,6 +344,15 @@
       "published": "2026-12-23T00:31:16+00:00"
     },
     {
+      "title": "Tenerife není jen o plážích. Proč vyrazit na sever?",
+      "summary": "",
+      "url": "https://www.mtbiker.cz/clanky/132255/tenerife-neni-jen-o-plazich-proc-vyrazit-na-sever.html",
+      "source": "MTBIKER.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-23"
+    },
+    {
       "title": "Eddy Merckx míří do Čech. Kola této značky bude sedlat nově vzniklý kontinentální Bullets Cycling Team. S ambicí stát se devo týmem WorldTour stáje",
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/eddy-merckx-miri-do-cech-kola-teto-znacky-bude-sedlat-nove-vznikly-kontinentalni-bullets-cycling-team-s-ambici-stat-se-devo-tymem-worldtour-staje",
@@ -314,15 +386,6 @@
       "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Závody",
-      "published": "2026-12-23"
-    },
-    {
-      "title": "Wout van Aert je Flandrienem roku 2026. Evenepoela porazil o 19 bodů",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a2a437-9ea8-7195-92d1-bf563600fdc0/van-aert-konecne-pretlacil-evenepoela-belgicky-peloton-ho-zvolil-flandrienem-roku",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Cyklistika",
       "published": "2026-12-23"
     },
     {
@@ -474,15 +537,6 @@
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/podcast-qa-special-ktere-tymy-jsou-nasemu-srdci-nejblize",
       "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-22"
-    },
-    {
-      "title": "Tour de France v Česku? Praha schválila memorandum o spolupráci se dvěma kraji",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a29eb7-eba9-7337-97e8-28f3c6c72745/tour-de-france-v-cesku-praha-schvalila-memorandum-o-spolupraci-se-dvema-kraji",
-      "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Závody",
       "published": "2026-12-22"
@@ -2126,15 +2180,6 @@
       "published": "2026-12-13T11:32:03+00:00"
     },
     {
-      "title": "Bikepacking bez filtrů: Z Gravel Wednesday až na Grossglockner",
-      "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132219/bikepacking-bez-filtru-z-gravel-wednesday-az-na-grossglockner.html",
-      "source": "MTBIKER.cz",
-      "lang": "CS",
-      "category": "Gravel",
-      "published": "2026-12-13"
-    },
-    {
       "title": "Sam Gaze končí v Alpecinu. Od roku 2027 se naplno vrací na biky",
       "summary": "",
       "url": "https://mtbs.cz/clanek/sam-gaze-konci-v-alpecinu-od-roku-2027-se-naplno-vraci-na-biky/kategorie/tymy-a-kluby",
@@ -2871,51 +2916,6 @@
       "lang": "EN",
       "category": "Trénink",
       "published": "2026-12-08T15:07:59+00:00"
-    },
-    {
-      "title": "Revel's new ReRun V2 enduro ebike ditches lightweight assistance for full-fat Avinox power",
-      "summary": "The second-generation ReRun gets completely revised CBF suspension, two flip chips and an 800Wh battery",
-      "url": "https://www.bikeradar.com/news/revel-rerun-v2-enduro-ebike",
-      "source": "BikeRadar",
-      "lang": "EN",
-      "category": "MTB",
-      "published": "2026-12-08T14:00:00+00:00"
-    },
-    {
-      "title": "'The race feeling came back very quickly' – Megan Guarnier confirmed as road captain for 12-rider CCB Kenetik p/b by Winspace in 2027",
-      "summary": "US junior road and MTB champion Sophia Wellmeier among four fresh talents on new US Continental squad",
-      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/the-race-feeling-came-back-very-quickly-megan-guarnier-confirmed-as-road-captain-for-12-rider-ccb-kenetik-p-b-by-winspace-in-2027/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-08T13:13:47+00:00"
-    },
-    {
-      "title": "'Making race weight does not have to mean riders are compromising on their health' – How the WorldTour peloton is finally dealing with RED-S",
-      "summary": "Several top riders have shared their experience with RED-S, but what is being done to actually support, diagnose and treat those struggling with the condition – or prevent it? We go behind the scenes to find out",
-      "url": "https://www.cyclingnews.com/pro-cycling/racing/making-race-weight-does-not-have-to-mean-riders-are-compromising-on-their-health-how-the-worldtour-peloton-is-finally-dealing-with-red-s/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-08T13:01:41+00:00"
-    },
-    {
-      "title": "Best gravel wheels in 2026: top-rated gravel wheelsets and buying advice",
-      "summary": "The best gravel wheels can stand up to the harshest off-road punishment. Our testers have put wheelsets from all the top brands through their paces",
-      "url": "https://www.bikeradar.com/advice/buyers-guides/best-gravel-wheels",
-      "source": "BikeRadar Gravel",
-      "lang": "EN",
-      "category": "Gravel",
-      "published": "2026-12-08T13:00:00+00:00"
-    },
-    {
-      "title": "'All the boxes were ticked' – Mauro Schmid explains move to Pinarello Q36.5 and how he can help Tom Pidcock in 2027",
-      "summary": "Swiss rider joins forces with Brit and Giulio Ciccone to form dangerous hilly Classics core at Swiss team",
-      "url": "https://www.cyclingnews.com/pro-cycling/transfers/all-the-boxes-were-ticked-mauro-schmid-explains-move-to-pinarello-q36-5-and-how-he-can-help-tom-pidcock-in-2027/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-08T11:51:26+00:00"
     },
     {
       "title": "Co nabízí Mapy.com premium?",
