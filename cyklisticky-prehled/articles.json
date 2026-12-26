@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-26T02:24:12.097856+00:00",
+  "updated": "2026-12-26T11:03:37.559366+00:00",
   "articles": [
+    {
+      "title": "These were the 6 bike-tech trends that surprised and impressed me in 2026",
+      "summary": "Big wheels, big tyres, clever lights and no more front derailleurs were Warren's highlights",
+      "url": "https://www.bikeradar.com/features/opinion/bike-tech-trends-that-surprised-and-impressed-me-in-2026",
+      "source": "BikeRadar Gravel",
+      "lang": "EN",
+      "category": "Technika",
+      "published": "2026-12-26T07:00:00+00:00"
+    },
     {
       "title": "Sven Nys znovu s číslem na zádech!",
       "summary": "",
@@ -8,6 +17,24 @@
       "source": "MTBS.cz",
       "lang": "CS",
       "category": "MTB",
+      "published": "2026-12-26"
+    },
+    {
+      "title": "Ganna bude v klasikách pomáhat Pedersenovi, ale dostane i svou šanci. Sám by si vybral Sanremo",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/ganna-bude-v-klasikach-pomahat-pedersenovi-ale-dostane-i-svou-sanci-sam-by-si-vybral-sanremo",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-26"
+    },
+    {
+      "title": "Návraty ze silnice cyklokrosové specialisty na Superprestige neohrozily – dál vládnou Wyseure a Van Alphen. Bitva králů pokračuje až o víkendu v double světového poháru",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/navraty-ze-silnice-cyklokrosove-specialisty-na-superprestige-neohrozily---dal-vladnou-wyseure-a-van-alphen-bitva-kralu-pokracuje-az-o-vikendu-v-double-svetoveho-poharu",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
       "published": "2026-12-26"
     },
     {
@@ -956,15 +983,6 @@
       "published": "2026-12-19"
     },
     {
-      "title": "Jezdíme na aeromodelu Ridley osazeném 55mm ráfky FFWD. Nemůžu si absolutně na nic stěžovat, konstatoval po návratu ze Španělska Štěpán Zahálka",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/jezdime-na-aeromodelu-ridley-osazenem-55mm-rafky-ffwd-nemuzu-si-absolutne-na-nic-stezovat-konstatoval-po-navratu-ze-spanelska-stepan-zahalka",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-19"
-    },
-    {
       "title": "NUKEPROOF Mega V4 „Zimblake“ – Famózní limitka!",
       "summary": "Co se stane, když pustíte Blakea Samsona do lakovny a necháte ho trochu si pohrát s barvami? Výsledkem je nepřehlédnutelná",
       "url": "https://www.bikeandride.cz/2026/12/nukeproof-mega-v4-zimblake-famozni-limitka/",
@@ -1133,15 +1151,6 @@
       "source": "MTBIKER.cz",
       "lang": "CS",
       "category": "MTB",
-      "published": "2026-12-18"
-    },
-    {
-      "title": "Pogačar prozradil víc o svém závodním programu. O účasti na Vueltě se rozhodne až po Tour de France",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/pogacar-prozradil-vic-o-svem-zavodnim-programu-o-ucasti-na-vuelte-se-rozhodne-az-po-tour-de-france",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
       "published": "2026-12-18"
     },
     {
@@ -2907,15 +2916,6 @@
       "lang": "EN",
       "category": "Závody",
       "published": "2026-12-08T11:51:26+00:00"
-    },
-    {
-      "title": "Pawel Ścierski and Mary Kate McCarthy crowned UCI esports world champions",
-      "summary": "\"It couldn't have gone any better,\" says Mary Kate McCarthy as she storms to a third consecutive elite women's esports title",
-      "url": "https://www.bikeradar.com/news/pawel-scierski-and-mary-kate-mccarthy-crowned-uci-esports-world-champions",
-      "source": "BikeRadar",
-      "lang": "EN",
-      "category": "Technika",
-      "published": "2026-12-08T11:45:00+00:00"
     },
     {
       "title": "Co nabízí Mapy.com premium?",
