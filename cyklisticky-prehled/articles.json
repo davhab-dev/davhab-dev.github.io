@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-27T16:59:53.611417+00:00",
+  "updated": "2026-12-27T22:25:35.429960+00:00",
   "articles": [
+    {
+      "title": "‘I still have a little work to do’ - Aubin Sparfel makes his mark with career-best fourth at Namur World Cup",
+      "summary": "U23 European champion raced at the front with Wout van Aert and other big names on the Citadel course",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-still-have-a-little-work-to-do-aubin-sparfel-makes-his-mark-with-career-best-fourth-at-namur-world-cup/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-27T18:02:46+00:00"
+    },
+    {
+      "title": "‘It's even more fun if you can compete to win’ - Wout van Aert on ending nearly two-year cyclo-cross win drought at Namur World Cup",
+      "summary": "Visma-Lease a Bike rider will race again in Diegem and Baal next weekend",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/its-even-more-fun-if-you-can-compete-to-win-wout-van-aert-on-ending-nearly-two-year-cyclo-cross-win-drought-at-namur-world-cup/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-27T16:54:33+00:00"
+    },
     {
       "title": "‘It was already a really long streak, so I can just be happy’ - Sara Carasola as five-race World Cup-winning run ends at Namur",
       "summary": "World Cup leader highlights technical descents as an area for improvement.",
@@ -74,12 +92,30 @@
       "published": "2026-12-27"
     },
     {
+      "title": "Van Aert se dočkal cyklokrosové výhry po 721 dnech. I po výměně boty znovu dobyl bahnitý Citadelcross v Namuru. Znovu výborná Bukovská dojela dvanáctá",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/van-aert-se-dockal-cyklokrosove-vyhry-po-721-dnech-i-po-vymene-boty-znovu-dobyl-bahnity-citadelcross-v-namuru-znovu-vyborna-bukovska-dojela-dvanacta",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-27"
+    },
+    {
       "title": "Zemřel Ernesto Colnago. Legendárnímu konstruktérovi kol bylo 94 let",
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/zemrel-ernesto-colnago-legendarnimu-konstrukterovi-kol-bylo-94-let",
       "source": "RoadCycling.cz",
       "lang": "CS",
       "category": "Závody",
+      "published": "2026-12-27"
+    },
+    {
+      "title": "Kevin Geniets popsal útok řidiče na tréninku. Zveřejnil fotku se zakrváceným obličejem",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a2b926-72ac-7cfd-8b9f-509a24aca935/kevin-geniets-popsal-utok-ridice-na-treninku-zverejnil-fotku-se-zakrvacenym-oblicejem",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Trénink",
       "published": "2026-12-27"
     },
     {
@@ -1118,15 +1154,6 @@
       "published": "2026-12-19"
     },
     {
-      "title": "Hlavní město diamantů Antverpy oslnil záblesk toho největšího Van der Poela. Aneb cyklokrosový král všech dob je zpátky. Van Aerta předjel ještě Del Grosso. Ženám dál vládne Casasola",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/hlavni-mesto-diamantu-antverpy-oslnil-zablesk-toho-nejvetsiho-van-der-poela-aneb-cyklokrosovy-kral-vsech-dob-je-zpatky-van-aerta-predjel-jeste-del-grosso-zenam-dal-vladne-casasola",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-19"
-    },
-    {
       "title": "NUKEPROOF Mega V4 „Zimblake“ – Famózní limitka!",
       "summary": "Co se stane, když pustíte Blakea Samsona do lakovny a necháte ho trochu si pohrát s barvami? Výsledkem je nepřehlédnutelná",
       "url": "https://www.bikeandride.cz/2026/12/nukeproof-mega-v4-zimblake-famozni-limitka/",
@@ -2126,15 +2153,6 @@
       "published": "2026-12-14"
     },
     {
-      "title": "Dětská kola pod stromeček - od prvních metrů až po horský trail",
-      "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132244/detska-kola-pod-stromecek-od-prvnich-metru-az-po-horsky-trail.html",
-      "source": "MTBIKER.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-14"
-    },
-    {
       "title": "SRAM svolává tisíce vidlic RockShox ZEB",
       "summary": "",
       "url": "https://mtbs.cz/clanek/sram-svolava-tisice-vidlic-rockshox-zeb/kategorie/servis",
@@ -2891,15 +2909,6 @@
       "published": "2026-12-09T09:18:13+00:00"
     },
     {
-      "title": "TEST Fox 38 Factory Grip X2 – jaké zásadní změny přináší?",
-      "summary": "Řada vidlic Fox 38 má za sebou šest krásných let existence, u nichž kromě nabídky tlumení Grip X2 od roku 2024 ... The post TEST Fox 38 Factory Grip X2 – jaké zásadní změny přináší? appeared first on iVELO .",
-      "url": "https://www.ivelo.cz/test-fox-38-factory-grip-x2/",
-      "source": "iVELO.cz",
-      "lang": "CS",
-      "category": "Technika",
-      "published": "2026-12-09T07:35:31+00:00"
-    },
-    {
       "title": "Pojištění pro cyklisty- úraz, krádež, odpovědnost – pozor na kličky a výluky",
       "summary": "Většina z nás, pokud má vůbec nějaké pojištění, ho má pravděpodobně nastavené špatně nebo nedostatečně. Je to odvážné tvrzení, ale když se po zhlédnutí videa podíváte do pojistných podmínek trochu blíž, zjistíte, že nemu",
       "url": "https://kolemskolem.cz/__trashed-2/?utm_source=rss&utm_medium=rss&utm_campaign=__trashed-2",
@@ -2907,15 +2916,6 @@
       "lang": "CS",
       "category": "Autorské blogy",
       "published": "2026-12-09T06:54:48+00:00"
-    },
-    {
-      "title": "MarathonMan Europe 2027: Šest závodů, čtyři země a nová výzva v Polsku!",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a25c96-9529-706e-8499-5dbce1f4ffa4/marathonman-europe-2027-sest-zavodu-ctyri-zeme-a-nova-vyzva-v-polsku",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-09"
     },
     {
       "title": "Co nabízí Mapy.com premium?",
