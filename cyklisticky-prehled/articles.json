@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-26T21:59:49.944696+00:00",
+  "updated": "2026-12-27T01:40:00.073598+00:00",
   "articles": [
+    {
+      "title": "Sven Nys znovu s číslem na zádech!",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/sven-nys-znovu-s-cislem-na-zadech-hofstade-ceka-velka-show-na-startu-i-jedenact-cechu/kategorie/cyklokros-ostatni-zavody",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-27"
+    },
+    {
+      "title": "Zemřel Ernesto Colnago. Legendárnímu konstruktérovi kol bylo 94 let",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/zemrel-ernesto-colnago-legendarnimu-konstrukterovi-kol-bylo-94-let",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-27"
+    },
     {
       "title": "Live rider data, safety tracking, and on-bike footage available for the first time at 2027 Santos Tour Down Under",
       "summary": "Velon to work with the South Australian Tourism Commission for both the men’s and women’s races",
@@ -65,15 +83,6 @@
       "published": "2026-12-26T07:00:00+00:00"
     },
     {
-      "title": "Sven Nys znovu s číslem na zádech!",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/sven-nys-znovu-s-cislem-na-zadech-hofstade-ceka-velka-show-na-startu-i-jedenact-cechu/kategorie/cyklokros-ostatni-zavody",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-26"
-    },
-    {
       "title": "Tři tenoři cyklokrosu koncertovali v Gavere. Monstrum MVDP rozjelo v závěru fortissimo… Nejlepší výsledky zimy mají 12. Boroš a 8. Bukovská",
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/tri-tenori-cyklokrosu-koncertovali-v-gavere-monstrum-mvdp-rozjelo-v-zaveru-fortissimo…-nejlepsi-vysledky-zimy-maji-12-boros-a-8-bukovska",
@@ -98,6 +107,15 @@
       "source": "RoadCycling.cz",
       "lang": "CS",
       "category": "Závody",
+      "published": "2026-12-26"
+    },
+    {
+      "title": "Zemřel Ernesto Colnago, zakladatel značky Colnago. Bylo mu 94 let",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a2b4c8-cc5f-7378-b9b3-9ac915c3d09b/zemrel-ernesto-colnago-zakladatel-znacky-colnago-bylo-mu-94-let",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Cyklistika",
       "published": "2026-12-26"
     },
     {
@@ -395,15 +413,6 @@
       "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Cyklistika",
-      "published": "2026-12-23"
-    },
-    {
-      "title": "Brno má nový kontinentální tým. Bullets Cycling Team bude závodit na kolech Eddy Merckx",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a2a434-3746-7f99-9e1f-b9e5c7b524a3/brno-ma-novy-kontinentalni-tym-bullets-cycling-team-pojede-na-kolech-eddy-merckx",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Závody",
       "published": "2026-12-23"
     },
     {
@@ -1031,15 +1040,6 @@
       "title": "Hlavní město diamantů Antverpy oslnil záblesk toho největšího Van der Poela. Aneb cyklokrosový král všech dob je zpátky. Van Aerta předjel ještě Del Grosso. Ženám dál vládne Casasola",
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/hlavni-mesto-diamantu-antverpy-oslnil-zablesk-toho-nejvetsiho-van-der-poela-aneb-cyklokrosovy-kral-vsech-dob-je-zpatky-van-aerta-predjel-jeste-del-grosso-zenam-dal-vladne-casasola",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-19"
-    },
-    {
-      "title": "Už je zcela zdravý, zranění mu výkonnost nesnížila, říkají o Pogačarovi jeho trenéři",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/uz-je-zcela-zdravy-zraneni-mu-vykonnost-nesnizila-rikaji-o-pogacarovi-jeho-treneri",
       "source": "RoadCycling.cz",
       "lang": "CS",
       "category": "Závody",
