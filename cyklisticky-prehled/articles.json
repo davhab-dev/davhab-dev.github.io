@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-27T08:58:16.587643+00:00",
+  "updated": "2026-12-27T16:59:53.611417+00:00",
   "articles": [
+    {
+      "title": "‘It was already a really long streak, so I can just be happy’ - Sara Carasola as five-race World Cup-winning run ends at Namur",
+      "summary": "World Cup leader highlights technical descents as an area for improvement.",
+      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/it-was-already-a-really-long-streak-so-i-can-just-be-happy-sara-carasola-as-five-race-world-cup-winning-run-ends-at-namur/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Technika",
+      "published": "2026-12-27T16:31:42+00:00"
+    },
+    {
+      "title": "World Cup Namur: Wout van Aert overcomes a crash and broken shoe to take solo victory",
+      "summary": "Tibor Del Grosso is second and Emiel Verstrynge takes third on epic muddy course",
+      "url": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-namur-2026/elite-men/results/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-27T15:24:02+00:00"
+    },
+    {
+      "title": "Canyon Lux Trail CF 7 review: all-day epics are its bread and butter, but be wary of straying into the steeps",
+      "summary": "Canyon’s Lux Trail CF 7 puts in the miles",
+      "url": "https://www.bikeradar.com/reviews/bikes/mountain-bikes/canyon-lux-trail-cf7",
+      "source": "BikeRadar MTB",
+      "lang": "EN",
+      "category": "Technika",
+      "published": "2026-12-27T15:00:00+00:00"
+    },
+    {
+      "title": "'No one should have to fear for their safety just because they choose to ride a bike' - Groupama-FDJ United's Kevin Geniets injured following altercation with driver",
+      "summary": "Former Luxembourg national champion was injured following an alleged road rage attack during a training ride",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/no-one-should-have-to-fear-for-their-safety-just-because-they-choose-to-ride-a-bike-groupama-fdj-uniteds-kevin-geniets-injured-following-altercation-with-driver/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Trénink",
+      "published": "2026-12-27T13:39:03+00:00"
+    },
+    {
+      "title": "World Cup Namur: Lucinda Brand storms to first victory of the season as overall leader Sara Casasola falters",
+      "summary": "Italian's quest for six in a row thwarted by world champion in gruelling battle on slick Namur parcours",
+      "url": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-namur-2026/elite-women/results/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-27T13:33:07+00:00"
+    },
+    {
+      "title": "Ernesto Colnago dies at 94",
+      "summary": "Cycling world pays tribute to pioneer of frame building",
+      "url": "https://www.cyclingnews.com/pro-cycling/ernesto-colnago-dies-at-94/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-27T12:44:43+00:00"
+    },
+    {
+      "title": "177.5mm cranks, Dura-Ace singlespeed, 23mm tyres and BMX brake levers - Building old bikes is so much cheaper and easier",
+      "summary": "Are there any old parts that you still want to buy for a bike build?",
+      "url": "https://www.cyclingnews.com/cycling-tech-components/177-5mm-cranks-dura-ace-singlespeed-23mm-tyres-and-bmx-brake-levers-building-old-bikes-is-so-much-cheaper-and-easier/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Technika",
+      "published": "2026-12-27T09:00:00+00:00"
+    },
     {
       "title": "Sven Nys znovu s číslem na zádech!",
       "summary": "",
@@ -17,6 +80,24 @@
       "source": "RoadCycling.cz",
       "lang": "CS",
       "category": "Závody",
+      "published": "2026-12-27"
+    },
+    {
+      "title": "Visma, Quick-Step i AlUla zmizí z názvů týmů. Přehled nových jmen pro rok 2027",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a2b84a-0524-76e9-8ecc-abae8e992d08/visma-quick-step-i-alula-zmizi-z-nazvu-tymu-prehled-novych-jmen-pro-rok-2027",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Cyklistika",
+      "published": "2026-12-27"
+    },
+    {
+      "title": "Barbora Bukovská dojela osmá v Gavere a dvanáctá v Namuru. Zemanovou vyřadilo koleno",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a2b84a-0217-72bc-8ca3-de767ceb5c87/barbora-bukovska-dojela-osma-v-gavere-a-dvanacta-v-namuru-zemanovou-vyradilo-koleno",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Cyklistika",
       "published": "2026-12-27"
     },
     {
@@ -899,15 +980,6 @@
       "source": "RoadCycling.cz",
       "lang": "CS",
       "category": "Závody",
-      "published": "2026-12-20"
-    },
-    {
-      "title": "Bukovský třetí v Koksijde, Zemanová zpět v elitní desítce. Český junior smazal ztrátu na čelo Světového poháru",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a294e3-4bc3-7348-8469-1ef549d7c378/bukovsky-treti-v-koksijde-zemanova-zpet-v-elitni-desitce",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Cyklistika",
       "published": "2026-12-20"
     },
     {
@@ -2844,78 +2916,6 @@
       "lang": "CS",
       "category": "Závody",
       "published": "2026-12-09"
-    },
-    {
-      "title": "UAE Team Emirates-XRG ukázalo dres pro rok 2027. Červenou nahradilo zlato",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a25c12-88f5-73de-9e10-c9596cdce807/novy-dres-uae-pro-rok-2027-pogacar-vymeni-cervenou-za-mramor-a-zlato",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Cyklistika",
-      "published": "2026-12-09"
-    },
-    {
-      "title": "SP CX 2027: Po české premiéře další nováček. Glasgow přivítá svěťák bez obou lídrů, z Čechů jen Zemanová",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/sp-cx-2027-po-ceske-premiere-dalsi-novacek-glasgow-privita-svetak-bez-obou-lidru-z-cechu-jen-zemanova/kategorie/cyklokros-svetovy-pohar",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-09"
-    },
-    {
-      "title": "Král Šumavy mění tratě a vrací se do staronového cíle",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/kral-sumavy-meni-trate-a-vraci-se-do-staronoveho-cile/kategorie/xcm-ostatni-zavody",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-09"
-    },
-    {
-      "title": "Maxwell a Seiwald přidají silnici. Decathlon je chce posunout v XCO",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/maxwell-a-seiwald-pridaji-silnici-decathlon-je-chce-posunout-v-xco/kategorie/tymy-a-kluby",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-09"
-    },
-    {
-      "title": "Zemřel Karel Říha, dlouholetý marketingový guru značky Author",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/zemrel-karel-riha-dlouholeta-tvar-znacky-author/kategorie/clanky-ostatni",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-09"
-    },
-    {
-      "title": "The UCI missed its promised date to announce 2027 team registrations - here's why that is worrying",
-      "summary": "Picnic-PostNL, XDS Astana reportedly on unsteady footing",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/the-uci-missed-its-promised-date-to-announce-2027-team-registrations-heres-why-that-is-worrying/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-08T21:10:05+00:00"
-    },
-    {
-      "title": "Pinarello-Q36.5 ditch SRAM and Zipp for Campagnolo and Partington to align with owner’s 'business relationships'",
-      "summary": "Italian brand expands its presence in the peloton",
-      "url": "https://www.cyclingnews.com/pro-cycling/racing/pinarello-q36-5-ditch-sram-and-zipp-for-campagnolo-and-partington-to-align-with-owners-business-relationships/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-08T20:18:33+00:00"
-    },
-    {
-      "title": "'A truly mountainous route' revealed for 2027 UCI Gravel World Championships in Haute-Savoie",
-      "summary": "Specifics 'under wraps' but relentless climbing for elite men and elite women will cross from France into Switzerland next year",
-      "url": "https://www.cyclingnews.com/pro-cycling/racing/a-truly-mountainous-route-revealed-for-2027-uci-gravel-world-championships-in-haute-savoie/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Gravel",
-      "published": "2026-12-08T18:33:44+00:00"
     },
     {
       "title": "Co nabízí Mapy.com premium?",
