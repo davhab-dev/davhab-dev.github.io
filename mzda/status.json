@@ -1,6 +1,6 @@
 {
   "status": "verified",
-  "checked_at": "2026-12-27T13:26:19Z",
+  "checked_at": "2026-12-28T06:19:49Z",
   "parameter_year": 2026,
   "check_type": "official_source_and_calculator_code_audit",
   "message": "Všechny kontrolované hodnoty i sledované části implementace odpovídají pravidlům nalezeným na oficiálních zdrojích.",
@@ -9,12 +9,12 @@
   "checks": [
     {
       "parameter": "employee social insurance 7.1%",
-      "source": "cssz",
+      "source": "cssz_rate",
       "matched": true
     },
     {
       "parameter": "employee health insurance rate 4.5% (one third of 13.5%)",
-      "source": "vzp",
+      "source": "vzp_rate",
       "matched": true
     },
     {
@@ -43,21 +43,6 @@
       "matched": true
     },
     {
-      "parameter": "minimum wage / health minimum base 22,400 CZK",
-      "source": "vzp",
-      "matched": true
-    },
-    {
-      "parameter": "health minimum premium 3,024 CZK",
-      "source": "vzp",
-      "matched": true
-    },
-    {
-      "parameter": "15%/23% tax threshold 146,901 CZK/month",
-      "source": "financni_sprava",
-      "matched": true
-    },
-    {
       "parameter": "tax base rounds upward to hundreds above 100 CZK",
       "source": "financni_sprava",
       "matched": true
@@ -68,8 +53,33 @@
       "matched": true
     },
     {
+      "parameter": "minimum wage / health minimum base 22,400 CZK",
+      "source": "vzp_2026",
+      "matched": true
+    },
+    {
+      "parameter": "health minimum premium 3,024 CZK",
+      "source": "vzp_2026",
+      "matched": true
+    },
+    {
+      "parameter": "monthly average wage 2026: 48,967 CZK",
+      "source": "cssz",
+      "matched": true
+    },
+    {
       "parameter": "child bonus income threshold 11,200 CZK",
       "source": "financni_sprava_qa",
+      "matched": true
+    },
+    {
+      "parameter": "monthly tax bands: 15% up to three times average wage, 23% above",
+      "source": "financni_sprava",
+      "matched": true
+    },
+    {
+      "parameter": "derived monthly tax threshold 2026",
+      "source": "cssz",
       "matched": true
     },
     {
@@ -108,6 +118,11 @@
       "matched": true
     },
     {
+      "parameter": "code: student credit implementation",
+      "source": "index.html",
+      "matched": true
+    },
+    {
       "parameter": "code: minimum child bonus implementation",
       "source": "index.html",
       "matched": true
@@ -121,10 +136,327 @@
       "parameter": "code: ZTP/P child doubling implementation",
       "source": "index.html",
       "matched": true
+    },
+    {
+      "parameter": "calculator constants reviewed for tax year 2026",
+      "source": "index.html",
+      "matched": true
     }
   ],
   "failed_parameters": [],
   "review_required": false,
   "automatic_parameter_updates": false,
-  "automatic_update_policy": "Legal constants are never rewritten from loosely matched web text; source drift fails closed to manual review."
+  "automatic_update_policy": "Legal constants are never rewritten from loosely matched web text; source drift fails closed to manual review.",
+  "years": {
+    "2026": {
+      "status": "verified",
+      "checked_at": "2026-12-28T06:19:49Z",
+      "parameter_year": 2026,
+      "check_type": "official_source_and_calculator_code_audit",
+      "message": "Všechny kontrolované hodnoty i sledované části implementace odpovídají pravidlům nalezeným na oficiálních zdrojích.",
+      "changed_sources": [],
+      "errors": [],
+      "checks": [
+        {
+          "parameter": "employee social insurance 7.1%",
+          "source": "cssz_rate",
+          "matched": true
+        },
+        {
+          "parameter": "employee health insurance rate 4.5% (one third of 13.5%)",
+          "source": "vzp_rate",
+          "matched": true
+        },
+        {
+          "parameter": "taxpayer credit 30,840 CZK/year",
+          "source": "financni_sprava",
+          "matched": true
+        },
+        {
+          "parameter": "taxpayer credit 2,570 CZK/month",
+          "source": "financni_sprava",
+          "matched": true
+        },
+        {
+          "parameter": "child credit 1,267 CZK/month",
+          "source": "financni_sprava",
+          "matched": true
+        },
+        {
+          "parameter": "child credit 1,860 CZK/month",
+          "source": "financni_sprava",
+          "matched": true
+        },
+        {
+          "parameter": "child credit 2,320 CZK/month",
+          "source": "financni_sprava",
+          "matched": true
+        },
+        {
+          "parameter": "tax base rounds upward to hundreds above 100 CZK",
+          "source": "financni_sprava",
+          "matched": true
+        },
+        {
+          "parameter": "minimum child bonus 50 CZK",
+          "source": "financni_sprava_qa",
+          "matched": true
+        },
+        {
+          "parameter": "minimum wage / health minimum base 22,400 CZK",
+          "source": "vzp_2026",
+          "matched": true
+        },
+        {
+          "parameter": "health minimum premium 3,024 CZK",
+          "source": "vzp_2026",
+          "matched": true
+        },
+        {
+          "parameter": "monthly average wage 2026: 48,967 CZK",
+          "source": "cssz",
+          "matched": true
+        },
+        {
+          "parameter": "child bonus income threshold 11,200 CZK",
+          "source": "financni_sprava_qa",
+          "matched": true
+        },
+        {
+          "parameter": "monthly tax bands: 15% up to three times average wage, 23% above",
+          "source": "financni_sprava",
+          "matched": true
+        },
+        {
+          "parameter": "derived monthly tax threshold 2026",
+          "source": "cssz",
+          "matched": true
+        },
+        {
+          "parameter": "code: social rate implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: health rate implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: monthly 23% threshold implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: taxpayer credit implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: invalidity credits implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: ZTP/P credit implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: child bonus threshold implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: student credit implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: minimum child bonus implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: child credit values implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: ZTP/P child doubling implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "calculator constants reviewed for tax year 2026",
+          "source": "index.html",
+          "matched": true
+        }
+      ],
+      "failed_parameters": [],
+      "review_required": false,
+      "automatic_parameter_updates": false,
+      "automatic_update_policy": "Legal constants are never rewritten from loosely matched web text; source drift fails closed to manual review."
+    },
+    "2027": {
+      "status": "verified",
+      "checked_at": "2026-12-28T06:19:49Z",
+      "parameter_year": 2027,
+      "check_type": "official_source_and_calculator_code_audit",
+      "message": "Všechny kontrolované hodnoty i sledované části implementace odpovídají pravidlům nalezeným na oficiálních zdrojích.",
+      "changed_sources": [],
+      "errors": [],
+      "checks": [
+        {
+          "parameter": "employee social insurance 7.1%",
+          "source": "cssz_rate",
+          "matched": true
+        },
+        {
+          "parameter": "employee health insurance rate 4.5% (one third of 13.5%)",
+          "source": "vzp_rate",
+          "matched": true
+        },
+        {
+          "parameter": "taxpayer credit 30,840 CZK/year",
+          "source": "financni_sprava",
+          "matched": true
+        },
+        {
+          "parameter": "taxpayer credit 2,570 CZK/month",
+          "source": "financni_sprava",
+          "matched": true
+        },
+        {
+          "parameter": "child credit 1,267 CZK/month",
+          "source": "financni_sprava",
+          "matched": true
+        },
+        {
+          "parameter": "child credit 1,860 CZK/month",
+          "source": "financni_sprava",
+          "matched": true
+        },
+        {
+          "parameter": "child credit 2,320 CZK/month",
+          "source": "financni_sprava",
+          "matched": true
+        },
+        {
+          "parameter": "tax base rounds upward to hundreds above 100 CZK",
+          "source": "financni_sprava",
+          "matched": true
+        },
+        {
+          "parameter": "minimum child bonus 50 CZK",
+          "source": "financni_sprava",
+          "matched": true
+        },
+        {
+          "parameter": "minimum wage for 2027: 24,900 CZK",
+          "source": "minimum_wage_2027",
+          "matched": true
+        },
+        {
+          "parameter": "monthly student tax credit for 2027: 335 CZK",
+          "source": "student_2027",
+          "matched": true
+        },
+        {
+          "parameter": "health premium is 13.5%, rounded up to crowns",
+          "source": "vzp_rate",
+          "matched": true
+        },
+        {
+          "parameter": "child bonus: at least half the minimum wage",
+          "source": "financni_sprava",
+          "matched": true
+        },
+        {
+          "parameter": "monthly average wage 2027: 51,663 CZK",
+          "source": "cssz_2027",
+          "matched": true
+        },
+        {
+          "parameter": "minimum employee health insurance 2027: 3,362 CZK",
+          "source": "vzp_2027",
+          "matched": true
+        },
+        {
+          "parameter": "monthly tax bands: 15% up to three times average wage, 23% above",
+          "source": "financni_sprava",
+          "matched": true
+        },
+        {
+          "parameter": "derived monthly tax threshold 2027",
+          "source": "cssz_2027",
+          "matched": true
+        },
+        {
+          "parameter": "code: social rate implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: health rate implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: monthly 23% threshold implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: taxpayer credit implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: invalidity credits implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: ZTP/P credit implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: child bonus threshold implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: student credit implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: minimum child bonus implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: child credit values implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "code: ZTP/P child doubling implementation",
+          "source": "index.html",
+          "matched": true
+        },
+        {
+          "parameter": "calculator constants reviewed for tax year 2027",
+          "source": "index.html",
+          "matched": true
+        }
+      ],
+      "failed_parameters": [],
+      "review_required": false,
+      "automatic_parameter_updates": false,
+      "automatic_update_policy": "Legal constants are never rewritten from loosely matched web text; source drift fails closed to manual review."
+    }
+  }
 }
