@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-29T03:02:25.633169+00:00",
+  "updated": "2026-12-29T12:44:25.169678+00:00",
   "articles": [
+    {
+      "title": "Best winter cycling shoes 2026: road, gravel and mountain bike shoes to keep your feet warm and dry",
+      "summary": "Banish cold toes with our pick of tested winter cycling shoes for road cyclists and mountain bikers",
+      "url": "https://www.bikeradar.com/advice/buyers-guides/best-winter-cycling-shoes",
+      "source": "BikeRadar MTB",
+      "lang": "EN",
+      "category": "Gravel",
+      "published": "2026-12-29T12:00:00+00:00"
+    },
+    {
+      "title": "Tadej Pogačar and Demi Vollering crowned L’Equipe’s Champions of Champions for 2026 after record-breaking seasons",
+      "summary": "Paul Seixas is named as French sportsman of the year",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/tadej-pogacar-and-demi-vollering-crowned-lequipes-champions-of-champions-for-2026-after-record-breaking-seasons/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-29T11:36:33+00:00"
+    },
+    {
+      "title": "An expanded Campagnolo groupset range and the beginning of the end for 45mm gravel tyres | Oscar Huckle's 2027 road and gravel tech predictions",
+      "summary": "The hot topics that look set to dominate the agenda next year",
+      "url": "https://www.bikeradar.com/features/opinion/oscar-huckle-tech-predictions-2027",
+      "source": "BikeRadar Gravel",
+      "lang": "EN",
+      "category": "Gravel",
+      "published": "2026-12-29T10:00:00+00:00"
+    },
+    {
+      "title": "Cyclingnews' big end of year quiz! How much do you remember from the 2026 season?",
+      "summary": "Test your cycling knowledge (and memory) with our big 2026 quiz",
+      "url": "https://www.cyclingnews.com/cycling-culture/cyclingnews-big-end-of-year-quiz-how-much-do-you-remember-from-the-2026-season/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-29T09:00:00+00:00"
+    },
+    {
+      "title": "Ostrava mění provozovatele sdílených kol. Po Nextbiku přijdou Rekola, nově i s elektrokoly",
+      "summary": "The post Ostrava mění provozovatele sdílených kol. Po Nextbiku přijdou Rekola, nově i s elektrokoly appeared first on Městem na kole .",
+      "url": "https://mestemnakole.cz/2026/12/ostrava-meni-provozovatele-sdilenych-kol-po-nextbiku-prijdou-rekola-nove-i-s-elektrokoly/",
+      "source": "Městem na kole",
+      "lang": "CS",
+      "category": "Cyklodoprava",
+      "published": "2026-12-29T04:44:29+00:00"
+    },
     {
       "title": "Sven Nys znovu s číslem na zádech!",
       "summary": "",
@@ -8,6 +53,15 @@
       "source": "MTBS.cz",
       "lang": "CS",
       "category": "MTB",
+      "published": "2026-12-29"
+    },
+    {
+      "title": "Pozitivní zkušenost s Danem Turkem nás inspirovala k příchodu Martina Voltra, říká Michal Kollert, manažer Fany Gastro, které posílilo soupisku i rozpočet",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/pozitivni-zkusenost-s-danem-turkem-nas-inspirovala-k-prichodu-martina-voltra-rika-michal-kollert-manazer-fany-gastro-ktere-posililo-soupisku-i-rozpocet",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
       "published": "2026-12-29"
     },
     {
@@ -54,6 +108,15 @@
       "lang": "EN",
       "category": "Technika",
       "published": "2026-12-28T09:00:00+00:00"
+    },
+    {
+      "title": "Martin Stošek opouští Buff-BH, následuje ho i Wout Alleman",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/martin-stosek-opousti-buff-bh-nasleduje-ho-i-wout-alleman/kategorie/tymy-a-kluby",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-28"
     },
     {
       "title": "Vánoční cyklokrosový SP: Bukovská září, Brand ukončila nadvládu Casasola a Van Aert se dočkal",
@@ -1076,15 +1139,6 @@
       "title": "Písečné duny v Koksijde cyklokrosový svět nezměnily. Dál kraluje Van der Poel a Casasola. Nejlepší Češka Zemanová potvrdila top 10",
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/pisecne-duny-v-koksijde-cyklokrosovy-svet-nezmenily-dal-kraluje-van-der-poel-a-casasola-nejlepsi-ceska-zemanova-potvrdila-top-10",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-20"
-    },
-    {
-      "title": "Nemůžeme mít dvacet vítězek. Pokud prohrajeme, ale budeme bojovat jako tygři, budu spokojený, říká Stam",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/nemuzeme-mit-dvacet-vitezek-pokud-prohrajeme-ale-budeme-bojovat-jako-tygri-budu-spokojeny-rika-stam",
       "source": "RoadCycling.cz",
       "lang": "CS",
       "category": "Závody",
@@ -2853,60 +2907,6 @@
       "lang": "EN",
       "category": "Trénink",
       "published": "2026-12-09T15:03:49+00:00"
-    },
-    {
-      "title": "SCOTT Voltage LE – Také Scott podlehl kouzlu Avinoxu!",
-      "summary": "Dalším z velkých hráčů na poli elektrických horských kol, který rozšiřuje svou nabídku o pohon Avinox M2S, je švýcarský Scott.",
-      "url": "https://www.bikeandride.cz/2026/12/scott-voltage-le-take-scott-podlehl-kouzlu-avinoxu/",
-      "source": "BikeAndRide.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-09T15:00:00+00:00"
-    },
-    {
-      "title": "🌙 Dětské spacáky Husky Kids Magic: recenze po 100 nocích v terénu",
-      "summary": "Vyrážím s dětmi na většinu výprav, takže kromě vlastního vybavení řeším i to dětské. Dnes se s Vámi podělím o zkušenosti s dětskými spacáky Husky Kids Magic. Používáme hned tři kousky: starší v modré barvě a dva novější ",
-      "url": "https://cyklocestovatel.cz/spacaky-husky-kids-magic-recenze/",
-      "source": "Cyklocestovatel.cz",
-      "lang": "CS",
-      "category": "Cyklistika",
-      "published": "2026-12-09T14:12:20+00:00"
-    },
-    {
-      "title": "Buying Christmas gifts for a cyclist? Here are my 18 festive picks from Sigma Sports with up to 51% off",
-      "summary": "Sigma Sports has plenty of cycling gift options, but you'll have to hurry, as the last order date for pre-Christmas delivery is 16 December",
-      "url": "https://www.cyclingnews.com/cycling-kit-accessories/buying-christmas-gifts-for-a-cyclist-here-are-my-18-festive-picks-from-sigma-sports-with-up-to-51-percent-off/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-09T13:56:20+00:00"
-    },
-    {
-      "title": "Unreleased Factor bike with ultra-wide fork leaks from Bahrain Victorious training camp",
-      "summary": "The bike follows in the footsteps of the Factor ONE and Elara",
-      "url": "https://www.bikeradar.com/news/unreleased-factor-bike-with-ultra-wide-fork-leaks-from-bahrain-victorious-training-camp",
-      "source": "BikeRadar",
-      "lang": "EN",
-      "category": "Trénink",
-      "published": "2026-12-09T13:13:02+00:00"
-    },
-    {
-      "title": "'We can win differently, we can innovate' – FDJ United-Suez dominated in 2026, but their biggest goal for 2027 isn't what you think",
-      "summary": "Maternity leave and a variety of winners at the top of team manager Delcourt's wishlist for 2027, above just adding more wins to their palmarès",
-      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/we-can-win-differently-we-can-innovate-fdj-united-suez-dominated-in-2026-but-their-biggest-goal-for-2027-isnt-what-you-think/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-09T13:04:40+00:00"
-    },
-    {
-      "title": "I wouldn't buy a new gravel bike in 2027 without these 5 features",
-      "summary": "With gravel bikes developing at a rapid pace, these are the features you need to look out for when buying a new bike",
-      "url": "https://www.bikeradar.com/features/opinion/every-new-gravel-bike-should-have-these-key-features",
-      "source": "BikeRadar Gravel",
-      "lang": "EN",
-      "category": "Gravel",
-      "published": "2026-12-09T13:00:00+00:00"
     },
     {
       "title": "Pojištění pro cyklisty- úraz, krádež, odpovědnost – pozor na kličky a výluky",
