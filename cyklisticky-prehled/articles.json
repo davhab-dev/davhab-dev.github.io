@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-30T11:59:28.391752+00:00",
+  "updated": "2026-12-30T19:41:10.967912+00:00",
   "articles": [
+    {
+      "title": "Lucinda Brand dominant in rainy, muddy Superprestige Diegem",
+      "summary": "Puck Pieterse, Aniek van Alphen round out podium",
+      "url": "https://www.cyclingnews.com/races/superprestige-diegem-2026/elite-women/results/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-30T18:29:54+00:00"
+    },
+    {
+      "title": "New title sponsor found for Thibau Nys and Lucinda Brand's cyclo-cross team with new identity to take hold on New Year's Day",
+      "summary": "Golazo steps up to the headline naming slot as two new backers join to 'complete the sponsorship picture'",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/new-title-sponsor-found-for-thibau-nys-and-lucinda-brands-cyclo-cross-team-with-new-identity-to-take-hold-on-new-years-day/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-30T15:03:31+00:00"
+    },
+    {
+      "title": "The best kit I've used this year is the Audi RS6 of waterproofs | Will Soffe's Gear of the Year 2026",
+      "summary": "Outdoor clothing brand Arc'teryx knocks it out of the park with first MTB kit",
+      "url": "https://www.bikeradar.com/features/opinion/will-soffe-gear-of-the-year-2026",
+      "source": "BikeRadar MTB",
+      "lang": "EN",
+      "category": "Technika",
+      "published": "2026-12-30T15:00:00+00:00"
+    },
+    {
+      "title": "Tales from the road – The Cyclingnews team share the stories that didn't make it onto the site this year",
+      "summary": "From the scarf that made Matilda cry to the biscuits that didn't save Josh from a mechanic's ire, our writers reflect on life covering the 2026 season",
+      "url": "https://www.cyclingnews.com/pro-cycling/tales-from-the-road-the-cyclingnews-team-share-the-stories-that-didnt-make-it-onto-the-site-this-year/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Servis",
+      "published": "2026-12-30T13:29:54+00:00"
+    },
     {
       "title": "Co se stane, když po volbách zmizí z ulice cyklopruh?",
       "summary": "Před volbami se znovu objevují sliby o rušení cyklopruhů. Ať už je jejich reálnost jakákoli, argument bývá jednoduchý: cyklopruh zabírá místo autům a zhoršuje průjezdnost ulic. Jenže, jak řada čtenářů Městem na kole ví, ",
@@ -47,6 +83,15 @@
       "published": "2026-12-30T04:28:38+00:00"
     },
     {
+      "title": "Cyklokrosové Vánoce: Boroš v desítce, trable Nyse, Zemanová po zranění zpět dnes pod světly v Diegemu",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/cyklokrosove-vanoce-boros-v-desitce-zemanova-po-zraneni-zpet-dnes-pod-svetly-v-diegemu/kategorie/cyklokros-ostatni-zavody",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-30"
+    },
+    {
       "title": "Prezident Českého svazu cyklistiky David Průša hodnotí ve velkém rozhovoru rok 2026",
       "summary": "",
       "url": "https://mtbs.cz/clanek/prezident-ceskeho-svazu-cyklistiky-david-prusa-hodnoti-ve-velkem-rozhovoru-rok-2026/kategorie/tymy-a-kluby",
@@ -69,6 +114,15 @@
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/pranim-michala-kollerta-je-dostat-fany-gastro-na-okolo-slovenska-s-aktualni-soupiskou-by-si-veril-i-na-czech-tour",
       "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-30"
+    },
+    {
+      "title": "„Sedm let jsem neměla menstruaci.“ Van Empelová odhalila důvod své závodní pauzy",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a2c748-502c-7e56-b5a8-4012babb290d/sedm-let-jsem-nemela-menstruaci-van-empelova-odhalila-duvod-sve-zavodni-pauzy",
+      "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Závody",
       "published": "2026-12-30"
@@ -407,6 +461,15 @@
       "published": "2026-12-27"
     },
     {
+      "title": "Z cyklobláznivého archivu: Dvoukilo kvůli generickému maskulinu",
+      "summary": "",
+      "url": "https://www.mtbiker.cz/clanky/132271/z-cykloblazniveho-archivu-dvoukilo-kvuli-generickemu-maskulinu.html",
+      "source": "MTBIKER.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-27"
+    },
+    {
       "title": "Van Aert se dočkal cyklokrosové výhry po 721 dnech. I po výměně boty znovu dobyl bahnitý Citadelcross v Namuru. Znovu výborná Bukovská dojela dvanáctá",
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/van-aert-se-dockal-cyklokrosove-vyhry-po-721-dnech-i-po-vymene-boty-znovu-dobyl-bahnity-citadelcross-v-namuru-znovu-vyborna-bukovska-dojela-dvanacta",
@@ -431,15 +494,6 @@
       "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Trénink",
-      "published": "2026-12-27"
-    },
-    {
-      "title": "Visma, Quick-Step i AlUla zmizí z názvů týmů. Přehled nových jmen pro rok 2027",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a2b84a-0524-76e9-8ecc-abae8e992d08/visma-quick-step-i-alula-zmizi-z-nazvu-tymu-prehled-novych-jmen-pro-rok-2027",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Cyklistika",
       "published": "2026-12-27"
     },
     {
@@ -593,15 +647,6 @@
       "source": "MTBIKER.cz",
       "lang": "CS",
       "category": "MTB",
-      "published": "2026-12-25"
-    },
-    {
-      "title": "Van der Poel, Van Aert i Nys pojedou v sobotu Světový pohár v Gavere. Na startovce je i Zemanová a Boroš",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a2adbc-b256-70a7-aa0e-c6b380597027/van-der-poel-van-aert-i-nys-pojedou-v-sobotu-svetovy-pohar-v-gavere-na-startovce-je-i-zemanova-a-boros",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Závody",
       "published": "2026-12-25"
     },
     {
@@ -1226,21 +1271,21 @@
       "published": "2026-12-20T10:13:16+00:00"
     },
     {
-      "title": "I can't justify spending three times as much on a Garmin or Wahoo bike computer when this one is so good | Ashley Quinlan's Gear of the Year 2026",
-      "summary": "Ash has spent half of 2026 using the iGPSport BSC500, and the big brands should be worried",
-      "url": "https://www.bikeradar.com/features/opinion/ashley-quinlan-gear-of-the-year-2026",
-      "source": "BikeRadar Gravel",
-      "lang": "EN",
-      "category": "Technika",
-      "published": "2026-12-20T10:00:00+00:00"
-    },
-    {
       "title": "PEATY’S Fast Flow Show #3 – Martyn Ashton je zpět! | VIDEO",
       "summary": "Co si takhle zpříjemnit předvánoční víkend trochou britské bikové zábavy? Steve Peat pokračuje se svou videosérií The Fast Flow Show,",
       "url": "https://www.bikeandride.cz/2026/12/peatys-fast-flow-show-3-martyn-ashton-je-zpet-video/",
       "source": "BikeAndRide.cz",
       "lang": "CS",
       "category": "MTB",
+      "published": "2026-12-20T10:00:00+00:00"
+    },
+    {
+      "title": "I can't justify spending three times as much on a Garmin or Wahoo bike computer when this one is so good | Ashley Quinlan's Gear of the Year 2026",
+      "summary": "Ash has spent half of 2026 using the iGPSport BSC500, and the big brands should be worried",
+      "url": "https://www.bikeradar.com/features/opinion/ashley-quinlan-gear-of-the-year-2026",
+      "source": "BikeRadar Gravel",
+      "lang": "EN",
+      "category": "Technika",
       "published": "2026-12-20T10:00:00+00:00"
     },
     {
@@ -1557,15 +1602,6 @@
       "lang": "EN",
       "category": "Závody",
       "published": "2026-12-18T04:14:27+00:00"
-    },
-    {
-      "title": "Dárky na poslední chvíli – tohle ještě stihneš koupit",
-      "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132242/darky-na-posledni-chvili-tohle-jeste-stihnes-koupit.html",
-      "source": "MTBIKER.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-18"
     },
     {
       "title": "TEST: Specialized Crux 5 S-Level",
@@ -2873,42 +2909,6 @@
       "published": "2026-12-10T12:49:53+00:00"
     },
     {
-      "title": "'I actually started crying myself' – Fully recovered Jonas Vingegaard reveals emotional reaction to Wout van Aert's Paris-Roubaix triumph",
-      "summary": "Dane makes rare public appearance at UCI Cycling Gala and looks ahead to 2027 season",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-actually-started-crying-myself-fully-recovered-jonas-vingegaard-reveals-emotional-reaction-to-wout-van-aerts-paris-roubaix-triumph/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-10T12:10:17+00:00"
-    },
-    {
-      "title": "'Not everything is perfect yet, but we are managing' – Tadej Pogačar issues training update ahead of racing return in 2027",
-      "summary": "Slovenian won two awards at the year-end UCI Gala in Benidorm on Wednesday",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/not-everything-is-perfect-yet-but-we-are-managing-tadej-pogacar-issues-training-update-ahead-of-racing-return-in-2027/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Trénink",
-      "published": "2026-12-10T11:39:18+00:00"
-    },
-    {
-      "title": "'The dream race to win for me is Paris-Roubaix' – Introducing Erin Boothman, Jayco AlUla's newest signing who is already a World Champion",
-      "summary": "The Scottish rider talks to Cyclingnews about stepping up to the WorldTour, how she got started in cycling, and her dreams for her career",
-      "url": "https://www.cyclingnews.com/pro-cycling/emerging-talents/the-dream-race-to-win-for-me-is-paris-roubaix-introducing-erin-boothman-jayco-alulas-newest-signing-who-is-already-a-world-champion/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-10T11:29:08+00:00"
-    },
-    {
-      "title": "Early access: Watch our video review of the Enve Melee V2 before anyone else",
-      "summary": "Cyclingnews subscribers get a first look at our in-depth bike video reviews",
-      "url": "https://www.cyclingnews.com/bikes/early-access-watch-our-video-review-of-the-enve-melee-v2-before-anyone-else/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Technika",
-      "published": "2026-12-10T10:34:07+00:00"
-    },
-    {
       "title": "Pojištění pro cyklisty- úraz, krádež, odpovědnost – pozor na kličky a výluky",
       "summary": "Většina z nás, pokud má vůbec nějaké pojištění, ho má pravděpodobně nastavené špatně nebo nedostatečně. Je to odvážné tvrzení, ale když se po zhlédnutí videa podíváte do pojistných podmínek trochu blíž, zjistíte, že nemu",
       "url": "https://kolemskolem.cz/__trashed-2/?utm_source=rss&utm_medium=rss&utm_campaign=__trashed-2",
@@ -3153,8 +3153,6 @@
     }
   ],
   "source_errors": [
-    "NaKole.cz: HTTP Error 403: Forbidden",
-    "BikeAndRide.cz: The read operation timed out",
-    "TrailHunter.cz: The read operation timed out"
+    "NaKole.cz: HTTP Error 403: Forbidden"
   ]
 }
