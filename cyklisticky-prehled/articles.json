@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T21:18:36.346467+00:00",
+  "updated": "2026-12-30T02:46:45.494290+00:00",
   "articles": [
+    {
+      "title": "Sven Nys znovu s číslem na zádech!",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/sven-nys-znovu-s-cislem-na-zadech-hofstade-ceka-velka-show-na-startu-i-jedenact-cechu/kategorie/cyklokros-ostatni-zavody",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-30"
+    },
     {
       "title": "Ezra Caudell extends with Modern Adventure Factor Racing through 2029 as he focuses on healing process 'to regain the use of his body, limbs and brain'",
       "summary": "Young US rider back on bike at South Carolina winter camp after severe August 30 crash at Philadelphia Cycling Classic",
@@ -90,15 +99,6 @@
       "lang": "CS",
       "category": "Cyklodoprava",
       "published": "2026-12-29T04:44:29+00:00"
-    },
-    {
-      "title": "Sven Nys znovu s číslem na zádech!",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/sven-nys-znovu-s-cislem-na-zadech-hofstade-ceka-velka-show-na-startu-i-jedenact-cechu/kategorie/cyklokros-ostatni-zavody",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-29"
     },
     {
       "title": "První velké triumfy ve světovém poháru vylovili z francouzského bahna mláďata Del Grosso a Bäckstedt. Letos poprvé dobyl Boroš top 10, Gottwaldová si zajela maximum na 16. místě",
@@ -3153,7 +3153,6 @@
     }
   ],
   "source_errors": [
-    "NaKole.cz: HTTP Error 403: Forbidden",
-    "Bikepacking.cz: <urlopen error [Errno 101] Network is unreachable>"
+    "NaKole.cz: HTTP Error 403: Forbidden"
   ]
 }
