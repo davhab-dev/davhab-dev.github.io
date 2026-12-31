@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-31T01:07:05.220383+00:00",
+  "updated": "2026-12-31T09:34:20.628710+00:00",
   "articles": [
+    {
+      "title": "Rok 2026 v Městem na kole: nejčtenější články a přání do roku 2027",
+      "summary": "The post Rok 2026 v Městem na kole: nejčtenější články a přání do roku 2027 appeared first on Městem na kole .",
+      "url": "https://mestemnakole.cz/2026/12/rok-2026-v-mestem-na-kole-nejctenejsi-clanky-a-prani-do-roku-2027/",
+      "source": "Městem na kole",
+      "lang": "CS",
+      "category": "Cyklodoprava",
+      "published": "2026-12-31T04:26:16+00:00"
+    },
     {
       "title": "Sven Nys znovu s číslem na zádech!",
       "summary": "",
@@ -99,6 +108,15 @@
       "lang": "CS",
       "category": "Cyklodoprava",
       "published": "2026-12-30T04:28:38+00:00"
+    },
+    {
+      "title": "Čínská ofenziva pokračuje. X-LAB chystá svůj první závodní full",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/cinska-ofenziva-pokracuje-x-lab-chysta-svuj-prvni-zavodni-full/kategorie/testy-recenze",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-30"
     },
     {
       "title": "Cyklokrosové Vánoce: Boroš v desítce, trable Nyse, Zemanová po zranění zpět dnes pod světly v Diegemu",
@@ -2891,24 +2909,6 @@
       "published": "2026-12-10T16:25:09+00:00"
     },
     {
-      "title": "Moots updates Vamoots with 35mm tyre clearance, a new integrated front-end and a droolworthy UDH dropout",
-      "summary": "Incremental but important updates for the new Moots Vamoots",
-      "url": "https://www.bikeradar.com/news/2027-moots-vamoots",
-      "source": "BikeRadar",
-      "lang": "EN",
-      "category": "Technika",
-      "published": "2026-12-10T16:00:00+00:00"
-    },
-    {
-      "title": "Best winter road cycling and mountain biking gloves for 2026",
-      "summary": "Keep your hands warm when cycling, whatever the conditions",
-      "url": "https://www.bikeradar.com/advice/buyers-guides/best-winter-cycling-gloves",
-      "source": "BikeRadar MTB",
-      "lang": "EN",
-      "category": "MTB",
-      "published": "2026-12-10T13:25:00+00:00"
-    },
-    {
       "title": "Pojištění pro cyklisty- úraz, krádež, odpovědnost – pozor na kličky a výluky",
       "summary": "Většina z nás, pokud má vůbec nějaké pojištění, ho má pravděpodobně nastavené špatně nebo nedostatečně. Je to odvážné tvrzení, ale když se po zhlédnutí videa podíváte do pojistných podmínek trochu blíž, zjistíte, že nemu",
       "url": "https://kolemskolem.cz/__trashed-2/?utm_source=rss&utm_medium=rss&utm_campaign=__trashed-2",
@@ -3153,6 +3153,7 @@
     }
   ],
   "source_errors": [
-    "NaKole.cz: HTTP Error 403: Forbidden"
+    "NaKole.cz: HTTP Error 403: Forbidden",
+    "Bikepacking.cz: <urlopen error [Errno 101] Network is unreachable>"
   ]
 }
