@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-31T17:57:13.367304+00:00",
+  "updated": "2026-12-31T23:42:09.006886+00:00",
   "articles": [
+    {
+      "title": "Sven Nys znovu s číslem na zádech!",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/sven-nys-znovu-s-cislem-na-zadech-hofstade-ceka-velka-show-na-startu-i-jedenact-cechu/kategorie/cyklokros-ostatni-zavody",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Omloop Het Nieuwsblad Women past winners",
+      "summary": "Champions 2006-2026",
+      "url": "https://www.cyclingnews.com/races/omloop-nieuwsblad-women-2027/race-history/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-31T18:21:07+00:00"
+    },
     {
       "title": "I fear Shimano Dura-Ace R9300 will disappoint me… and full-sus gravel bikes are coming | Ashley Quinlan's 2027 tech predictions",
       "summary": "A new wave of stuff you probably don’t need but will absolutely want awaits in 2027",
@@ -54,15 +72,6 @@
       "lang": "CS",
       "category": "Cyklodoprava",
       "published": "2026-12-31T04:26:16+00:00"
-    },
-    {
-      "title": "Sven Nys znovu s číslem na zádech!",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/sven-nys-znovu-s-cislem-na-zadech-hofstade-ceka-velka-show-na-startu-i-jedenact-cechu/kategorie/cyklokros-ostatni-zavody",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-31"
     },
     {
       "title": "V časovce se můžu zlepšit, věří Gall. Rakušan zvažoval start na Tour de France, ale trasa Giro d'Italia mu vyhovuje víc",
@@ -2900,15 +2909,6 @@
       "published": "2026-12-11"
     },
     {
-      "title": "Janev Cup míří do finále. Ve Veselí pojede Bukovská, Konwa má na dosah celkový triumf",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/janev-cup-miri-do-finale-ve-veseli-pojede-bukovska-konwa-ma-na-dosah-celkovy-triumf/kategorie/cyklokros-cesky-pohar",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-11"
-    },
-    {
       "title": "Pojištění pro cyklisty- úraz, krádež, odpovědnost – pozor na kličky a výluky",
       "summary": "Většina z nás, pokud má vůbec nějaké pojištění, ho má pravděpodobně nastavené špatně nebo nedostatečně. Je to odvážné tvrzení, ale když se po zhlédnutí videa podíváte do pojistných podmínek trochu blíž, zjistíte, že nemu",
       "url": "https://kolemskolem.cz/__trashed-2/?utm_source=rss&utm_medium=rss&utm_campaign=__trashed-2",
@@ -3153,7 +3153,6 @@
     }
   ],
   "source_errors": [
-    "NaKole.cz: HTTP Error 403: Forbidden",
-    "Daniel Polman: HTTP Error 503: Service Temporarily Unavailable"
+    "NaKole.cz: HTTP Error 403: Forbidden"
   ]
 }
