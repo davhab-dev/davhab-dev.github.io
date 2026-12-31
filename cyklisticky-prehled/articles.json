@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-31T09:34:20.628710+00:00",
+  "updated": "2026-12-31T17:57:13.367304+00:00",
   "articles": [
+    {
+      "title": "I fear Shimano Dura-Ace R9300 will disappoint me… and full-sus gravel bikes are coming | Ashley Quinlan's 2027 tech predictions",
+      "summary": "A new wave of stuff you probably don’t need but will absolutely want awaits in 2027",
+      "url": "https://www.bikeradar.com/features/opinion/ashley-quinlan-2027-tech-predictions",
+      "source": "BikeRadar Gravel",
+      "lang": "EN",
+      "category": "Gravel",
+      "published": "2026-12-31T15:00:00+00:00"
+    },
+    {
+      "title": "Paralympian Dame Sarah Storey awarded highest British honour in New Year's Honours",
+      "summary": "Storey awarded the Dame Grand Cross for services to active travel",
+      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/paralympian-dame-sarah-storey-awarded-highest-british-honour-in-new-years-honours/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Servis",
+      "published": "2026-12-31T14:05:19+00:00"
+    },
+    {
+      "title": "10 cycling New Year's resolutions for 2027 (and how to stick to them)",
+      "summary": "Aim high for your best year of cycling ever",
+      "url": "https://www.bikeradar.com/advice/10-cycling-new-years-resolutions-and-how-to-stick-to-them",
+      "source": "BikeRadar MTB",
+      "lang": "EN",
+      "category": "MTB",
+      "published": "2026-12-31T12:00:00+00:00"
+    },
+    {
+      "title": "Mathieu van der Poel adds surprise New Year's Day cyclo-cross appearance to schedule",
+      "summary": "Dutchman will be in action at the X2O Trophy round in Baal on January 1",
+      "url": "https://www.cyclingnews.com/pro-cycling/racing/mathieu-van-der-poel-adds-surprise-new-years-day-cyclo-cross-appearance-to-schedule/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2026-12-31T11:26:28+00:00"
+    },
+    {
+      "title": "These are the top 5 new gravel bikes I want to see in 2027",
+      "summary": "2026 was a huge year in gravel – could 2027 be even better?",
+      "url": "https://www.bikeradar.com/features/opinion/top-5-new-gravel-bikes-i-want-to-see-in-2027",
+      "source": "BikeRadar Gravel",
+      "lang": "EN",
+      "category": "Gravel",
+      "published": "2026-12-31T10:00:00+00:00"
+    },
     {
       "title": "Rok 2026 v Městem na kole: nejčtenější články a přání do roku 2027",
       "summary": "The post Rok 2026 v Městem na kole: nejčtenější články a přání do roku 2027 appeared first on Městem na kole .",
@@ -17,6 +62,33 @@
       "source": "MTBS.cz",
       "lang": "CS",
       "category": "MTB",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "V časovce se můžu zlepšit, věří Gall. Rakušan zvažoval start na Tour de France, ale trasa Giro d'Italia mu vyhovuje víc",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/v-casovce-se-muzu-zlepsit-veri-gall-rakusan-zvazoval-start-na-tour-de-france-ale-trasa-giro-ditalia-mu-vyhovuje-vic",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "Van der Poel rozšířil svůj cyklokrosový program. Na Nový rok se utká s Van Aertem a Nysem",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a2cc46-33e3-7b2b-9481-e0e4bb30374b/van-der-poel-rozsiril-svuj-cyklokrosovy-program-na-novy-rok-se-utka-s-van-aertem-a-nysem",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2026-12-31"
+    },
+    {
+      "title": "Kristýna Zemanová se po zranění kolene vrátila šestým místem v Diegemu",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a2cb74-3c16-7883-a07c-5a0c02e8c803/kristyna-zemanova-se-po-zraneni-kolene-vratila-sestym-mistem-v-diegemu",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Cyklistika",
       "published": "2026-12-31"
     },
     {
@@ -362,6 +434,15 @@
       "published": "2026-12-28"
     },
     {
+      "title": "Jak na skialp: Sniž riziko zimních hor důkladnou přípravou",
+      "summary": "",
+      "url": "https://www.mtbiker.cz/clanky/132251/jak-na-skialp-sniz-riziko-zimnich-hor-dukladnou-pripravou.html",
+      "source": "MTBIKER.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-28"
+    },
+    {
       "title": "Chci jet s Pogačarem každý závod, protože píše historii, říká Wellens. Příležitost vyhrávat však dostane",
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/chci-jet-s-pogacarem-kazdy-zavod-protoze-pise-historii-rika-wellens-prilezitost-vyhravat-vsak-dostane",
@@ -392,15 +473,6 @@
       "title": "ATT Investments představí tým 11. ledna na Pražském hradě. V sestavě je i Michael Boroš",
       "summary": "",
       "url": "https://cyklorepublic.cz/clanky/01a2bdbd-0a47-79eb-b65e-1de4db272e8a/att-investments-predstavi-tym-11-ledna-na-prazskem-hrade-v-sestave-je-i-michael-boros",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Cyklistika",
-      "published": "2026-12-28"
-    },
-    {
-      "title": "Tibora del Grossa v Namuru vypískali fanoušci. „Zřejmě jsem měl na sobě špatný dres“",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a2bdbd-0651-7364-addd-570528993100/tibora-del-grossa-v-namuru-vypiskali-fanousci-zrejme-jsem-mel-na-sobe-spatny-dres",
       "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Cyklistika",
@@ -530,15 +602,6 @@
       "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Trénink",
-      "published": "2026-12-27"
-    },
-    {
-      "title": "Barbora Bukovská dojela osmá v Gavere a dvanáctá v Namuru. Zemanovou vyřadilo koleno",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a2b84a-0217-72bc-8ca3-de767ceb5c87/barbora-bukovska-dojela-osma-v-gavere-a-dvanacta-v-namuru-zemanovou-vyradilo-koleno",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Cyklistika",
       "published": "2026-12-27"
     },
     {
@@ -1055,15 +1118,6 @@
       "published": "2026-12-22"
     },
     {
-      "title": "S Ayusem se dobře doplňujeme, věří Gee-West. Kanaďan dostane šanci zajet vlastní výsledek na Tour de France",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/s-ayusem-se-dobre-doplnujeme-veri-gee-west-kanadan-dostane-sanci-zajet-vlastni-vysledek-na-tour-de-france",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-22"
-    },
-    {
       "title": "MarathonMan Europe 2027 expanduje do Polska, nově se bude počítat každý kilometr",
       "summary": "",
       "url": "https://mtbs.cz/clanek/marathonman-europe-2027-expanduje-do-polska-nove-se-bude-pocitat-kazdy-kilometr/kategorie/xcm-ostatni-zavody",
@@ -1467,15 +1521,6 @@
       "lang": "CS",
       "category": "Technika",
       "published": "2026-12-19T06:22:47+00:00"
-    },
-    {
-      "title": "Test: Cyklopočítač Magene C706 - vlajková loď, která nezruinuje tvou peněženku",
-      "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132167/test-cyklopocitac-magene-c706-vlajkova-lod-ktera-nezruinuje-tvou-penezenku.html",
-      "source": "MTBIKER.cz",
-      "lang": "CS",
-      "category": "Technika",
-      "published": "2026-12-19"
     },
     {
       "title": "NUKEPROOF Mega V4 „Zimblake“ – Famózní limitka!",
@@ -2864,51 +2909,6 @@
       "published": "2026-12-11"
     },
     {
-      "title": "Picnic-PostNL teams reportedly denied WorldTour licences for 2027",
-      "summary": "Men and women affected by financial woes",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/picnic-postnl-teams-reportedly-denied-worldtour-licences-for-2027/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-10T21:13:16+00:00"
-    },
-    {
-      "title": "Specialized Gravel 'more equipped than ever' with addition of former WorldTour pro Brent Bookwalter as coach for five-rider team",
-      "summary": "New support centre in Utah and key staff shared from MTB World Cup programme among changes to 'push the limits of gravel'",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/specialized-gravel-more-equipped-than-ever-with-addition-of-former-worldtour-pro-brent-bookwalter-as-coach-for-five-rider-team/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Gravel",
-      "published": "2026-12-10T21:12:37+00:00"
-    },
-    {
-      "title": "All automatic qualifiers say 'yes' to another chance to unseat champions Keegan Swenson and Sofia Gomez Villafañe for top spots in 2027 Life Time Grand Prix",
-      "summary": "'I have the golden ticket this year, so that makes me want to work extra hard' says Sarah Sturm on return to invited start list after maternity leave",
-      "url": "https://www.cyclingnews.com/pro-cycling/racing/all-automatic-qualifiers-say-yes-to-another-chance-to-unseat-champions-keegan-swenson-and-sofia-gomez-villafane-for-top-spots-in-2027-life-time-grand-prix/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-10T18:05:00+00:00"
-    },
-    {
-      "title": "Crankbrothers Mallet Trail Speed Lace Seal boots review: Dry feet, whatever the weather",
-      "summary": "Like a good pair of Wellington boots, they’ve been exceptional at keeping the elements out even on properly sodden rides",
-      "url": "https://www.cyclingnews.com/cycling-kit-accessories/clothing-shoes/crankbrothers-mallet-trail-speed-lace-seal-boots-review/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Technika",
-      "published": "2026-12-10T17:01:28+00:00"
-    },
-    {
-      "title": "'We are like puppets in a circus sometimes' – Tom Pidcock would support rider strike if safety issues continue, says Pogačar could be vital in fight for change",
-      "summary": "British rider hopes more riders speak up following death of Finlay Tarling and repeated instances of cars entering race courses in 2026",
-      "url": "https://www.cyclingnews.com/pro-cycling/safety/we-are-like-puppets-in-a-circus-sometimes-tom-pidcock-would-support-rider-strike-if-safety-issues-continue-says-pogacar-could-be-vital-in-fight-for-change/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-10T16:25:09+00:00"
-    },
-    {
       "title": "Pojištění pro cyklisty- úraz, krádež, odpovědnost – pozor na kličky a výluky",
       "summary": "Většina z nás, pokud má vůbec nějaké pojištění, ho má pravděpodobně nastavené špatně nebo nedostatečně. Je to odvážné tvrzení, ale když se po zhlédnutí videa podíváte do pojistných podmínek trochu blíž, zjistíte, že nemu",
       "url": "https://kolemskolem.cz/__trashed-2/?utm_source=rss&utm_medium=rss&utm_campaign=__trashed-2",
@@ -3154,6 +3154,6 @@
   ],
   "source_errors": [
     "NaKole.cz: HTTP Error 403: Forbidden",
-    "Bikepacking.cz: <urlopen error [Errno 101] Network is unreachable>"
+    "Daniel Polman: HTTP Error 503: Service Temporarily Unavailable"
   ]
 }
