@@ -1,7 +1,7 @@
 {
   "status": "verified",
-  "checked_at": "2026-12-31T14:38:19Z",
-  "parameter_year": 2026,
+  "checked_at": "2027-01-01T15:01:39Z",
+  "parameter_year": 2027,
   "check_type": "official_source_and_calculator_code_audit",
   "message": "Všechny kontrolované hodnoty i sledované části implementace odpovídají pravidlům nalezeným na oficiálních zdrojích.",
   "changed_sources": [],
@@ -49,27 +49,37 @@
     },
     {
       "parameter": "minimum child bonus 50 CZK",
-      "source": "financni_sprava_qa",
+      "source": "financni_sprava",
       "matched": true
     },
     {
-      "parameter": "minimum wage / health minimum base 22,400 CZK",
-      "source": "vzp_2026",
+      "parameter": "minimum wage for 2027: 24,900 CZK",
+      "source": "minimum_wage_2027",
       "matched": true
     },
     {
-      "parameter": "health minimum premium 3,024 CZK",
-      "source": "vzp_2026",
+      "parameter": "monthly student tax credit for 2027: 335 CZK",
+      "source": "student_2027",
       "matched": true
     },
     {
-      "parameter": "monthly average wage 2026: 48,967 CZK",
-      "source": "cssz",
+      "parameter": "health premium is 13.5%, rounded up to crowns",
+      "source": "vzp_rate",
       "matched": true
     },
     {
-      "parameter": "child bonus income threshold 11,200 CZK",
-      "source": "financni_sprava_qa",
+      "parameter": "child bonus: at least half the minimum wage",
+      "source": "financni_sprava",
+      "matched": true
+    },
+    {
+      "parameter": "monthly average wage 2027: 51,663 CZK",
+      "source": "cssz_2027",
+      "matched": true
+    },
+    {
+      "parameter": "minimum employee health insurance 2027: 3,362 CZK",
+      "source": "vzp_2027",
       "matched": true
     },
     {
@@ -78,8 +88,8 @@
       "matched": true
     },
     {
-      "parameter": "derived monthly tax threshold 2026",
-      "source": "cssz",
+      "parameter": "derived monthly tax threshold 2027",
+      "source": "cssz_2027",
       "matched": true
     },
     {
@@ -138,7 +148,7 @@
       "matched": true
     },
     {
-      "parameter": "calculator constants reviewed for tax year 2026",
+      "parameter": "calculator constants reviewed for tax year 2027",
       "source": "index.html",
       "matched": true
     }
@@ -150,7 +160,7 @@
   "years": {
     "2026": {
       "status": "verified",
-      "checked_at": "2026-12-31T14:38:19Z",
+      "checked_at": "2027-01-01T15:01:39Z",
       "parameter_year": 2026,
       "check_type": "official_source_and_calculator_code_audit",
       "message": "Všechny kontrolované hodnoty i sledované části implementace odpovídají pravidlům nalezeným na oficiálních zdrojích.",
@@ -300,7 +310,7 @@
     },
     "2027": {
       "status": "verified",
-      "checked_at": "2026-12-31T14:38:19Z",
+      "checked_at": "2027-01-01T15:01:39Z",
       "parameter_year": 2027,
       "check_type": "official_source_and_calculator_code_audit",
       "message": "Všechny kontrolované hodnoty i sledované části implementace odpovídají pravidlům nalezeným na oficiálních zdrojích.",
