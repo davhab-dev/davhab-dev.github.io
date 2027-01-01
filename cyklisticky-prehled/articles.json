@@ -1,6 +1,24 @@
 {
-  "updated": "2027-01-01T16:47:29.257859+00:00",
+  "updated": "2027-01-01T23:49:56.528353+00:00",
   "articles": [
+    {
+      "title": "Sven Nys znovu s číslem na zádech!",
+      "summary": "",
+      "url": "https://mtbs.cz/clanek/sven-nys-znovu-s-cislem-na-zadech-hofstade-ceka-velka-show-na-startu-i-jedenact-cechu/kategorie/cyklokros-ostatni-zavody",
+      "source": "MTBS.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2027-01-02"
+    },
+    {
+      "title": "New Year's Day kits revealed as Primož Roglič shows off NSN Cycling jersey, Kasia Niewiadoma-Phinney in Lidl-Trek, Pfeiffer Georgi in UAE Team L'IMAD and Canyon-SRAM's fresh look",
+      "summary": "'Why stop a good thing? The design was so popular at the Tour de France Femmes avec Zwift, and we don’t feel it has reached its full potential yet'",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/new-years-day-kits-revealed-as-primoz-roglic-shows-off-nsn-cycling-jersey-kasia-niewiadoma-phinney-in-lidl-trek-pfeiffer-georgi-in-uae-team-limad-and-canyon-srams-fresh-look/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2027-01-01T17:07:18+00:00"
+    },
     {
       "title": "X2O Trofee Baal-GP Sven Nys: Another dominant performance nets Mathieu van der Poel victory as Wout van Aert struggles through difficult racing conditions on New Year's Day",
       "summary": "Emiel Verstrynge second, Michael Vanthourenhout third",
@@ -56,12 +74,12 @@
       "published": "2027-01-01T07:00:00+00:00"
     },
     {
-      "title": "Sven Nys znovu s číslem na zádech!",
+      "title": "Šťastný a blátivý… Na Balenbergu ve studených loužích Van der Poel deklasoval Van Aerta. Duhová Brand slavila stou výhru",
       "summary": "",
-      "url": "https://mtbs.cz/clanek/sven-nys-znovu-s-cislem-na-zadech-hofstade-ceka-velka-show-na-startu-i-jedenact-cechu/kategorie/cyklokros-ostatni-zavody",
-      "source": "MTBS.cz",
+      "url": "https://www.roadcycling.cz/clanek/stastny-a-blativy…-na-balenbergu-ve-studenych-louzich-van-der-poel-deklasoval-van-aerta-duhova-brand-slavila-stou-vyhru",
+      "source": "RoadCycling.cz",
       "lang": "CS",
-      "category": "MTB",
+      "category": "Závody",
       "published": "2027-01-01"
     },
     {
@@ -69,6 +87,24 @@
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/byt-ve-forme-v-lednu-i-na-giru-neni-realne-mysli-si-hindley-ktery-se-na-tour-down-under-bude-rozjizdet-do-nove-sezony",
       "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Jente Michels přestoupil uprostřed sezony do Crelan-Corendon. Je novým kolegou Kristýny Zemanové",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a2d374-fc60-75db-8924-35abf377c901/jente-michels-prestoupil-uprostred-sezony-do-crelan-corendon-je-novym-kolegou-kristyny-zemanove",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Cyklistika",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Ondřej Bukovský vyhrál juniorský cyklokros v Baalu. Mezi muži vládl Van der Poel",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a2d36f-771c-7aa7-8645-dbf8e0664e14/ondrej-bukovsky-vyhral-juniorsky-cyklokros-v-baalu-mezi-muzi-vladl-van-der-poel",
+      "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Závody",
       "published": "2027-01-01"
@@ -425,6 +461,15 @@
       "published": "2026-12-29"
     },
     {
+      "title": "Světla, teplo a čisté kolo – výbava na zimu",
+      "summary": "",
+      "url": "https://www.mtbiker.cz/clanky/132201/svetla-teplo-a-ciste-kolo-vybava-na-zimu.html",
+      "source": "MTBIKER.cz",
+      "lang": "CS",
+      "category": "MTB",
+      "published": "2026-12-29"
+    },
+    {
       "title": "První velké triumfy ve světovém poháru vylovili z francouzského bahna mláďata Del Grosso a Bäckstedt. Letos poprvé dobyl Boroš top 10, Gottwaldová si zajela maximum na 16. místě",
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/prvni-velke-triumfy-ve-svetovem-poharu-vylovili-z-francouzskeho-bahna-mladata-del-grosso-a-backstedt-letos-poprve-dobyl-boros-top-10-gottwaldova-si-zajela-maximum-na-16-miste",
@@ -449,15 +494,6 @@
       "source": "CykloRepublic.cz",
       "lang": "CS",
       "category": "Závody",
-      "published": "2026-12-29"
-    },
-    {
-      "title": "Remco Evenepoel trénoval na kostkách Paříž–Roubaix. „Peklo versus Remco 1:0“",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a2be99-b0ec-75d2-9764-6f6a596d6dc6/remco-evenepoel-trenoval-na-kostkach-pariz-roubaix-peklo-versus-remco-10",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Cyklistika",
       "published": "2026-12-29"
     },
     {
@@ -1046,15 +1082,6 @@
       "published": "2026-12-23"
     },
     {
-      "title": "Eddy Merckx míří do Čech. Kola této značky bude sedlat nově vzniklý kontinentální Bullets Cycling Team. S ambicí stát se devo týmem WorldTour stáje",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/eddy-merckx-miri-do-cech-kola-teto-znacky-bude-sedlat-nove-vznikly-kontinentalni-bullets-cycling-team-s-ambici-stat-se-devo-tymem-worldtour-staje",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-23"
-    },
-    {
       "title": "Ireland and Mongolia among nations hosting debut events on 2027 UCI Gravel World Series calendar",
       "summary": "Belgian Waffle Ride Utah newest among four events in North America for UCI Super Worlds qualification",
       "url": "https://www.cyclingnews.com/pro-cycling/racing/ireland-and-mongolia-among-nations-hosting-debut-events-on-2027-uci-gravel-world-series-calendar/",
@@ -1458,15 +1485,6 @@
       "lang": "CS",
       "category": "Cyklodoprava",
       "published": "2026-12-20T04:42:49+00:00"
-    },
-    {
-      "title": "Kolem blízkých rakouských kopců a pohoří - Schneeberg a Rax",
-      "summary": "",
-      "url": "https://www.mtbiker.cz/clanky/132223/kolem-blizkych-rakouskych-kopcu-a-pohori-schneeberg-a-rax.html",
-      "source": "MTBIKER.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-20"
     },
     {
       "title": "Konec krosového Cruxu. Specialized vsadil všechno na gravel, co to znamená pro krosaře?",
@@ -2889,24 +2907,6 @@
       "lang": "EN",
       "category": "Trénink",
       "published": "2026-12-11T12:42:48+00:00"
-    },
-    {
-      "title": "'All the pressure definitely comes from me' – Oscar Onley on getting back to his best, his relationship with Dave Brailsford, and how Ineos should manage their newest super talent",
-      "summary": "Scottish rider hopes to 'be back to where I want to be' after disappointing 2026 season plagued by illness and crashes",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/all-the-pressure-definitely-comes-from-me-oscar-onley-on-getting-back-to-his-best-his-relationship-with-dave-brailsford-and-how-ineos-should-manage-their-newest-super-talent/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-11T12:12:00+00:00"
-    },
-    {
-      "title": "Genesis and Saracen appeal for help after 44 bikes stolen in Oxfordshire",
-      "summary": "The bikes are worth a total of £114,000 and were stolen from a shipping container near Abingdon",
-      "url": "https://www.bikeradar.com/news/genesis-and-saracan-appeal-for-help-after-44-bikes-stolen-in-oxfordshire",
-      "source": "BikeRadar",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-11T11:50:02+00:00"
     },
     {
       "title": "Pojištění pro cyklisty- úraz, krádež, odpovědnost – pozor na kličky a výluky",
