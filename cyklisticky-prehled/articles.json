@@ -1,6 +1,60 @@
 {
-  "updated": "2027-01-01T07:09:54.824666+00:00",
+  "updated": "2027-01-01T16:47:29.257859+00:00",
   "articles": [
+    {
+      "title": "X2O Trofee Baal-GP Sven Nys: Another dominant performance nets Mathieu van der Poel victory as Wout van Aert struggles through difficult racing conditions on New Year's Day",
+      "summary": "Emiel Verstrynge second, Michael Vanthourenhout third",
+      "url": "https://www.cyclingnews.com/races/x2o-trophy-baal-gp-sven-nys-2027/elite-men/results/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2027-01-01T15:18:30+00:00"
+    },
+    {
+      "title": "The science-backed route to New Year weight loss: 3 key lessons",
+      "summary": "Three tips to achieve healthy, consistent weight loss",
+      "url": "https://www.bikeradar.com/health/new-year-weight-loss",
+      "source": "BikeRadar MTB",
+      "lang": "EN",
+      "category": "MTB",
+      "published": "2027-01-01T15:00:00+00:00"
+    },
+    {
+      "title": "X2O Trofee Baal-GP Sven Nys: Lucinda Brand triumphs with 100th career cyclo-cross victory on New Year's Day",
+      "summary": "World Champion claims solo win ahead of compatriots Ceylin Del Carmen Alvarado and Fem van Empel",
+      "url": "https://www.cyclingnews.com/races/x2o-trophy-baal-gp-sven-nys-2027/elite-women/results/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2027-01-01T13:54:03+00:00"
+    },
+    {
+      "title": "Bicycle wheels will go big in 2027 after a year of the industry dabbling with 32in | Stan Portus' tech predictions",
+      "summary": "The cycling industry has been playing with 32in wheels, but the oversize standard will become mainstream in 2027",
+      "url": "https://www.bikeradar.com/features/opinion/bicycle-wheels-will-go-big-in-2027",
+      "source": "BikeRadar MTB",
+      "lang": "EN",
+      "category": "Technika",
+      "published": "2027-01-01T12:00:00+00:00"
+    },
+    {
+      "title": "What do cycling sponsors actually do? Test your knowledge!",
+      "summary": "From Protime to XEFI, we're super familiar with these companies' names, but do we know what their business actually is?",
+      "url": "https://www.cyclingnews.com/cycling-culture/what-do-cycling-sponsors-actually-do-test-your-knowledge/",
+      "source": "Cyclingnews",
+      "lang": "EN",
+      "category": "Závody",
+      "published": "2027-01-01T09:00:00+00:00"
+    },
+    {
+      "title": "This classic British MTB brand is back with new premium-quality kit at a fair price",
+      "summary": "Polaris' waterproof jacket, trail trousers and technical tee match the premium brands on quality at affordable prices",
+      "url": "https://www.bikeradar.com/first-look-friday/polaris-imbue-forge-titan-kit",
+      "source": "BikeRadar MTB",
+      "lang": "EN",
+      "category": "Technika",
+      "published": "2027-01-01T07:00:00+00:00"
+    },
     {
       "title": "Sven Nys znovu s číslem na zádech!",
       "summary": "",
@@ -8,6 +62,33 @@
       "source": "MTBS.cz",
       "lang": "CS",
       "category": "MTB",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Být ve formě v lednu i na Giru není reálné, myslí si Hindley, který se na Tour Down Under bude rozjíždět do nové sezóny",
+      "summary": "",
+      "url": "https://www.roadcycling.cz/clanek/byt-ve-forme-v-lednu-i-na-giru-neni-realne-mysli-si-hindley-ktery-se-na-tour-down-under-bude-rozjizdet-do-nove-sezony",
+      "source": "RoadCycling.cz",
+      "lang": "CS",
+      "category": "Závody",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Soudal - Safety Jogger ukázal kolo pro rok 2027. Bývalý Quick-Step bude jezdit na Meridě Reacto",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a2d139-b9dd-7574-bc5a-f63b494a083b/soudal-safety-jogger-ukazal-kolo-pro-rok-2027-byvaly-quick-step-bude-jezdit-na-meride-reacto",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Cyklistika",
+      "published": "2027-01-01"
+    },
+    {
+      "title": "Tom Pidcock zaběhl na Silvestra pět kilometrů za 14:59. V Gironě skončil druhý",
+      "summary": "",
+      "url": "https://cyklorepublic.cz/clanky/01a2d139-b772-7220-b5c7-58df821d7b02/tom-pidcock-zabehl-na-silvestra-pet-kilometru-za-1459-v-girone-skoncil-druhy",
+      "source": "CykloRepublic.cz",
+      "lang": "CS",
+      "category": "Závody",
       "published": "2027-01-01"
     },
     {
@@ -467,15 +548,6 @@
       "source": "RoadCycling.cz",
       "lang": "CS",
       "category": "Závody",
-      "published": "2026-12-28"
-    },
-    {
-      "title": "Ondřej Bukovský pojede v Besançonu o vedení ve Světovém poháru juniorů",
-      "summary": "",
-      "url": "https://cyklorepublic.cz/clanky/01a2be98-a7f6-7d95-bb24-15db0eefe879/ondrej-bukovsky-pojede-v-besanconu-o-vedeni-ve-svetovem-poharu-junioru-startuje-v-930",
-      "source": "CykloRepublic.cz",
-      "lang": "CS",
-      "category": "Cyklistika",
       "published": "2026-12-28"
     },
     {
@@ -977,15 +1049,6 @@
       "title": "Eddy Merckx míří do Čech. Kola této značky bude sedlat nově vzniklý kontinentální Bullets Cycling Team. S ambicí stát se devo týmem WorldTour stáje",
       "summary": "",
       "url": "https://www.roadcycling.cz/clanek/eddy-merckx-miri-do-cech-kola-teto-znacky-bude-sedlat-nove-vznikly-kontinentalni-bullets-cycling-team-s-ambici-stat-se-devo-tymem-worldtour-staje",
-      "source": "RoadCycling.cz",
-      "lang": "CS",
-      "category": "Závody",
-      "published": "2026-12-23"
-    },
-    {
-      "title": "Nys letos poprvé padl na Plage crossu. Radoval se Kuypers. Naopak po delší době vytasila vítězné gesto loňská královna Brand",
-      "summary": "",
-      "url": "https://www.roadcycling.cz/clanek/nys-letos-poprve-padl-na-plage-crossu-radoval-se-kuypers-naopak-po-delsi-dobe-vytasila-vitezne-gesto-lonska-kralovna-brand",
       "source": "RoadCycling.cz",
       "lang": "CS",
       "category": "Závody",
@@ -2844,69 +2907,6 @@
       "lang": "EN",
       "category": "Závody",
       "published": "2026-12-11T11:50:02+00:00"
-    },
-    {
-      "title": "'Renewal discussions have been slowed yet remain ongoing' – AlUla's future in cycling remains up in the air as Jayco GreenEdge appear on UCI 2027 registration list",
-      "summary": "Saudi region previously reported to be stepping away from sponsorship of Australian teams and organisation of AlUla Tour",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/ucis-list-of-confirmed-2027-worldtour-teams-appears-to-confirm-alulas-exit-from-cycling-sponsorship-with-jayco-greenedge/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-11T11:21:28+00:00"
-    },
-    {
-      "title": "Picnic-PostNL begin legal battle with UCI after 'shock' rejection of WorldTour licences for 2027",
-      "summary": "Dutch team says: 'We do not agree with it and will appeal to the Court of Arbitration for Sport immediately'",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/picnic-postnl-begin-legal-battle-with-uci-after-shock-rejection-of-worldtour-licences-for-2027/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-11T10:13:59+00:00"
-    },
-    {
-      "title": "TEST: Canyon Grail CF SLX 7 Di2",
-      "summary": "Je to silnička s větší průchodností vidlice a zadní stavby, nebo opravdu gravel vyvinutý od začátku pro jízdu na štěrku? To ... The post TEST: Canyon Grail CF SLX 7 Di2 appeared first on iVELO .",
-      "url": "https://www.ivelo.cz/test-canyon-grail-cf-slx-7-di2/",
-      "source": "iVELO.cz",
-      "lang": "CS",
-      "category": "Gravel",
-      "published": "2026-12-11T08:47:36+00:00"
-    },
-    {
-      "title": "UCI confirms rejection of Picnic-PostNL's WorldTour licences",
-      "summary": "Dutch men's and women's squads now have a 'set period' to apply for ProTeam registration, as other teams also receive conditional licences",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/uci-confirms-rejection-of-picnic-postnls-worldtour-licenses/",
-      "source": "Cyclingnews",
-      "lang": "EN",
-      "category": "Závody",
-      "published": "2026-12-11T08:38:44+00:00"
-    },
-    {
-      "title": "Castelli's new Perfetto 4 jacket aims to be a little warmer, and thankfully hasn't got any racier",
-      "summary": "The latest version of Castelli's popular cycling jacket is in for testing",
-      "url": "https://www.bikeradar.com/first-look-friday/castelli-perfetto-4",
-      "source": "BikeRadar",
-      "lang": "EN",
-      "category": "Technika",
-      "published": "2026-12-11T07:00:00+00:00"
-    },
-    {
-      "title": "TEST: Specialized Levo 4 EVO Pro – Když ti klasické Levo 4 přestane stačit!",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/test-specialized-levo-4-evo-pro-kdyz-ti-klasicke-levo-4-prestane-stacit/kategorie/testy-recenze",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "Technika",
-      "published": "2026-12-11"
-    },
-    {
-      "title": "První dojmy: Stoll P32. Honza Škarnitzl hledal slabiny dvaatřicítek. A nenašel",
-      "summary": "",
-      "url": "https://mtbs.cz/clanek/prvni-dojmy-stoll-p32-honza-skarnitzl-hledal-slabiny-dvaatricitek-a-nenasel/kategorie/testy-recenze",
-      "source": "MTBS.cz",
-      "lang": "CS",
-      "category": "MTB",
-      "published": "2026-12-11"
     },
     {
       "title": "Pojištění pro cyklisty- úraz, krádež, odpovědnost – pozor na kličky a výluky",
